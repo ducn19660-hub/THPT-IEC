@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT8",
+  "exam_title": "Practice Test 8 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt8-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "th<u>u</u>nder",
+            "B": "er<u>u</u>pt",
+            "C": "comm<u>u</u>ne",
+            "D": "b<u>u</u>stling"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân 'u' trong 'commune' phát âm là /juː/, còn trong 'thunder', 'erupt', 'bustling' phát âm là /ʌ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "assi<u>g</u>nment",
+            "B": "teena<u>g</u>er",
+            "C": "con<u>g</u>estion",
+            "D": "hy<u>g</u>iene"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'g' trong 'assignment' là âm câm (/əˈsaɪnmənt/), còn trong 'teenager', 'congestion', 'hygiene' phát âm là /dʒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "historic",
+            "B": "terrific",
+            "C": "delicious",
+            "D": "functional"
+          },
+          "correct_answer": "D",
+          "explanation": "'functional' /ˈfʌŋkʃənl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (historic, terrific, delicious) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "minority",
+            "B": "independence",
+            "C": "emergency",
+            "D": "facility"
+          },
+          "correct_answer": "B",
+          "explanation": "'independence' /ˌɪndɪˈpendəns/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (minority, emergency, facility) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "He was told he could join the Volunteer Group when he ______ old enough.",
+          "options": {
+            "A": "would be",
+            "B": "should be",
+            "C": "was",
+            "D": "were"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong mệnh đề trạng ngữ chỉ thời gian ('when...') ở câu gián tiếp/quá khứ, ta dùng thì Quá khứ đơn (không dùng 'would'); với chủ ngữ 'he' dùng 'was'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The fire is going to go out. Can you go and get ______ wood?",
+          "options": {
+            "A": "any",
+            "B": "some",
+            "C": "a",
+            "D": "much"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong câu yêu cầu, đề nghị lịch sự ('Can you...?') và trước danh từ không đếm được 'wood' → dùng 'some'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "My grandmother didn't work outside her home ______ she was young. She only did her jobs in the house.",
+          "options": {
+            "A": "when",
+            "B": "for the time",
+            "C": "as soon as",
+            "D": "whenever"
+          },
+          "correct_answer": "A",
+          "explanation": "'when she was young' (khi bà còn trẻ) diễn tả một giai đoạn thời gian trong quá khứ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "They didn't sell the family-owned workshop; they ______ to the next generation.",
+          "options": {
+            "A": "passed it on",
+            "B": "kept it up",
+            "C": "carried it out",
+            "D": "moved it up"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'pass something on to somebody' nghĩa là truyền lại cái gì cho thế hệ sau.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Cu Chi Tunnels are among Viet Nam's most ______ historic sights.",
+          "options": {
+            "A": "impress",
+            "B": "impressing",
+            "C": "impression",
+            "D": "impressive"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau 'most' và trước cụm danh từ 'historic sights' cần một tính từ → 'impressive' (ấn tượng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "It's difficult to ______ what our lives would be like without the Internet.",
+          "options": {
+            "A": "expect",
+            "B": "imagine",
+            "C": "remember",
+            "D": "see"
+          },
+          "correct_answer": "B",
+          "explanation": "'imagine what our lives would be like' (tưởng tượng cuộc sống của chúng ta sẽ ra sao) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "It is honest of him to return ______.",
+          "options": {
+            "A": "a wallet back to its original owner",
+            "B": "to its original owner the wallet",
+            "C": "the wallet to its originally owner",
+            "D": "the wallet to its original owner"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'return something to somebody' (không lặp thừa 'back', dùng tính từ 'original' trước danh từ 'owner') → 'the wallet to its original owner'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- Tom: \"Thank you very much for your lovely gift! I really like it.\"\n- Maria: \"______\"",
+          "options": {
+            "A": "I'm pleased",
+            "B": "Oh, it's OK",
+            "C": "You're welcome",
+            "D": "It's not good"
+          },
+          "correct_answer": "C",
+          "explanation": "Để đáp lại lời cảm ơn một cách lịch sự và tự nhiên, ta dùng 'You're welcome' (Không có gì đâu).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "advice",
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>If you're applying for jobs for the first time, it's useful to know the steps in your journey to finding the right job.</p><ol class='list-decimal pl-5 space-y-1.5'><li><b>Understand your career ambitions:</b> It may seem obvious, but it's important to be {{1}} about the kind of job you want.</li><li><b>{{2}} your CV:</b> This also helps you complete the application forms.</li><li><b>Complete the application form:</b> Answer each question as fully and {{3}} as possible.</li><li><b>Produce a covering email or letter.</b></li><li><b>Prepare for interview:</b> It's advisable to research and read the job {{4}} and your application.</li></ol><p class='mt-2'>Overall, good preparation is the key to success.</p>",
+      "passage_title": "Steps to Finding the Right Job",
+      "passage_genre": "advice",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "clear",
+            "B": "successful",
+            "C": "excellent",
+            "D": "special"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'be clear about something' nghĩa là hiểu rõ, xác định rõ về điều gì (loại công việc bạn muốn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Create",
+            "B": "Perform",
+            "C": "Construct",
+            "D": "Write"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định thông dụng khi xin việc là 'write your CV' (viết sơ yếu lý lịch/CV).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "entirely",
+            "B": "accurately",
+            "C": "decisively",
+            "D": "certainly"
+          },
+          "correct_answer": "B",
+          "explanation": "'as fully and accurately as possible' (đầy đủ và chính xác nhất có thể) là cách diễn đạt tự nhiên khi điền đơn xin việc.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "picture",
+            "B": "orientation",
+            "C": "description",
+            "D": "knowledge"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm danh từ cố định: 'job description' (bản mô tả công việc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Maybe one day people will live on Mars or in huge space stations. There are lots of materials like metals, ice, and hydrocarbons in our solar system. We can make fuel for rockets, and build spacecraft. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> In a hundred years from now, we will have new technologies and new ways to explore space.</p><p><b>b.</b> We can also use these materials to produce oxygen and water, and to grow food.</p><p><b>c.</b> If we invent very fast spacecraft, maybe we will explore other solar systems one day, too.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "b-c-a",
+            "C": "b-a-c",
+            "D": "c-a-b"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự hợp lý: (b) nối tiếp trực tiếp 'these materials' từ câu dẫn (nhiều vật liệu như kim loại, băng...) → (a) nói về công nghệ khám phá không gian 100 năm tới → (c) mở rộng khả năng khám phá các hệ mặt trời khác nếu phát minh tàu vũ trụ cực nhanh.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "What does a spacecraft look like in about a hundred years' time?",
+            "B": "Where will you choose to live then, on land, in the sea, or in space?",
+            "C": "What do you think our life will be like then, and where do you think we will live?",
+            "D": "When will you move to other solar systems to live, and what do you like then?"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn văn nói về tương lai sống và khám phá không gian trong 100 năm tới; câu C đặt câu hỏi mở bao quát cả cuộc sống và nơi ở của nhân loại khi ấy ('our life... and where we will live'), kết bài tự nhiên nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Sports are a fun way to stay active and healthy. They help us improve our physical fitness and can also be a great way to make {{1}} friends. There are many types of sports to choose from, such as football, basketball, swimming, and tennis. Each sport has its own {{2}} and skills, so everyone can find something they enjoy. Playing sports teaches us teamwork, discipline, and {{3}} both winning and losing. Many people play sports in teams, which makes it exciting and social. For those who prefer to exercise alone, activities like running, cycling, or yoga are great options. {{4}} in sports can help reduce stress and improve our mood. It is important to have fun and enjoy the game, {{5}} we are beginners or experienced players. Overall, sports are not just about competition; they are about having fun, staying healthy, and {{6}}. So, whether you like playing or watching, sports can bring joy to our lives!</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "fresh",
+            "B": "good",
+            "C": "bright",
+            "D": "new"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'make new friends' (kết bạn mới).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "rules",
+            "B": "policies",
+            "C": "arrangements",
+            "D": "plans"
+          },
+          "correct_answer": "A",
+          "explanation": "Mỗi môn thể thao có luật chơi ('rules') và kỹ năng riêng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "what to handle",
+            "B": "how to handle",
+            "C": "what handling",
+            "D": "how handling"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'how to + V' diễn tả cách làm gì: 'how to handle both winning and losing' (cách ứng xử với cả chiến thắng và thất bại).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Organising",
+            "B": "Performing",
+            "C": "Participating",
+            "D": "Functioning"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'participate in something' (tham gia vào) → 'Participating in sports'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "no matter if",
+            "B": "no matter when",
+            "C": "matter no what",
+            "D": "not matter but"
+          },
+          "correct_answer": "A",
+          "explanation": "'no matter if ... or ...' (bất kể là ... hay ...) dùng để nối hai khả năng 'beginners or experienced players'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "friendships building",
+            "B": "building friendships",
+            "C": "to build friendships",
+            "D": "friendships built"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc song song với các danh động từ trước đó: 'having fun, staying healthy, and building friendships'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "He cannot practise diving because he has a weak heart.",
+          "options": {
+            "A": "The fact that he has a weak heart cannot stop him practising diving.",
+            "B": "Diving makes him suffer from having a weak heart.",
+            "C": "The reason why he cannot practise diving is that he has a weak heart.",
+            "D": "He has a weak heart but he continues to practise diving."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'The reason why + S + V + is that + S + V' diễn đạt lại nguyên nhân - kết quả tương đương với mệnh đề 'because'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "She knows a lot more about space travel than I do.",
+          "options": {
+            "A": "She doesn't know as much about space travel as me.",
+            "B": "Who knows a lot more about space travel, she or I?",
+            "C": "She even knows less about space travel than I do.",
+            "D": "I don't know so much about space travel as she does."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu gốc dùng so sánh hơn ('knows a lot more ... than I do') tương đương với so sánh không bằng ở dạng phủ định: 'I don't know so much ... as she does.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Google Maps / find / quickest route / my house / airport",
+          "options": {
+            "A": "I use Google Maps to find quickest route from my house to the airport.",
+            "B": "I used Google Maps to find the quickest route from my house to the airport.",
+            "C": "I used Google Maps finding a quickest route from my house to the airport.",
+            "D": "I use Google Maps to find the quickest route between my house and the airport."
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng mạo từ 'the' trước so sánh nhất 'the quickest route', kết hợp cấu trúc chuẩn 'to find ... from A to B' (từ nhà tôi tới sân bay).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "very dangerous / drive 100 kph / wear / safety belt",
+          "options": {
+            "A": "It's very dangerous to drive 100 kph with wearing the safety belt.",
+            "B": "It's very dangerous driving 100 kph without wearing the safety belt.",
+            "C": "It's very dangerous to drive 100 kph without wearing the safety belt.",
+            "D": "It's very dangerous to drive 100 kph wearing the safety belt."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'It's + adj + to-V' kết hợp 'without + V-ing' (lái xe 100 km/h mà không thắt dây an toàn rất nguy hiểm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 8",
+      "media_url": "/exam-media/pt8-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "No vehicles are allowed.",
+            "B": "Only lorries are allowed.",
+            "C": "Lorries go this way.",
+            "D": "Lorries are forbidden."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo hình tròn có đường gạch chéo lên hình xe tải mang nghĩa cấm xe tải ('Lorries are forbidden').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 8",
+      "media_url": "/exam-media/pt8-q30-notice.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Don't use the bins to litter.",
+            "B": "You must put rubbish in the bins.",
+            "C": "You must provide more bins.",
+            "D": "Don't litter the bins with rubbish."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'Do not litter / Use the bins provided' nghĩa là không xả rác bừa bãi mà phải bỏ rác vào các thùng rác được bố trí sẵn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In October 2024, Typhoon Yagi made landfall in Ha Noi, causing significant damage to the city. This powerful storm brought strong winds and heavy rain, leading to widespread flooding in many districts. It was one of the worst storms the capital city had experienced in recent years. Thousands of people were <b><u>evacuated</u></b> from low-lying areas to prevent further harm from rising water levels.</p><p>During the storm, many roads in the city were flooded, making transportation difficult. Schools and businesses were <b><u>closed</u></b> to ensure the safety of the public. The government acted quickly by providing emergency shelters and organizing rescue teams. Many people in affected areas received food and water supplies from these teams.</p><p>Despite the challenges, the damage could have been worse if there had not been early warnings. The authorities issued alerts days before the storm arrived, allowing people to prepare and evacuate on time. This quick response helped save lives and minimize damage to properties.</p><p>In conclusion, Typhoon Yagi in 2024 had a major impact on Ha Noi, but thanks to early preparations and quick action by the government, the city was able to recover quickly.</p>",
+      "passage_title": "The Impact of Typhoon Yagi on Ha Noi in 2024",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt8-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Typhoon Yagi did not cause any problems in Ha Noi.",
+            "B": "Typhoon Yagi caused damage to Ha Noi, but early preparation helped reduce the impact.",
+            "C": "The authorities of Ha Noi were not prepared for Typhoon Yagi.",
+            "D": "People in Ha Noi received the warnings about Typhoon Yagi but ignored them."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc trình bày thiệt hại do bão Yagi gây ra tại Hà Nội, nhưng nhấn mạnh việc cảnh báo sớm và chuẩn bị kịp thời đã giúp giảm nhẹ tác động và phục hồi nhanh.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>evacuated</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "stayed",
+            "B": "ignored",
+            "C": "moved to safety",
+            "D": "returned home"
+          },
+          "correct_answer": "C",
+          "explanation": "'evacuated' (được sơ tán khỏi khu vực trũng thấp) đồng nghĩa với 'moved to safety' (được di chuyển đến nơi an toàn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>closed</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "opened",
+            "B": "shut",
+            "C": "locked",
+            "D": "left"
+          },
+          "correct_answer": "A",
+          "explanation": "'closed' (đóng cửa) trái nghĩa với 'opened' (mở cửa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What can be inferred about the impact of Typhoon Yagi on Ha Noi?",
+          "options": {
+            "A": "It caused hardly any damage to the city.",
+            "B": "Early warnings helped save lives and reduce the damage.",
+            "C": "The government did not respond quickly to the storm.",
+            "D": "People were not affected by the flooding."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ thiệt hại có thể tồi tệ hơn nếu không có cảnh báo sớm; phản ứng nhanh giúp cứu người và giảm thiểu thiệt hại tài sản.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following is NOT TRUE according to the passage?",
+          "options": {
+            "A": "Typhoon Yagi caused severe flooding in Ha Noi.",
+            "B": "Many people were evacuated from low-lying areas.",
+            "C": "Schools and businesses remained open during the storm.",
+            "D": "The government provided emergency shelters for the public."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nói rõ 'Schools and businesses were closed to ensure the safety of the public', do đó C ('remained open') là sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, what did the authorities do to prepare for Typhoon Yagi?",
+          "options": {
+            "A": "Allowed people to stay in their homes.",
+            "B": "Repaired the roads before the storm.",
+            "C": "Built new homes for the evacuees.",
+            "D": "Issued alerts before the storm arrived."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 3 ghi rõ: 'The authorities issued alerts days before the storm arrived, allowing people to prepare and evacuate on time.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt8-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the future, communication will change a lot. Technology will make it easier for people to connect, no matter where they are in the world. We will use devices like smart glasses or special earphones that help us talk to others instantly. {{1}}</p><p>Social media will continue to grow, but it may look different. Instead of just texting or posting pictures, {{2}}. People will feel like they are in the same room, even if they are far away.</p><p>Moreover, artificial intelligence (AI) will help us communicate better. {{3}} It can also help us understand other cultures {{4}}.</p><p>Overall, the future of communication will be more interactive and connected. It will allow us to share ideas and experiences quickly and easily, making the world feel smaller and more united.</p>",
+      "passage_title": "Communication in the Future",
+      "passage_genre": null,
+      "shared_options": {
+        "A": "AI can suggest words or phrases while we write, making our messages clearer.",
+        "B": "we might use virtual reality to meet friends online",
+        "C": "by providing information about customs and traditions",
+        "D": "Imagine speaking with someone in another country and hearing their language translated into yours!"
+      },
+      "questions": [
+        {
+          "id": "pt8-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu trước nói về kính thông minh và tai nghe đặc biệt giúp trò chuyện tức thì → câu D minh họa sinh động việc nói chuyện với người ở nước khác và nghe dịch trực tiếp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau cụm giới từ 'Instead of just texting or posting pictures,' cần một mệnh đề chính → B ('we might use virtual reality to meet friends online'), phù hợp với câu sau 'feel like they are in the same room'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Câu trước giới thiệu trí tuệ nhân tạo (AI) giúp giao tiếp tốt hơn → câu A giải thích cụ thể cách AI gợi ý từ ngữ khi viết giúp tin nhắn rõ ràng hơn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt8-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Cần cụm chỉ phương thức nối tiếp 'help us understand other cultures' → C ('by providing information about customs and traditions').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

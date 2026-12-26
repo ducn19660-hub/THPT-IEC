@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT16",
+  "exam_title": "Practice Test 16 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt16-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sh<u>o</u>w",
+            "B": "p<u>o</u>st",
+            "C": "l<u>o</u>ck",
+            "D": "n<u>o</u>te"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'lock' /lɒk/ phát âm là /ɒ/, còn trong 'show', 'post', 'note' phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "fa<u>c</u>ility",
+            "B": "<u>c</u>rowd",
+            "C": "spa<u>c</u>e",
+            "D": "<u>c</u>ycling"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'crowd' /kraʊd/ phát âm là /k/, còn trong 'facility', 'space', 'cycling' phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "hotel",
+            "B": "suburb",
+            "C": "public",
+            "D": "moment"
+          },
+          "correct_answer": "A",
+          "explanation": "'hotel' /həʊˈtel/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (suburb, public, moment) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "arrival",
+            "B": "emotion",
+            "C": "mechanic",
+            "D": "engineer"
+          },
+          "correct_answer": "D",
+          "explanation": "'engineer' /ˌendʒɪˈnɪə(r)/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (arrival, emotion, mechanic) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Our tour guide gave us a list of local tourist ______, including museums, parks, and historical sites.",
+          "options": {
+            "A": "attractions",
+            "B": "buildings",
+            "C": "situations",
+            "D": "schedules"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm danh từ cố định: 'tourist attractions' (các điểm tham quan du lịch), phù hợp với các ví dụ bảo tàng, công viên và di tích lịch sử.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "She ______ with her friends at the festival when the fireworks started.",
+          "options": {
+            "A": "was danced",
+            "B": "danced",
+            "C": "was dancing",
+            "D": "dancing"
+          },
+          "correct_answer": "C",
+          "explanation": "Hành động đang diễn ra trong quá khứ ('was dancing') thì hành động khác xen vào ('the fireworks started') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Nam thinks going hiking in the mountains is ______ than swimming in a pool.",
+          "options": {
+            "A": "more tiring",
+            "B": "so tiring",
+            "C": "most tiring",
+            "D": "as tiring"
+          },
+          "correct_answer": "A",
+          "explanation": "Có 'than' chỉ phép so sánh hơn với tính từ dài 'tiring' → dùng 'more tiring'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "If we ______ renewable energy sources, we ______ our carbon footprints.",
+          "options": {
+            "A": "used - reducing",
+            "B": "will use - reduce",
+            "C": "are using - reducing",
+            "D": "use - will reduce"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 1: If + S + V(hiện tại đơn), S + will + V nguyên mẫu → 'use - will reduce'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Phuong is telling Amelia her good news.\nPhuong: \"I've just been recognized to be the best student of the month!\"\nAmelia: \"______\"",
+          "options": {
+            "A": "Thanks for your advice.",
+            "B": "No worries. Everything will be alright.",
+            "C": "My pleasure.",
+            "D": "How cool! Congratulations!"
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại tin vui của bạn ('được công nhận là học sinh xuất sắc nhất tháng') bằng lời chúc mừng 'How cool! Congratulations!'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Da Nang, ______ is famous for its international fireworks festival, attracts thousands of visitors every year.",
+          "options": {
+            "A": "where",
+            "B": "that",
+            "C": "what",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay thế cho địa danh 'Da Nang' và đóng vai trò chủ ngữ trước 'is famous' → dùng 'which' (không dùng 'that' sau dấu phẩy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Chi was ______ when she saw the beautiful sunset for the first time.",
+          "options": {
+            "A": "kind",
+            "B": "amazed",
+            "C": "worthy",
+            "D": "helpless"
+          },
+          "correct_answer": "B",
+          "explanation": "'amazed' (kinh ngạc, ngỡ ngàng) diễn tả cảm xúc của Chi khi lần đầu nhìn thấy cảnh hoàng hôn tuyệt đẹp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Drinking ______ of fruit juice is a good way to get vitamins.",
+          "options": {
+            "A": "many",
+            "B": "few",
+            "C": "a lot",
+            "D": "no"
+          },
+          "correct_answer": "C",
+          "explanation": "Trước giới từ 'of' và danh từ không đếm được 'fruit juice' → dùng cụm lượng từ 'a lot of'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Stay {{1}} your house and away from windows.</li><li>Don't drive or walk into flood water.</li><li>Move to high ground far from {{2}} sea.</li><li>Get under a desk or table.</li><li>{{3}} to local news reports and leave if they tell you to leave.</li><li>Call the emergency services if you are in {{4}}.</li></ol>",
+      "passage_title": "WHAT TO DO DURING DISASTERS",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "over",
+            "B": "into",
+            "C": "inside",
+            "D": "away"
+          },
+          "correct_answer": "C",
+          "explanation": "'Stay inside your house' nghĩa là ở bên trong nhà và tránh xa cửa sổ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Ø (no article)",
+            "B": "a",
+            "C": "the",
+            "D": "an"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng mạo từ xác định 'the' trước danh từ chỉ yếu tố địa lý duy nhất trong ngữ cảnh: 'the sea'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Watch",
+            "B": "Listen",
+            "C": "Read",
+            "D": "Wait"
+          },
+          "correct_answer": "B",
+          "explanation": "Chỉ động từ 'Listen' đi với giới từ 'to' → 'Listen to local news reports' (Lắng nghe các bản tin địa phương).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "dangerous",
+            "B": "endangered",
+            "C": "dangerously",
+            "D": "danger"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm giới từ cố định: 'in danger' (gặp nguy hiểm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>We had an unforgettable holiday in Singapore last week. Things didn't go on as smoothly as we had expected before. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Upon our arrival at the safari park two hours later, we realized that it was closed for maintenance.</p><p><b>b.</b> It all started when my parents decided to visit the safari park.</p><p><b>c.</b> We were so excited about the trip, but the moment that we left the hotel, it started raining.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "a-c-b",
+            "C": "c-b-a",
+            "D": "b-a-c"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự câu chuyện: (b) 'It all started when...' bố mẹ quyết định đi công viên safari → (c) Vừa rời khách sạn thì trời mưa → (a) Hai tiếng sau đến nơi thì công viên đóng cửa bảo trì.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Then we asked a local man who lived nearby how to get to the park.",
+            "B": "First, this park is really a must-visit for all nature lovers.",
+            "C": "We finally got back to the hotel with sadness and disappointment.",
+            "D": "To begin with, we had a lot of fun exploring the different animal exhibits here."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyến đi gặp mưa và đến nơi thì công viên đóng cửa → câu kết C ('Cuối cùng chúng tôi quay về khách sạn trong sự buồn bã và thất vọng') hoàn toàn hợp lý.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Living in the mountains can be very hard. First, there is {{1}} to grow crops or raise livestock. {{2}} houses is also difficult because the land is not flat. The air in the mountains is {{3}}. The higher we get, the thinner the air becomes. This means there is less oxygen, which makes breathing harder.</p><p>Despite these challenges, people around the world have lived and worked in mountainous areas for centuries. There are many health benefits of living in the mountains. Being on the mountaintops {{4}} you to live far from pollution. The air you breathe is fresher. There are places where you cannot drive a car or a motorbike, {{5}} you have to walk. Travelling up and down hills and mountains on foot helps keep {{6}}. Finally, mountain people are quite simple and friendly. They live a peaceful life.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "enough not land",
+            "B": "land not enough",
+            "C": "not enough land",
+            "D": "land enough not"
+          },
+          "correct_answer": "C",
+          "explanation": "'enough' đứng trước danh từ ('not enough + N') → 'not enough land' (không đủ đất).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Build",
+            "B": "Building",
+            "C": "Builds",
+            "D": "Buildings"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh động từ (V-ing) làm chủ ngữ của câu đi với động từ số ít 'is' → 'Building houses is also difficult' (Việc xây nhà cũng khó khăn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "another problem",
+            "B": "many problem",
+            "C": "others problem",
+            "D": "any problem"
+          },
+          "correct_answer": "A",
+          "explanation": "'problem' là danh từ đếm được số ít → dùng 'another problem' (một vấn đề khác).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "lets",
+            "B": "allow",
+            "C": "let",
+            "D": "allows"
+          },
+          "correct_answer": "D",
+          "explanation": "Chủ ngữ là cụm danh động từ số ít ('Being on the mountaintops') và cấu trúc 'allow sb to V' ('let sb V' không có 'to') → dùng 'allows'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "because",
+            "B": "although",
+            "C": "so",
+            "D": "since"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế sau chỉ kết quả (không thể lái ô tô hay xe máy, vì vậy phải đi bộ) → dùng liên từ 'so'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "you are active",
+            "B": "active you",
+            "C": "active you are",
+            "D": "you active"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'keep + O + adj' → 'keep you active' (giúp bạn duy trì sự năng động).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'm busy with my work all day today,\" his dad said.",
+          "options": {
+            "A": "His dad said he was busy with his work all day that day.",
+            "B": "His dad said he is busy with his work all day that day.",
+            "C": "His dad said he were busy with his work all day today.",
+            "D": "His dad said I was busy with my work all day that day."
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển sang câu tường thuật: đổi 'I' → 'he', 'my' → 'his', lùi thì 'am' → 'was', và đổi 'today' → 'that day'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Let's drink some warm water after eating spicy food.",
+          "options": {
+            "A": "What about we drink some warm water after eating spicy food?",
+            "B": "How about to drink some warm water after eating spicy food?",
+            "C": "Why don't we drink some warm water after eating spicy food?",
+            "D": "Why not drinking some warm water after we eating spicy food?"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc gợi ý tương đương 'Let's + V' là 'Why don't we + V?' ('What/How about' phải đi với V-ing; 'Why not' đi với V nguyên mẫu).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Lucy and I / different opinions / but / we / still / get / each other",
+          "options": {
+            "A": "Lucy and I have different opinions, but we still get along each other.",
+            "B": "Lucy and I have different opinions, but we still get with each other.",
+            "C": "Lucy and I have different opinions, but we still get well with each other.",
+            "D": "Lucy and I have different opinions, but we still get on with each other."
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ đúng là 'get on with somebody' (hoặc 'get along with somebody') nghĩa là hòa thuận với ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Laura / suggested / go skiing / the Alps / Christmas",
+          "options": {
+            "A": "Laura suggested going skiing in the Alps at Christmas.",
+            "B": "Laura suggested we going skiing in the Alps in the Christmas.",
+            "C": "Laura suggested we going skiing into the Alps at Christmas.",
+            "D": "Laura suggested to skiing outside the Alps on the Christmas."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'suggest + V-ing' ('suggested going skiing'), đi cùng giới từ địa điểm 'in the Alps' và dịp lễ 'at Christmas'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 16",
+      "media_url": "/exam-media/pt16-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You don't need to wear a hard hat in this area.",
+            "B": "There is a hard hat in this area.",
+            "C": "This area provides hard hats.",
+            "D": "You must wear a hard hat in this area."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo ghi 'HARD HAT AREA' kèm biểu tượng người đội mũ bảo hộ → bắt buộc phải đội mũ bảo hộ trong khu vực này ('You must wear a hard hat in this area.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 16",
+      "media_url": "/exam-media/pt16-q30-notice.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "There may be ticket checks during your bus journey.",
+            "B": "Transport officers request you to buy a bus ticket.",
+            "C": "Transport officers have to keep your bus ticket.",
+            "D": "You can get your bus ticket from the transport officers."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo ghi 'Keep your bus ticket. Transport officers may request to see it at any time.' → có thể có kiểm tra vé bất cứ lúc nào trong chuyến đi xe buýt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>British English and American English are two variations of the English language that share many similarities, but also some <b><u>notable</u></b> differences in pronunciation, vocabulary and grammar.</p><p>The pronunciation of American English is one of the biggest differences. One of the most noticeable differences is the pronunciation of R. The British tend to pronounce R in the middle and end of words very softly, but Americans like to stress it. Spelling is another difference. Americans often spell many verbs ending with a -t sound by using -ed as in burnt (BE) and burned (AE). In both of these cases, the -t is pronounced. British prefer to spell -ise with an S but Americans prefer to spell it as it is pronounced with a Z. There are even differences in vocabulary. Americans use the word \"pants\" for \"trousers\" and \"apartment\" for \"flat\".</p><p>Grammar is another area of difference. The British are more likely to use formal speech, such as \"shall\", while Americans prefer the more informal version, \"will\". You may hear the British say \"needn't\" but Americans would almost always use \"don't need to\". In spite of these differences, the <b><u>vast</u></b> majority of language points are the same in both variations.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt16-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "British and American English are identical in all aspects.",
+            "B": "British and American English have key differences but many similarities.",
+            "C": "There are different ways to pronounce British and American English.",
+            "D": "There are different variations of the English language around the world."
+          },
+          "correct_answer": "B",
+          "explanation": "Cả đoạn mở đầu và câu kết đều khẳng định tiếng Anh Anh và tiếng Anh Mỹ có những khác biệt đáng chú ý nhưng vẫn có rất nhiều điểm tương đồng → B đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>notable</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "important",
+            "B": "easy",
+            "C": "unimportant",
+            "D": "difficult"
+          },
+          "correct_answer": "A",
+          "explanation": "'notable' (đáng chú ý, nổi bật, quan trọng) gần nghĩa nhất với 'important'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What does the writer use to give more explanations to each point?",
+          "options": {
+            "A": "numbers",
+            "B": "symbols",
+            "C": "examples",
+            "D": "quotes (other people's words)"
+          },
+          "correct_answer": "C",
+          "explanation": "Ở mỗi điểm khác biệt (phát âm, chính tả, từ vựng, ngữ pháp), tác giả đều đưa ra ví dụ cụ thể ('burnt/burned', 'pants/trousers', 'shall/will'...) → C đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which example is NOT mentioned in the text?",
+          "options": {
+            "A": "pronunciation of R",
+            "B": "fluency",
+            "C": "spelling of -ed",
+            "D": "apartment vs. flat"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc đề cập đến phát âm âm R, chính tả đuôi -ed và từ vựng 'apartment vs. flat', không hề nhắc đến 'fluency' (sự trôi chảy) → B đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What final comment does the author make about differences between American and British English?",
+          "options": {
+            "A": "There are no differences in vocabulary and grammar.",
+            "B": "There is only a slight difference in pronunciation.",
+            "C": "Most language points are the same.",
+            "D": "Differences are more important than similarities."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu cuối bài viết: 'In spite of these differences, the vast majority of language points are the same in both variations.' → C đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>vast</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "large",
+            "B": "unlimited",
+            "C": "huge",
+            "D": "small"
+          },
+          "correct_answer": "D",
+          "explanation": "'vast' (rộng lớn, đại đa số) trái nghĩa với 'small' (nhỏ, ít).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt16-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>England's traditions have been around for hundreds, even thousands of years. English cuisine is {{1}} that English people are proud to keep alive.</p><p>Typical English cuisine has developed over many centuries, and people say that fish and chips is the most English dish of all. It is believed that fish and chips appeared in England in the 19th century. {{2}} Since then, people have considered fish and chips to be England's national dish, and it is now a common takeaway in the United Kingdom.</p><p>The basic ingredients of the dish are fried fish served with chips. {{3}} Fish and chips is served hot as the main dish in England. Although there is oil and carbohydrates in fish and chips, it is healthier than other takeaway dishes. Now there are fish and chip shops in many countries, and it is {{4}} in other countries, too. Preserving and promoting fish and chips is the way English people keep themselves associated with the past.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "becoming more and more popular",
+        "B": "among the deep-rooted traditions",
+        "C": "The earliest fish and chip shop opened in London during the 1860s.",
+        "D": "People in different places may add peas, vinegar, lemon, or ketchup."
+      },
+      "questions": [
+        {
+          "id": "pt16-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Nối tiếp sau 'English cuisine is...' và làm tiền tố cho mệnh đề quan hệ 'that English people are proud to keep alive' → B ('among the deep-rooted traditions').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Tiếp nối mốc thời gian thế kỷ 19 và dẫn sang 'Since then' (Kể từ đó) → C ('The earliest fish and chip shop opened in London during the 1860s.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu trước giới thiệu nguyên liệu cơ bản (cá chiên và khoai tây chiên) → câu D bổ sung các món ăn kèm/gia vị tùy từng nơi ('peas, vinegar, lemon, or ketchup').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt16-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'it is' cần cụm V-ing tiếp diễn mang nghĩa ngày càng phổ biến → A ('becoming more and more popular').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

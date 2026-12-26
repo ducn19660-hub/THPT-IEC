@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT12",
+  "exam_title": "Practice Test 12 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt12-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>c</u>ampus",
+            "B": "<u>c</u>oral",
+            "C": "<u>c</u>raft",
+            "D": "<u>c</u>entral"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'central' /ˈsentrəl/ phát âm là /s/, còn các từ khác (campus, coral, craft) phát âm là /k/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "fr<u>a</u>grance",
+            "B": "<u>a</u>nxiety",
+            "C": "est<u>a</u>blish",
+            "D": "st<u>a</u>ndard"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'fragrance' /ˈfreɪɡrəns/ phát âm là /eɪ/, còn trong 'anxiety', 'establish', 'standard' phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "observe",
+            "B": "grassland",
+            "C": "career",
+            "D": "correct"
+          },
+          "correct_answer": "B",
+          "explanation": "'grassland' /ˈɡrɑːslænd/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (observe, career, correct) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "functional",
+            "B": "habitat",
+            "C": "decisive",
+            "D": "pesticide"
+          },
+          "correct_answer": "C",
+          "explanation": "'decisive' /dɪˈsaɪsɪv/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (functional, habitat, pesticide) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The government is making an effort to ______ pollution levels in major cities.",
+          "options": {
+            "A": "control",
+            "B": "stop",
+            "C": "keep",
+            "D": "protect"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'control pollution levels' nghĩa là kiểm soát mức độ ô nhiễm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "To achieve lasting success, one must invest ______ effort over a long period of time.",
+          "options": {
+            "A": "much",
+            "B": "many",
+            "C": "few",
+            "D": "little"
+          },
+          "correct_answer": "A",
+          "explanation": "'effort' là danh từ không đếm được và ngữ cảnh mang nghĩa tích cực (đầu tư nhiều nỗ lực) → dùng 'much'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "He wishes he ______ more time to finish reading the book we discussed in class last week.",
+          "options": {
+            "A": "has",
+            "B": "had",
+            "C": "will have",
+            "D": "have"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước ở hiện tại (S + wish + S + V-ed/V2) → dùng 'had'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The city council is building a new metro system ______ will reduce traffic in the downtown area.",
+          "options": {
+            "A": "what",
+            "B": "who",
+            "C": "that",
+            "D": "where"
+          },
+          "correct_answer": "C",
+          "explanation": "Đại từ quan hệ thay thế cho vật ('a new metro system') và làm chủ ngữ cho 'will reduce' → dùng 'that'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "John: \"Do you think public transportation is reliable here?\"\nLinh: \"Yes, I've never had to wait longer than 5 minutes!\"\nJohn: \"______\"",
+          "options": {
+            "A": "That's good to know!",
+            "B": "I'll take a taxi instead.",
+            "C": "Thank you for the advice.",
+            "D": "No worries."
+          },
+          "correct_answer": "A",
+          "explanation": "Linh cung cấp thông tin tích cực rằng giao thông công cộng rất đáng tin cậy → John đáp lại tự nhiên nhất bằng 'That's good to know!' (Thật tốt khi biết điều đó!).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The more we practise speaking English, ______ we become at expressing ourselves clearly.",
+          "options": {
+            "A": "the more confidently",
+            "B": "the most confident",
+            "C": "the more confident",
+            "D": "more confident"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc so sánh kép 'The more ..., the more + adj' và động từ nối 'become' đi với tính từ → dùng 'the more confident'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Many visitors to Viet Nam enjoy learning about the country's rich history and cultural ______.",
+          "options": {
+            "A": "influence",
+            "B": "heritage",
+            "C": "language",
+            "D": "manner"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm danh từ cố định: 'cultural heritage' (di sản văn hóa).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "If we don't take care of the environment, the future generations ______ the consequences.",
+          "options": {
+            "A": "will face",
+            "B": "would face",
+            "C": "facing",
+            "D": "faces"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở tương lai: If + S + V(hiện tại đơn), S + will + V → dùng 'will face'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "advertisement",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2 font-medium'>Join our exciting Summer Sports Camp!</p><ul class='list-disc pl-5 mb-2 space-y-1'><li><b>Date:</b> 1st July – 31st July</li><li><b>Time:</b> 8:00 A.M. – 1:00 P.M.</li><li><b>Location:</b> City Sports Centre</li></ul><p class='mb-2'>This camp is perfect for students aged 5 to 16 years old. You can learn {{1}} new sports such as volleyball and basketball. Our coaches will help you {{2}} your skills. We provide all the necessary equipment, and snacks will be available {{3}} breaks. The camp is a great way to stay {{4}} and make new friends during the summer.</p><p class='mb-1'><b>Price:</b> $100 per week</p><p>For more information, please contact us at 084 008 008 or visit our website at <u>www.sportscamp.com</u>.</p>",
+      "passage_title": "Summer Sports Camp",
+      "passage_genre": "advertisement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "a",
+            "B": "Ø",
+            "C": "the",
+            "D": "an"
+          },
+          "correct_answer": "B",
+          "explanation": "'new sports' là danh từ đếm được số nhiều nói chung, không xác định → không dùng mạo từ ('Ø').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "build",
+            "B": "improve",
+            "C": "create",
+            "D": "construct"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ tự nhiên: 'improve your skills' (cải thiện/nâng cao kỹ năng của bạn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "for",
+            "B": "on",
+            "C": "during",
+            "D": "between"
+          },
+          "correct_answer": "C",
+          "explanation": "'during breaks' nghĩa là trong suốt các giờ nghỉ giải lao.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "action",
+            "B": "activity",
+            "C": "actively",
+            "D": "active"
+          },
+          "correct_answer": "D",
+          "explanation": "Động từ nối 'stay' đi với tính từ → 'stay active' (duy trì sự năng động).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Smartphones have become an essential part of our daily lives. They help us communicate, work, and entertain ourselves. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Additionally, we can use them to access the Internet, check emails, and use various apps.</p><p><b>b.</b> Firstly, making calls and sending messages are very convenient with a smartphone.</p><p><b>c.</b> However, we should be careful not to spend too much time on them to avoid negative effects.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "a-b-c",
+            "C": "b-c-a",
+            "D": "c-a-b"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự mạch lạc: (b) 'Firstly' nêu lợi ích đầu tiên (gọi điện, nhắn tin) → (a) 'Additionally' bổ sung thêm công dụng → (c) 'However' nêu lưu ý mặt trái.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Therefore, smartphones are tools that should be used wisely and in moderation.",
+            "B": "However, smartphones have no benefits and should be avoided completely.",
+            "C": "So, people should spend all their time using smartphones every day.",
+            "D": "Finally, we decided to stop using smartphones because they are unnecessary."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn văn nêu cả lợi ích và cảnh báo không dùng quá nhiều → câu kết A ('Vì vậy, điện thoại thông minh là công cụ nên được sử dụng khôn ngoan và điều độ') tổng kết hợp lý nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Living in the city has many advantages, but there are also some challenges. One of the biggest {{1}} is that everything you need is close by. You can easily find shops, restaurants, hospitals, and schools. Public transportation, like buses and trains, makes it simple {{2}} around the city without needing a car. Cities also {{3}} more job opportunities, so many people move there to find a good job.</p><p>{{4}}, city life can be stressful. The streets are often crowded, and traffic jams happen almost every day. There is also a lot of noise and air pollution, which can be tiring. {{5}} problem is the high cost of living. Many people have to work long hours just to pay for rent, food, and other daily {{6}}. In conclusion, living in the city gives people many opportunities, but it also comes with difficulties.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "benefits",
+            "B": "threats",
+            "C": "convenience",
+            "D": "access"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau 'One of the biggest' cần danh từ đếm được số nhiều mang nghĩa tích cực (lợi ích) → dùng 'benefits'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "get",
+            "B": "to getting",
+            "C": "getting",
+            "D": "to get"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'make it + adj + to V' → 'makes it simple to get around' (giúp việc đi lại trở nên đơn giản).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "support",
+            "B": "offer",
+            "C": "give",
+            "D": "deliver"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'offer job opportunities' (mang lại/cung cấp cơ hội việc làm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Although",
+            "B": "However",
+            "C": "Moreover",
+            "D": "Because"
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển ý từ thuận lợi sang khó khăn của cuộc sống thành thị và đứng trước dấu phẩy → dùng trạng từ liên kết 'However'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "Other",
+            "B": "Others",
+            "C": "The others",
+            "D": "Another"
+          },
+          "correct_answer": "D",
+          "explanation": "Trước danh từ đếm được số ít 'problem' → dùng 'Another' (Một vấn đề khác).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "prices",
+            "B": "earnings",
+            "C": "expenses",
+            "D": "spends"
+          },
+          "correct_answer": "C",
+          "explanation": "'daily expenses' nghĩa là các chi phí sinh hoạt hàng ngày.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"I like to drink coffee in the morning because it helps me wake up,\" he said.",
+          "options": {
+            "A": "He said he liked to drink coffee in the morning because it helped him wake up.",
+            "B": "He said he likes to drink coffee in the morning because it helps him wake up.",
+            "C": "He said he likes to drink coffee in the morning because it helped him wake up.",
+            "D": "He said he liked to drink coffee in the morning because it helps him wake up."
+          },
+          "correct_answer": "A",
+          "explanation": "Khi chuyển sang câu tường thuật với động từ tường thuật ở quá khứ ('said'), cần lùi thì cả hai động từ ('like' → 'liked', 'helps' → 'helped') và đổi đại từ ('I' → 'he', 'me' → 'him').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "They have been working as teachers for over ten years in a small village.",
+          "options": {
+            "A": "They have been working in a small village as teachers for almost ten years.",
+            "B": "They will teach in a small village for over ten years soon.",
+            "C": "They have taught in a small village for over ten years before moving away.",
+            "D": "They have been teaching in a small village for more than a decade."
+          },
+          "correct_answer": "D",
+          "explanation": "'working as teachers' đồng nghĩa với 'teaching', và 'for over ten years' đồng nghĩa với 'for more than a decade' (hơn một thập kỷ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "students / prepare / carefully / pass / difficult exam / end of this year",
+          "options": {
+            "A": "The students are preparing carefully to pass the difficult exam at the end of this year.",
+            "B": "The students were preparing carefully to pass the difficult exam in the end of this year.",
+            "C": "The students have prepared carefully to pass the difficult exam on the end of this year.",
+            "D": "The students prepare carefully to pass the difficult exam for the end of this year."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm giới từ chỉ thời điểm chính xác là 'at the end of this year' (vào cuối năm nay), đi cùng thì Hiện tại tiếp diễn 'are preparing' diễn tả quá trình đang diễn ra.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "People / celebrate / festival / every year / honour / their ancestors / together",
+          "options": {
+            "A": "People celebrate the festival every year at honouring their ancestors together.",
+            "B": "People were celebrating the festival every year for honour their ancestors together.",
+            "C": "People celebrate the festival every year to honour their ancestors together.",
+            "D": "People will celebrate the festival every year in honouring their ancestors together."
+          },
+          "correct_answer": "C",
+          "explanation": "'every year' dùng thì Hiện tại đơn ('celebrate') và chỉ mục đích dùng 'to + V nguyên mẫu' ('to honour their ancestors').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 12",
+      "media_url": "/exam-media/pt12-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Running in the hallway is not allowed to ensure safety and prevent accidents.",
+            "B": "Running is encouraged in the hallway to get to classes faster.",
+            "C": "Students are allowed to run in the hallway when it's not crowded.",
+            "D": "Walking slowly is forbidden, so students must move quickly in the hallway."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo ghi 'NO RUNNING IN THE HALLWAY' kèm hình người chạy bị gạch chéo → cấm chạy trong hành lang để đảm bảo an toàn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "A skirt has gone missing from the changing room.\nIf found, please hand it in to the school secretary."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You should see the school secretary if you left the skirt in the changing room.",
+            "B": "Someone has lost a skirt in the changing room and is asking to have it returned.",
+            "C": "It's not possible to bring skirts into the changing room at this time.",
+            "D": "The school is providing skirts in case anyone has lost theirs in the changing room."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo nói có một chiếc váy bị thất lạc trong phòng thay đồ và nhờ ai tìm thấy nộp lại cho thư ký trường → phương án B diễn đạt chính xác nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Electronic devices have become an essential part of modern life, especially for teenagers. Devices such as smartphones, tablets, and laptops are commonly used for communication, entertainment, and studying. While these gadgets offer many benefits, overuse can lead to negative effects on health and well-being. Spending too much time on electronic devices can cause eye strain, headaches, and sleep disturbances. Moreover, excessive screen time is often linked to a <b><u>sedentary</u></b> lifestyle, which can contribute to weight gain and other health problems.</p><p>Despite these risks, electronic devices are <b><u>valuable</u></b> tools when used wisely. For instance, they can help students research information for their homework or attend online classes. Additionally, smartphones and apps can be useful for setting reminders, managing time, and staying organised. However, it's important to set limits on usage. Experts recommend that teens take regular breaks from screens and limit recreational screen time to two hours a day. Maintaining a balance between using electronic devices and other activities, such as playing sports or spending time outdoors, is crucial for overall well-being.</p><p>By being mindful of their screen time and incorporating healthy habits, teenagers can enjoy the benefits of technology without experiencing its downsides.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt12-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Electronic devices should be banned for teenagers.",
+            "B": "Electronic devices are useful but should be used in moderation.",
+            "C": "Electronic devices cause serious health problems in teenagers.",
+            "D": "Electronic devices are the main source of entertainment for teens."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc nêu cả tác hại khi lạm dụng lẫn giá trị hữu ích của thiết bị điện tử, và nhấn mạnh cần sử dụng có giới hạn, cân bằng → phương án B đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>sedentary</u> in paragraph 1 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "active",
+            "B": "unhealthy",
+            "C": "still",
+            "D": "comfortable"
+          },
+          "correct_answer": "A",
+          "explanation": "'sedentary' (ít vận động, ngồi nhiều) trái nghĩa với 'active' (năng động, tích cực vận động).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>valuable</u> in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "useful",
+            "B": "cheap",
+            "C": "rare",
+            "D": "dangerous"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong ngữ cảnh 'valuable tools' (những công cụ có giá trị/hữu ích), 'valuable' gần nghĩa nhất với 'useful'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "Overuse of electronic devices can lead to sleep problems.",
+            "B": "Electronic devices help students with their studies.",
+            "C": "Experts recommend limiting recreational screen time to four hours a day.",
+            "D": "Taking breaks from screen time is important for teens' health."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nêu các chuyên gia khuyến nghị giới hạn thời gian giải trí trên màn hình tối đa 2 giờ mỗi ngày ('two hours a day'), không phải 4 giờ → C sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-reading-q5",
+          "order_in_group": 5,
+          "prompt": "From the passage, it can be inferred that ______.",
+          "options": {
+            "A": "all teenagers use electronic devices for more than two hours daily",
+            "B": "screen time should be balanced with physical activities",
+            "C": "using electronic devices is harmful in any situation",
+            "D": "teens should completely avoid electronic devices to stay healthy"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc nhấn mạnh việc duy trì sự cân bằng giữa sử dụng thiết bị điện tử và các hoạt động như chơi thể thao, ra ngoài trời → suy ra được phương án B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, teenagers can benefit from electronic devices by ______.",
+          "options": {
+            "A": "using them for entertainment all day long",
+            "B": "ignoring the recommended screen time limits",
+            "C": "using them for studying and time management",
+            "D": "avoiding the use of smartphones for communication"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nêu rõ học sinh có thể dùng thiết bị để tra cứu bài tập, học trực tuyến, đặt lời nhắc và quản lý thời gian ('managing time') → C đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt12-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Our experiences shape who we are and teach us valuable lessons. Every event, whether positive or negative, leaves a mark on our lives. For example, travelling to new places helps us discover different cultures and traditions. {{1}}. This experience broadens our minds and gives us new perspectives.</p><p>Another important experience in life is facing challenges. {{2}}. Overcoming these obstacles teaches us important life skills, such as patience and resilience. Whether it's a difficult exam or {{3}}, challenges help us grow.</p><p>Furthermore, relationships are an essential part of our experiences. Spending time with family and friends allows us to {{4}}. They make life more meaningful and enjoyable. These connections offer support during tough times and create wonderful memories that stay with us forever.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "build strong connections",
+        "B": "It helps us appreciate different ways of living and thinking",
+        "C": "We face obstacles that make us stronger",
+        "D": "learning a new skill"
+      },
+      "questions": [
+        {
+          "id": "pt12-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Câu trước nói về việc du lịch khám phá các nền văn hóa và truyền thống khác nhau → câu B ('It helps us appreciate different ways of living and thinking') tiếp nối trực tiếp ý này.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu sau nhắc đến 'these obstacles' (những trở ngại này) → câu C ('We face obstacles that make us stronger') giới thiệu từ 'obstacles'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cấu trúc song song 'Whether it's a difficult exam or + cụm danh từ/V-ing' → D ('learning a new skill').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt12-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'allows us to' cần động từ nguyên mẫu và câu sau nhắc 'These connections' → A ('build strong connections').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

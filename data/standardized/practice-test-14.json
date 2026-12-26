@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT14",
+  "exam_title": "Practice Test 14 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt14-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>a</u>ffect",
+            "B": "f<u>a</u>bric",
+            "C": "<u>a</u>nnual",
+            "D": "p<u>a</u>ckage"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'affect' /əˈfekt/ phát âm là /ə/, còn trong 'fabric', 'annual', 'package' phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "pre<u>s</u>erve",
+            "B": "ob<u>s</u>erve",
+            "C": "con<u>s</u>erve",
+            "D": "de<u>s</u>erve"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'conserve' /kənˈsɜːv/ phát âm là /s/, còn trong 'preserve', 'observe', 'deserve' phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "around",
+            "B": "grassland",
+            "C": "career",
+            "D": "correct"
+          },
+          "correct_answer": "B",
+          "explanation": "'grassland' /ˈɡrɑːslænd/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (around, career, correct) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "relaxing",
+            "B": "projector",
+            "C": "develop",
+            "D": "volunteer"
+          },
+          "correct_answer": "D",
+          "explanation": "'volunteer' /ˌvɒlənˈtɪə(r)/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (relaxing, projector, develop) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Living in a big city offers many ______, such as access to better education and healthcare.",
+          "options": {
+            "A": "disadvantages",
+            "B": "challenges",
+            "C": "benefits",
+            "D": "risks"
+          },
+          "correct_answer": "C",
+          "explanation": "Giáo dục và chăm sóc y tế tốt hơn là những lợi ích ('benefits') của việc sống ở thành phố lớn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "They ______ in this city for five years, but they still don't know all the neighbourhoods.",
+          "options": {
+            "A": "live",
+            "B": "lived",
+            "C": "have lived",
+            "D": "are living"
+          },
+          "correct_answer": "C",
+          "explanation": "Trạng ngữ 'for five years' kết hợp với mốc hiện tại ('still don't know') → dùng thì Hiện tại hoàn thành 'have lived'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Going for a walk in nature is ______ relaxing than staying indoors all day.",
+          "options": {
+            "A": "more",
+            "B": "most",
+            "C": "fewer",
+            "D": "the more"
+          },
+          "correct_answer": "A",
+          "explanation": "So sánh hơn với tính từ dài 'relaxing' có 'than' → dùng 'more' ('more relaxing than').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ hard, you will achieve all your academic goals without a doubt.",
+          "options": {
+            "A": "study",
+            "B": "studied",
+            "C": "will study",
+            "D": "studies"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1: mệnh đề If chia ở thì Hiện tại đơn với chủ ngữ 'you' → dùng 'study'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Hoa: \"I have just received a scholarship to study abroad.\"\nTom: \"______\"",
+          "options": {
+            "A": "Wow, congratulations on your achievement!",
+            "B": "No worries, it's just a scholarship.",
+            "C": "Thanks for letting me know. I must go now.",
+            "D": "My pleasure. That's the least I can do."
+          },
+          "correct_answer": "A",
+          "explanation": "Hoa báo tin vui vừa nhận học bổng du học → Tom chúc mừng bằng 'Wow, congratulations on your achievement!'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Ha Long Bay is one of the most beautiful ______ in Viet Nam, attracting thousands of visitors every year.",
+          "options": {
+            "A": "forests",
+            "B": "monuments",
+            "C": "mountains",
+            "D": "landmarks"
+          },
+          "correct_answer": "D",
+          "explanation": "'landmarks' (danh lam thắng cảnh / địa danh nổi tiếng) phù hợp nhất để mô tả Vịnh Hạ Long.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ more time to prepare for the upcoming English test next week.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "will have",
+            "D": "have had"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước cho hiện tại (S + wish + S + V-ed/V2) → dùng 'had'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "She asked me how ______ her presentation skills for the upcoming competition.",
+          "options": {
+            "A": "improving",
+            "B": "to improving",
+            "C": "improve",
+            "D": "to improve"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'từ để hỏi (how/what/where...) + to V' → 'how to improve'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Looking to practise English in {{1}} friendly, engaging environment? Our English Club welcomes members of all levels, from beginner to advanced, with fun activities to {{2}} your language skills and confidence!</p><p class='mb-1 font-medium'>How to join:</p><ol class='list-decimal pl-5 mb-2 space-y-1'><li>Visit our page on the school website.</li><li>Fill {{3}} the membership form.</li><li>Come along to our {{4}} session.</li></ol><p>Apply by month's end! Don't miss this chance to improve and make friends. Contact us at +8498888.</p>",
+      "passage_title": "Join the English Club – New Members Welcome!",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "a",
+            "B": "the",
+            "C": "an",
+            "D": "Ø"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước danh từ đếm được số ít 'environment' có tính từ 'friendly' bắt đầu bằng phụ âm /f/ → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "boost",
+            "B": "raise",
+            "C": "lift",
+            "D": "support"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'boost your language skills and confidence' (nâng cao kỹ năng ngôn ngữ và sự tự tin).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "up",
+            "B": "off",
+            "C": "down",
+            "D": "in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'fill in a form' nghĩa là điền vào mẫu đơn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "introduce",
+            "B": "introducing",
+            "C": "introduced",
+            "D": "introductory"
+          },
+          "correct_answer": "D",
+          "explanation": "Trước danh từ 'session' cần tính từ → 'introductory session' (buổi giới thiệu/làm quen).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Our family's Tet celebration this year was very special. We decided to celebrate the holiday by following all the traditional customs. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> After that, we visited our relatives to wish them good health and happiness and then we came back home to prepare a special dinner.</p><p><b>b.</b> We started the day by cleaning the house carefully to welcome good luck for the new year.</p><p><b>c.</b> In the evening, we sat together to enjoy the meal, feeling thankful for another year.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "a-c-b",
+            "C": "b-c-a",
+            "D": "a-b-c"
+          },
+          "correct_answer": "A",
+          "explanation": "Theo trình tự thời gian trong ngày: (b) 'started the day' dọn nhà → (a) 'After that' đi chúc Tết họ hàng rồi về nấu bữa tối đặc biệt → (c) 'In the evening' cùng nhau thưởng thức bữa ăn đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Then we visited some old friends to wish them a happy new year.",
+            "B": "It was a beautiful way to start the new year together as a family.",
+            "C": "To begin with, Tet is the most important holiday in Vietnamese culture.",
+            "D": "In sum, we had to prepare some dishes for the family dinner."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B ('Đó là một cách thật đẹp để cả gia đình cùng nhau khởi đầu năm mới') khép lại trọn vẹn cảm xúc ấm áp của câu chuyện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Robots are becoming a big part of our world. They are used in many fields, like industry, medicine, and even our homes. In factories, robots can do {{1}} tasks quickly and accurately, which saves time and reduces human error. In hospitals, robotic surgery allows doctors to {{2}} complex operations with high precision. In our homes, robots help with daily chores, such as vacuuming and even assisting the elderly.</p><p>Robots are also helpful in dangerous jobs. {{3}}, they can go into areas that are unsafe for humans, like deep underwater or into a fire to rescue people. They are also used in space exploration, {{4}} they can perform tasks that would be impossible for humans.</p><p>However, there are concerns {{5}} robots taking jobs from people. As robots become more advanced, some fear that they will replace workers in many fields. Despite these concerns, robots are becoming {{6}} in our lives, and their use is likely to grow in the future. It's an exciting time for technology, and robots could make our lives easier in many ways.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "repetitive",
+            "B": "intelligent",
+            "C": "gentle",
+            "D": "strange"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong nhà máy, robot làm các công việc lặp đi lặp lại ('repetitive tasks') nhanh chóng và chính xác.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "show",
+            "B": "perform",
+            "C": "behave",
+            "D": "work"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định trong y học: 'perform operations' (thực hiện các ca phẫu thuật).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "In case",
+            "B": "Even though",
+            "C": "So that",
+            "D": "For example"
+          },
+          "correct_answer": "D",
+          "explanation": "Đưa ra ví dụ minh họa cho các công việc nguy hiểm (lặn sâu dưới nước, vào đám cháy cứu người) → dùng 'For example'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "which",
+            "B": "when",
+            "C": "that",
+            "D": "where"
+          },
+          "correct_answer": "D",
+          "explanation": "Trạng từ quan hệ chỉ nơi chốn/lĩnh vực (trong lĩnh vực thám hiểm không gian, nơi chúng có thể thực hiện các nhiệm vụ...) → dùng 'where'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "with",
+            "B": "of",
+            "C": "about",
+            "D": "from"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm giới từ cố định: 'concerns about something' (những lo ngại về điều gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "more and most common",
+            "B": "less and less common",
+            "C": "more and more common",
+            "D": "even most common"
+          },
+          "correct_answer": "C",
+          "explanation": "So sánh lũy tiến tăng dần với tính từ 'common': 'more and more common' (ngày càng phổ biến).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'm working on a big project, so I'll be busy this weekend,\" he explained.",
+          "options": {
+            "A": "He explained that he would be busy that weekend due to a big project he is working on.",
+            "B": "He explained he was busy this weekend because of his big project.",
+            "C": "He explained that he was working on a big project and would be busy that weekend.",
+            "D": "He explained he is working on a big project that keeps him busy all this week."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển sang câu tường thuật: lùi thì 'am working' → 'was working', 'will be' → 'would be', và đổi trạng từ thời gian 'this weekend' → 'that weekend'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Despite his injury, he managed to complete the race in first place.",
+          "options": {
+            "A": "Even though he was injured, he was able to finish the race first.",
+            "B": "His injury didn't prevent him from taking part in the race with others.",
+            "C": "Finishing first in the race was possible because he overcame his injury.",
+            "D": "He was injured, so he didn't complete the race and become the champion."
+          },
+          "correct_answer": "A",
+          "explanation": "'Despite his injury' = 'Even though he was injured'; 'managed to complete the race in first place' = 'was able to finish the race first'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Planet Earth / call / Blue Planet / cover / water / land",
+          "options": {
+            "A": "Planet Earth, also calling the Blue Planet, is covered with water and land.",
+            "B": "Planet Earth, is also called the Blue Planet, is covered with water and land.",
+            "C": "Planet Earth, (which is) also called the Blue Planet, is covered with water and land.",
+            "D": "Planet Earth that is also called the Blue Planet is covered with water and land."
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định bổ nghĩa cho danh từ riêng 'Planet Earth' ở dạng bị động ('which is also called', có thể rút gọn thành 'also called'), không dùng 'that' sau danh từ riêng xác định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Children / past / play / traditional outdoor games / hide-and-seek / marbles",
+          "options": {
+            "A": "Children in the past play a lot of traditional outdoor games like hide-and-seek and marbles.",
+            "B": "Children in the past were playing various traditional outdoor games such as hide-and-seek and marbles.",
+            "C": "Children in the past played many traditional outdoor games of hide-and-seek and marbles.",
+            "D": "Children in the past played a lot of traditional outdoor games such as hide-and-seek and marbles."
+          },
+          "correct_answer": "D",
+          "explanation": "Thói quen trong quá khứ ('in the past') chia Quá khứ đơn ('played') và liệt kê ví dụ dùng 'such as' → phương án D chính xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 14",
+      "media_url": "/exam-media/pt14-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "No crossing here.",
+            "B": "No stepping on the surface.",
+            "C": "No wearing shoes.",
+            "D": "No running inside."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo hình tròn gạch chéo lên bàn chân đang bước lên bề mặt mang nghĩa cấm giẫm/bước lên bề mặt ('No stepping on the surface.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "NO OUTSIDE FOOD OR DRINKS"
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Guests are welcome to bring their food and drinks.",
+            "B": "Outside food and drinks are sold outside only.",
+            "C": "Food and drinks from outside are permitted.",
+            "D": "Only food and drinks purchased at this location are allowed."
+          },
+          "correct_answer": "D",
+          "explanation": "'NO OUTSIDE FOOD OR DRINKS' (Không mang đồ ăn, thức uống từ bên ngoài vào) đồng nghĩa với việc chỉ đồ ăn thức uống mua tại đây mới được phép sử dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Energy is the fundamental force that powers our world and shapes our daily lives. It fuels our homes, transportation, and industries, making the modern conveniences we rely on possible. Without a steady supply of energy, our societies would come to a halt.</p><p>Energy comes in many forms – from the electricity that lights up our homes to the fuel that propels our vehicles. Each type of energy has unique properties and applications. Renewable sources like solar, wind, and hydro are becoming increasingly important as we seek to reduce our environmental impact and build a more <b><u>sustainable</u></b> future.</p><p>Conserving energy is crucial for protecting our planet. By using energy more efficiently and tapping into renewable sources, we can help mitigate climate change and preserve natural resources for generations to come. Understanding energy is not just about keeping the lights on – it's about securing a better tomorrow.</p><p>As the global demand for energy continues to grow, the need to develop innovative, eco-friendly solutions becomes ever more pressing. The choices we make today about how we produce and consume energy will have profound implications for the future of our world.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt14-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main purpose of energy?",
+          "options": {
+            "A": "To power our entertainment devices.",
+            "B": "To fuel our daily lives and activities.",
+            "C": "To heat and cool our homes.",
+            "D": "To reduce our environmental impact."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 nêu rõ: 'Energy is the fundamental force that powers our world and shapes our daily lives. It fuels our homes, transportation, and industries...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>sustainable</u> in the passage is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "renewable",
+            "B": "eco-friendly",
+            "C": "decreasing",
+            "D": "efficient"
+          },
+          "correct_answer": "C",
+          "explanation": "'sustainable' (bền vững, duy trì lâu dài) trái nghĩa với 'decreasing' (đang giảm dần/suy giảm); các từ còn lại đều mang nghĩa tích cực.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What is the main benefit of renewable energy sources?",
+          "options": {
+            "A": "They are more affordable.",
+            "B": "They are easier to produce.",
+            "C": "They are sustainable and eco-friendly.",
+            "D": "They provide more energy."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 chỉ ra năng lượng tái tạo giúp giảm tác động môi trường và xây dựng tương lai bền vững → C đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Why is conserving energy important?",
+          "options": {
+            "A": "To save money on utility bills.",
+            "B": "To reduce our carbon footprint and protect the environment.",
+            "C": "To increase the overall energy supply for a better tomorrow.",
+            "D": "To power more devices in our homes."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: 'Conserving energy is crucial for protecting our planet... mitigate climate change and preserve natural resources' → B đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What is the main reason for understanding energy?",
+          "options": {
+            "A": "To maximise our energy consumption.",
+            "B": "To reduce our reliance on fossil fuels.",
+            "C": "To meet the increasing demand for power.",
+            "D": "To make more informed choices about energy use."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 3 và 4 giải thích hiểu biết về năng lượng nhằm bảo đảm tương lai tốt đẹp hơn thông qua những lựa chọn sáng suốt về sản xuất và tiêu thụ năng lượng → D đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "Renewable energy sources have no impact on climate change.",
+            "B": "Energy powers our homes, transportation, and industries.",
+            "C": "Conserving energy is important for protecting the environment.",
+            "D": "The demand for energy is increasing globally."
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc khẳng định nguồn năng lượng tái tạo giúp giảm nhẹ biến đổi khí hậu ('help mitigate climate change'), chứ không phải không có tác động gì → A sai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt14-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Protecting the environment is important for everyone, and there are many simple ways we can help. First, we can reduce waste by recycling and reusing materials. {{1}}. Another way to protect the environment is to use less energy. We can turn off lights and unplug devices {{2}}. Using energy-efficient appliances also helps save electricity.</p><p>Additionally, we can choose to walk, bike, or use public transport instead of driving a car. {{3}}. Planting trees is another great way to help the environment. Trees absorb carbon dioxide and provide oxygen, making the air fresher. {{4}}. Simple actions like fixing leaks and taking shorter showers can save a lot of water. By making these small changes in our daily lives, we can all contribute to a healthier planet.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Finally, we should be mindful of our water usage",
+        "B": "This helps save natural resources and reduce pollution",
+        "C": "when they are not in use",
+        "D": "This reduces air pollution and helps keep our air clean"
+      },
+      "questions": [
+        {
+          "id": "pt14-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Tiếp nối ý tái chế và tái sử dụng vật liệu → câu B ('This helps save natural resources and reduce pollution').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Hoàn chỉnh câu 'We can turn off lights and unplug devices...' bằng mệnh đề trạng ngữ chỉ thời gian → C ('when they are not in use').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nêu tác dụng của việc đi bộ, đi xe đạp, dùng giao thông công cộng thay vì lái ô tô → D ('This reduces air pollution and helps keep our air clean').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt14-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Câu sau nói về việc sửa chỗ rò rỉ và tắm nhanh hơn để tiết kiệm nước → cần câu mở ý A ('Finally, we should be mindful of our water usage').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

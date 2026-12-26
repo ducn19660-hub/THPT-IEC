@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT3",
+  "exam_title": "Practice Test 3 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt3-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "rou<u>gh</u>",
+            "B": "tou<u>gh</u>",
+            "C": "cou<u>gh</u>ing",
+            "D": "nei<u>gh</u>bour"
+          },
+          "correct_answer": "D",
+          "explanation": "'gh' trong 'neighbour' là âm câm, còn trong 'rough', 'tough', 'coughing' phát âm là /f/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "m<u>ou</u>ntain",
+            "B": "c<u>ou</u>nty",
+            "C": "w<u>ou</u>nded",
+            "D": "d<u>ou</u>btful"
+          },
+          "correct_answer": "C",
+          "explanation": "'ou' trong 'wounded' phát âm là /uː/, còn trong 'mountain', 'county', 'doubtful' phát âm là /aʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "police",
+            "B": "fragrance",
+            "C": "moment",
+            "D": "fellow"
+          },
+          "correct_answer": "A",
+          "explanation": "'police' /pəˈliːs/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (fragrance, moment, fellow) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "anniversary",
+            "B": "appropriately",
+            "C": "accidentally",
+            "D": "opportunity"
+          },
+          "correct_answer": "B",
+          "explanation": "'appropriately' /əˈprəʊpriətli/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "We guarantee that you ______ with the performance of our new washing machine.",
+          "options": {
+            "A": "won't disappoint",
+            "B": "won't be disappointed",
+            "C": "will disappoint",
+            "D": "won't be disappointing"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be disappointed with something' (cảm thấy thất vọng với điều gì) ở thì Tương lai đơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "He is one of the most ______ people I have ever met. He never says anything interesting.",
+          "options": {
+            "A": "stressful",
+            "B": "preferable",
+            "C": "amazing",
+            "D": "boring"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu sau giải thích 'anh ấy chẳng bao giờ nói điều gì thú vị' → chọn tính từ 'boring' (nhàm chán).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "A museum should aim to ______ as well as educate.",
+          "options": {
+            "A": "enjoy",
+            "B": "entertain",
+            "C": "benefit",
+            "D": "please"
+          },
+          "correct_answer": "B",
+          "explanation": "'entertain as well as educate' (giải trí cũng như giáo dục) là cặp động từ thường đi cùng nhau.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "How ______ do you have, Mrs. Parker?",
+          "options": {
+            "A": "many luggage",
+            "B": "many luggages",
+            "C": "much luggage",
+            "D": "much luggages"
+          },
+          "correct_answer": "C",
+          "explanation": "'luggage' (hành lý) là danh từ không đếm được → dùng 'How much luggage'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ in the countryside right now; I'd go fishing in the river.",
+          "options": {
+            "A": "were",
+            "B": "am",
+            "C": "can be",
+            "D": "would be"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu ước trái với hiện tại ('right now'): dùng 'were' cho mọi ngôi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "When a volcano has been long ______ and its vent seems to be closed, it is said to be extinct.",
+          "options": {
+            "A": "acting",
+            "B": "active",
+            "C": "action",
+            "D": "inactive"
+          },
+          "correct_answer": "D",
+          "explanation": "Núi lửa được coi là đã tắt ('extinct') khi nó không hoạt động trong thời gian dài → dùng tính từ 'inactive'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "An investigation was made into the accident, ______ fifty people were killed.",
+          "options": {
+            "A": "for that",
+            "B": "while",
+            "C": "in which",
+            "D": "when"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định có giới từ: 'in the accident' → ', in which fifty people were killed'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- \"Do you mind carrying this box upstairs?\"\n- \"______\"",
+          "options": {
+            "A": "Not at all.",
+            "B": "No way.",
+            "C": "Why not?",
+            "D": "I do."
+          },
+          "correct_answer": "A",
+          "explanation": "Đáp lại câu nhờ vả 'Do you mind + V-ing?' theo nghĩa đồng ý giúp đỡ một cách lịch sự → dùng 'Not at all.' (Không phiền chút nào).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "suggestion",
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Different kinds of {{1}} should be classified for each road.</li><li>Maximum and minimum speed limits should be imposed on all roads.</li><li>Drivers should be absolutely {{2}} to drink before and while driving.</li><li>Pedestrians should use zebra crossings {{3}} crossing the roads.</li><li>Roads {{4}} bad condition need repairing and restoring at once.</li></ol>",
+      "passage_title": "Measures to Be Taken to Solve the Traffic Problem in Our City",
+      "passage_genre": "suggestion",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "bicycles",
+            "B": "vehicles",
+            "C": "drivers",
+            "D": "users"
+          },
+          "correct_answer": "B",
+          "explanation": "'Different kinds of vehicles' (Các loại phương tiện giao thông khác nhau) cần được phân làn cho từng tuyến đường.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "forbidden",
+            "B": "allowed",
+            "C": "impossible",
+            "D": "practical"
+          },
+          "correct_answer": "A",
+          "explanation": "'be forbidden to do something' (bị nghiêm cấm uống rượu bia trước và trong khi lái xe).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "where",
+            "B": "before",
+            "C": "when",
+            "D": "after"
+          },
+          "correct_answer": "C",
+          "explanation": "'when crossing the roads' (khi băng qua đường — rút gọn 'when they cross the roads').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "at",
+            "B": "for",
+            "C": "with",
+            "D": "in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm giới từ cố định: 'in bad condition' (trong tình trạng xuống cấp/hư hỏng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Community gardens are becoming more popular in towns and cities. These are shared spaces where people from the community can grow vegetables, fruits, and flowers together. It's a great way to promote healthy living and bring people closer. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Besides, working in the garden is a fun and relaxing activity: people find it rewarding to plant seeds, take care of the plants, and watch them grow.</p><p><b>b.</b> Community gardens also help reduce stress and build strong relationships between neighbours.</p><p><b>c.</b> Urban farming allows people to have access to fresh and healthy food. In these gardens, people learn how to grow their own food, which can save money and improve their diet.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "b-c-a",
+            "C": "c-a-b",
+            "D": "b-a-c"
+          },
+          "correct_answer": "C",
+          "explanation": "(c) Nêu lợi ích đầu tiên (nguồn thực phẩm sạch, tiết kiệm tiền) → (a) 'Besides...' (Bên cạnh đó, làm vườn vui vẻ thư giãn) → (b) 'also help...' (Đồng thời giảm căng thẳng và gắn kết hàng xóm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Community gardens are becoming more and more popular in big cities around the world.",
+            "B": "Urban farming is a simple but effective way to improve both health and social connections in a local community.",
+            "C": "It is convenient for city dwellers to get access to community gardens and do what they like to do there.",
+            "D": "Urban farming is one of the ways for teens to set up their business and make a lot of money."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B tóm gọn trọn vẹn cả 2 lợi ích lớn nhất đã phân tích trong đoạn: cải thiện sức khỏe ('health') và kết nối cộng đồng ('social connections').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Traditional Vietnamese food has always been fresh, healthy, and full of flavour. In the past, most meals were {{1}} at home using ingredients from local markets or family farms. Rice was (and still is) the main staple food. {{2}} meals included rice, vegetables, and sometimes fish, pork or chicken. Meals were often simple, but always shared with family.</p><p>Today, Vietnamese food has stayed {{3}} to its roots, but there are some changes. Many families still cook traditional dishes at home, but fast food and Western cuisine are becoming {{4}}, especially in big cities. You can now find pizza, burgers, and fried chicken in many places, along with traditional street food. Supermarkets and online {{5}} make it easy for people to get both Vietnamese and international food. Despite these modern changes, many people still prefer {{6}} dishes, and family meals continue to be an important part of daily life in Viet Nam.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "prepared",
+            "B": "arranged",
+            "C": "performed",
+            "D": "completed"
+          },
+          "correct_answer": "A",
+          "explanation": "'prepare meals' (chuẩn bị, nấu bữa ăn) — dùng dạng bị động 'were prepared'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Original",
+            "B": "Creative",
+            "C": "Typical",
+            "D": "Particular"
+          },
+          "correct_answer": "C",
+          "explanation": "'Typical meals' (những bữa ăn điển hình/thông thường) gồm cơm, rau và cá/thịt.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "true",
+            "B": "truly",
+            "C": "trueness",
+            "D": "untrue"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'stay true to one's roots' (giữ vững bản sắc/cội nguồn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "as popular",
+            "B": "more popular",
+            "C": "less popular",
+            "D": "most popular"
+          },
+          "correct_answer": "B",
+          "explanation": "Diễn tả xu hướng ngày càng phổ biến hơn ở các thành phố lớn → dùng so sánh hơn 'more popular'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "delivery food services",
+            "B": "services food delivery",
+            "C": "services delivery food",
+            "D": "food delivery services"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm danh từ ghép chuẩn: 'online food delivery services' (dịch vụ giao đồ ăn trực tuyến).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "homegrown",
+            "B": "homemade",
+            "C": "homestay",
+            "D": "homeward"
+          },
+          "correct_answer": "B",
+          "explanation": "'homemade dishes' (các món ăn tự nấu tại nhà) phù hợp nhất với ngữ cảnh bữa cơm gia đình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Sorry madam, looking after visitors' belongings is not my duty.\"",
+          "options": {
+            "A": "He apologized for not taking care of visitors' belongings.",
+            "B": "He said he was not responsible for looking after visitors' belongings.",
+            "C": "He promised he would take care of visitors' belongings.",
+            "D": "He asked me if looking after visitors' belongings was his duty."
+          },
+          "correct_answer": "B",
+          "explanation": "'is not my duty' (không phải nhiệm vụ của tôi) đồng nghĩa với 'was not responsible for...' (không chịu trách nhiệm trông giữ...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "He plays table tennis better than anyone I know.",
+          "options": {
+            "A": "He is one of the good table tennis players I know.",
+            "B": "I know someone playing table tennis better than him.",
+            "C": "He is the best table tennis player that I know.",
+            "D": "I know he plays table tennis better than someone."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển từ so sánh hơn với 'anyone' sang so sánh nhất: 'the best table tennis player that I know'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "garbage collector / take / rubbish / every day",
+          "options": {
+            "A": "The garbage collector takes our rubbish away every day.",
+            "B": "The garbage collector takes our rubbish in every day.",
+            "C": "Garbage collectors took their own rubbish away every day.",
+            "D": "The garbage collector was taking rubbish from us every day."
+          },
+          "correct_answer": "A",
+          "explanation": "Dấu hiệu 'every day' → Hiện tại đơn, cụm động từ 'take rubbish away' (thu gom rác đi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Avoid / dangerous places / such / windows / bookcases / earthquake",
+          "options": {
+            "A": "Avoid dangerous places such that windows and bookcases during an earthquake.",
+            "B": "Avoid dangerous places such as windows and bookcases from an earthquake.",
+            "C": "Avoid dangerous places from the windows and bookcases in an earthquake.",
+            "D": "Avoid dangerous places such as windows or bookcases during an earthquake."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc liệt kê 'such as' (như là) và giới từ chỉ thời điểm diễn ra sự kiện 'during an earthquake' (trong trận động đất).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 3",
+      "media_url": "/exam-media/pt3-q29-wet-floor.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Don't make the floor wet.",
+            "B": "Be careful as the floor is wet.",
+            "C": "Wet floor makes you cautious.",
+            "D": "Don't step on the wet floor."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'CAUTION: WET FLOOR' cảnh báo mọi người cẩn thận vì sàn nhà trơn ướt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 3",
+      "media_url": "/exam-media/pt3-q30-school-ahead.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "Who is this notice meant for?",
+          "options": {
+            "A": "Children",
+            "B": "Teachers",
+            "C": "Passengers",
+            "D": "Drivers"
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'School Entrance ahead — Dead slow' nhắc người lái xe ('Drivers') giảm tốc độ thật chậm vì phía trước là cổng trường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>For centuries, humans have wondered if life exists on other planets. With advancements in technology, this question is closer to being answered than ever before. Scientists have discovered thousands of planets outside our solar system, some of <b><u>which</u></b> have conditions that could support life. These planets are called \"exoplanets,\" and they orbit stars just like Earth orbits the Sun.</p><p>One of the most important factors for life is water. Many scientists believe that if water exists on another planet, life could exist there too. In recent years, telescopes have found signs of water on a few <b><u>distant</u></b> planets, raising hopes that we are not alone in the universe. Another exciting idea is the possibility of life on moons in our own solar system. For example, Europa, one of Jupiter's moons, has a thick layer of ice on its surface. Underneath that ice, there may be oceans of liquid water, which could provide the perfect environment for life to exist.</p><p>Even though we have not found life yet, the search continues. <b><u>Missions</u></b> are being planned to explore these distant worlds in more detail. In the future, we may discover that life exists in places we never imagined.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt3-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The word <u>which</u> in paragraph 1 refers to ______.",
+          "options": {
+            "A": "scientists",
+            "B": "planets",
+            "C": "solar system",
+            "D": "conditions"
+          },
+          "correct_answer": "B",
+          "explanation": "'thousands of planets outside our solar system, some of which...' → 'which' thay thế cho 'planets'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>distant</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "remote",
+            "B": "alone",
+            "C": "near",
+            "D": "visible"
+          },
+          "correct_answer": "C",
+          "explanation": "'distant' (xa xôi) trái nghĩa với 'near' (gần).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What can be inferred about the possibility of life on Europa, one of Jupiter's moons?",
+          "options": {
+            "A": "There may be liquid water under Europa's ice.",
+            "B": "There is absolutely no water on Europa.",
+            "C": "Europa is too cold for any life to exist.",
+            "D": "The environment on Europa is perfect for life to exist."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nói: 'Underneath that ice, there may be oceans of liquid water, which could provide the perfect environment...' (có thể tồn tại nước lỏng, chưa khẳng định chắc chắn như D).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT TRUE according to the passage?",
+          "options": {
+            "A": "Some exoplanets have conditions that could support life.",
+            "B": "Scientists have found living creatures on Europa.",
+            "C": "Telescopes have detected signs of water on distant planets.",
+            "D": "Europa is a moon that might have oceans under its ice."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc khẳng định 'Even though we have not found life yet' nên chưa hề tìm thấy sinh vật sống trên Europa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>Missions</u> in paragraph 3 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "provisions",
+            "B": "creatures",
+            "C": "tasks",
+            "D": "ideas"
+          },
+          "correct_answer": "C",
+          "explanation": "'Missions' (nhiệm vụ, sứ mệnh thám hiểm) gần nghĩa nhất với 'tasks'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, why is water important for finding life on other planets?",
+          "options": {
+            "A": "Water can destroy harmful bacteria on planets.",
+            "B": "Water makes the planet warmer.",
+            "C": "Water attracts living creatures from Earth.",
+            "D": "Water is vital for life, so if it exists, life could exist there too."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 nêu rõ: 'One of the most important factors for life is water. Many scientists believe that if water exists on another planet, life could exist there too.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt3-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>One of the craziest festivals in the world is La Tomatina, held in Buñol, Spain. This wild event takes place on the last Wednesday of August and is famous for its massive tomato fight. {{1}} to participate in this fun and messy celebration.</p><p>The festival begins with a big truck delivering ripe tomatoes, and when the signal is given, chaos erupts! {{2}} It's advisable to wear old clothes because everyone ends up covered in red pulp. The festival started in the 1940s as a way for locals to have fun, {{3}}. After the tomato fight, the streets are washed clean, and everyone enjoys the spirit of friendship and joy. {{4}}; it's a unique way to bring people together and have a fantastic time!</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "La Tomatina is not just a crazy food fight",
+        "B": "Thousands of people from all over the world gather in the small town",
+        "C": "and it has grown into a huge event with music, dancing, and laughter",
+        "D": "Participants throw tomatoes at each other, creating a colourful, soggy scene."
+      },
+      "questions": [
+        {
+          "id": "pt3-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Cần mệnh đề đứng trước 'to participate in...' → B ('Thousands of people from all over the world gather in the small town').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Mô tả cảnh hỗn loạn ngay sau khi có hiệu lệnh bắt đầu ném cà chua → D ('Participants throw tomatoes at each other, creating a colourful, soggy scene.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp sau dấu phẩy kể về sự phát triển từ thập niên 1940 đến nay → C ('and it has grown into a huge event with music, dancing, and laughter').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt3-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Đứng trước dấu chấm phẩy để nhấn mạnh ý nghĩa lễ hội → A ('La Tomatina is not just a crazy food fight').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

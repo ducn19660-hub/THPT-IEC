@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT13",
+  "exam_title": "Practice Test 13 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt13-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>a</u>fter",
+            "B": "<u>a</u>dvice",
+            "C": "<u>a</u>gree",
+            "D": "<u>a</u>fraid"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'after' /ˈɑːftə(r)/ phát âm là /ɑː/, còn các từ khác (advice, agree, afraid) phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sa<u>l</u>mon",
+            "B": "a<u>l</u>most",
+            "C": "beha<u>l</u>f",
+            "D": "wa<u>l</u>k"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'l' trong 'almost' /ˈɔːlməʊst/ được phát âm là /l/, còn trong 'salmon' /ˈsæmən/, 'behalf' /bɪˈhɑːf/ và 'walk' /wɔːk/ là âm câm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "attract",
+            "B": "destroy",
+            "C": "level",
+            "D": "occur"
+          },
+          "correct_answer": "C",
+          "explanation": "'level' /ˈlevl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (attract, destroy, occur) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "mechanical",
+            "B": "evaporate",
+            "C": "academy",
+            "D": "mathematics"
+          },
+          "correct_answer": "D",
+          "explanation": "'mathematics' /ˌmæθəˈmætɪks/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (mechanical, evaporate, academy) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "I can't go out with you now because I ______ my homework.",
+          "options": {
+            "A": "don't finish",
+            "B": "isn't finishing",
+            "C": "haven't finished",
+            "D": "won't finish"
+          },
+          "correct_answer": "C",
+          "explanation": "Diễn tả hành động chưa hoàn thành kéo dài tới hiện tại và ảnh hưởng đến hiện tại ('can't go out now') → dùng thì Hiện tại hoàn thành 'haven't finished'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "They worked for three hours, and then they stopped ______ a rest.",
+          "options": {
+            "A": "have",
+            "B": "having",
+            "C": "to having",
+            "D": "to have"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'stop to V' nghĩa là dừng việc đang làm lại để làm việc khác ('stopped to have a rest' = dừng làm việc để nghỉ ngơi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "You may take ______ you please.",
+          "options": {
+            "A": "whatever books what",
+            "B": "whatever books",
+            "C": "any books whatever",
+            "D": "which books whatever"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'whatever + danh từ + S + V' (bất kỳ cuốn sách nào bạn thích) → dùng 'whatever books'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "He was born blind. But despite his ______, he managed to become one of the top pop singers.",
+          "options": {
+            "A": "ability",
+            "B": "enabling",
+            "C": "inability",
+            "D": "disability"
+          },
+          "correct_answer": "D",
+          "explanation": "'disability' (sự khuyết tật) phù hợp với ngữ cảnh 'born blind' (mù bẩm sinh).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Keep ______ me! I've got a terrible cold, and I don't want to give it to you.",
+          "options": {
+            "A": "up with",
+            "B": "away from",
+            "C": "out of",
+            "D": "on with"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'keep away from somebody' nghĩa là tránh xa ai đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Unselfishness, loyalty, trust and sympathy are some ______ for true friendship.",
+          "options": {
+            "A": "characters",
+            "B": "things",
+            "C": "qualities",
+            "D": "ideas"
+          },
+          "correct_answer": "C",
+          "explanation": "'qualities' (những phẩm chất) phù hợp nhất với các đức tính vị tha, trung thành, tin tưởng và cảm thông.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "______ lay eggs, but some give birth to live young.",
+          "options": {
+            "A": "Most insects",
+            "B": "Although most insects",
+            "C": "Despite most insects",
+            "D": "Most insects that"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong câu đã có liên từ đối lập 'but' nên không dùng thêm 'Although'/'Despite'; chỉ cần cụm danh từ làm chủ ngữ 'Most insects'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Robert: \"______\"\nMary: \"I'd love to, but I have an extra class tonight.\"",
+          "options": {
+            "A": "Would you like to go to the prom with me tonight?",
+            "B": "Should you go to the prom with me tonight?",
+            "C": "Would you want to go to the prom with me?",
+            "D": "Do you think we must go to the prom tonight?"
+          },
+          "correct_answer": "A",
+          "explanation": "Mary từ chối lịch sự lời mời ('I'd love to, but...') → câu hỏi phù hợp nhất là lời mời 'Would you like to go to the prom with me tonight?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Hello everyone!</p><p class='mb-2'>We have some exciting news! This Saturday, we will have a fun school picnic at the park. Please join us at 10 a.m. {{1}} your favourite snacks and drinks. We will play games and enjoy the {{2}}. Don't forget your hats and sunscreen!</p><p class='mb-2'>If you want to help, please talk to your teacher. We {{3}} volunteers for games and setting up. Remember, this is a great {{4}} to have fun and make new friends.</p><p>We hope to see you all there! Thank you, and have a great day!</p>",
+      "passage_title": "School Picnic Announcement",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Fetch",
+            "B": "Hold",
+            "C": "Bring",
+            "D": "Carry"
+          },
+          "correct_answer": "C",
+          "explanation": "'Bring your favourite snacks and drinks' nghĩa là hãy mang theo đồ ăn nhẹ và thức uống yêu thích của bạn đến buổi dã ngoại.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "sunshine",
+            "B": "sunbeam",
+            "C": "sunblock",
+            "D": "sunburn"
+          },
+          "correct_answer": "A",
+          "explanation": "'enjoy the sunshine' (tận hưởng ánh nắng mặt trời) là cụm từ phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "can",
+            "B": "must",
+            "C": "may",
+            "D": "need"
+          },
+          "correct_answer": "D",
+          "explanation": "Trước danh từ 'volunteers' cần ngoại động từ thường → 'We need volunteers' (Chúng tôi cần tình nguyện viên).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "option",
+            "B": "chance",
+            "C": "possibility",
+            "D": "prospect"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ tự nhiên: 'a great chance to do something' (một cơ hội tuyệt vời để làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Teenage life is a special time filled with changes and new experiences. During these years, teenagers go to school, learn important subjects, and make friends. Many enjoy joining clubs or playing sports after school, which helps them stay active and meet new people. At home, they spend time with family but also value their independence. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> However, this time can also be challenging, as they face pressure from school and peers.</p><p><b>b.</b> Teenagers often like to listen to music, watch movies, and play video games.</p><p><b>c.</b> Social media is popular, as it allows them to connect with friends and share their lives online.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "a-c-b",
+            "C": "c-a-b",
+            "D": "b-c-a"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự hợp lý: (b) Nêu sở thích giải trí của thanh thiếu niên → (c) Bổ sung thói quen dùng mạng xã hội để kết nối → (a) 'However' chuyển sang khía cạnh áp lực và thử thách.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Generally, teenage life is a mixture of fun, learning, and personal growth.",
+            "B": "Playing sports and games is one of many teenagers' leisure time activities.",
+            "C": "Otherwise, this is a hard time for most of young people to cope with.",
+            "D": "Many teenagers prefer to go out to join in social activities with their friends."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A ('Nhìn chung, tuổi thiếu niên là sự kết hợp giữa niềm vui, học tập và trưởng thành cá nhân') khái quát trọn vẹn cả niềm vui lẫn thử thách của đoạn văn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Science and technology play a big role in our daily lives. Science helps us understand the world around us. It teaches us about plants, animals, and the universe. {{1}}, scientists study how the weather works and how diseases spread. This knowledge helps us stay healthy and safe.</p><p>Technology is how we use science to make tools and machines. Computers, smartphones, and the Internet are all {{2}} of technology. They make {{3}} and help us learn new things. With the Internet, we can find information quickly and connect with people from different countries.</p><p>In schools, students learn about science and technology to prepare {{4}} the future. They do experiments, build robots, and explore new ideas. This learning is important because it helps them solve problems, like finding {{5}} or improving healthcare. Overall, science and technology are essential for progress, helping us improve our lives and {{6}} the world better. Embracing these fields can lead to exciting opportunities and discoveries.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "In addition",
+            "B": "For example",
+            "C": "In particular",
+            "D": "To illustrate"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu này đưa ra ví dụ minh họa cho việc khoa học giúp ta hiểu thế giới xung quanh → dùng 'For example'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "products",
+            "B": "produce",
+            "C": "productive",
+            "D": "productions"
+          },
+          "correct_answer": "A",
+          "explanation": "Máy tính, điện thoại thông minh và Internet đều là những sản phẩm ('products') của công nghệ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "easy communication",
+            "B": "communicating easily",
+            "C": "communication easier",
+            "D": "easier communication"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'make + O + adj' → 'make communication easier' (làm cho việc giao tiếp dễ dàng hơn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "in",
+            "B": "into",
+            "C": "for",
+            "D": "on"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ cố định: 'prepare for something' (chuẩn bị cho tương lai).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "energy sources clean",
+            "B": "energy clean sources",
+            "C": "sources clean energy",
+            "D": "clean energy sources"
+          },
+          "correct_answer": "D",
+          "explanation": "Trật tự cụm danh từ chuẩn: tính từ ('clean') + danh từ phụ ('energy') + danh từ chính ('sources') → 'clean energy sources' (các nguồn năng lượng sạch).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "understand",
+            "B": "believe",
+            "C": "recognise",
+            "D": "consider"
+          },
+          "correct_answer": "A",
+          "explanation": "'understand the world better' (hiểu thế giới rõ hơn) khớp với ý ở đoạn đầu bài đọc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Be careful with the knife or you'll hurt yourself.",
+          "options": {
+            "A": "If you are not careful with the knife, you'll hurt yourself.",
+            "B": "Hurt yourself or you are not careful with the knife.",
+            "C": "If you were not careful with the knife, you would hurt yourself.",
+            "D": "Be careful with the knife and hurt yourself at the same time."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu mệnh lệnh + 'or' + will chuyển sang câu điều kiện loại 1 phủ định: 'If you are not careful with the knife, you'll hurt yourself.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Although the weather was bad, we went to school on time.",
+          "options": {
+            "A": "We didn't go to school late because the weather was bad.",
+            "B": "We were not late for school in spite of the bad weather.",
+            "C": "The weather was bad, and so we went to school on time.",
+            "D": "The weather was bad when it was time for us to go to school."
+          },
+          "correct_answer": "B",
+          "explanation": "'Although + mệnh đề' đổi sang 'in spite of + cụm danh từ' ('in spite of the bad weather'), và 'went to school on time' = 'were not late for school'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "it / get dark / they / decide / return home",
+          "options": {
+            "A": "When it got dark, they were deciding to return home.",
+            "B": "It was getting dark, and they decided to return home.",
+            "C": "As it is getting dark, they decided to return home.",
+            "D": "It has got dark when they decided to return home."
+          },
+          "correct_answer": "B",
+          "explanation": "Hòa hợp thì quá khứ: bối cảnh trời đang tối dần ('was getting dark' - Quá khứ tiếp diễn) và quyết định về nhà ('decided' - Quá khứ đơn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "use / play football / famous team / too old / play / now",
+          "options": {
+            "A": "He used the football to play in a famous team and he is too old to play now.",
+            "B": "He is used to playing for a famous team, but he is too old to play now.",
+            "C": "He uses to play football for a famous team, but he is too old to play now.",
+            "D": "He used to play football for a famous team, but he is too old to play now."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'used to + V nguyên mẫu' diễn tả thói quen/việc từng làm trong quá khứ nhưng nay không còn nữa ('too old to play now').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 13",
+      "media_url": "/exam-media/pt13-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Get out of the theme park.",
+            "B": "Go this way to the theme park.",
+            "C": "The theme park is open now.",
+            "D": "There is a free theme park ahead."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển chỉ dẫn ghi 'Theme Park' kèm mũi tên chỉ hướng sang phải → đi lối này để đến công viên giải trí ('Go this way to the theme park.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": {
+        "title": "JOIN US FOR COMMUNITY DAY!",
+        "body": "Date: Saturday, April 15\nTime: 10 A.M. – 4 P.M.\nLocation: City Square\nFood, games, and fun for all!"
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the announcement say?",
+          "options": {
+            "A": "The Community Day is on a weekday.",
+            "B": "The games and fun will go on until night.",
+            "C": "There is free food for children.",
+            "D": "All community members can join the games."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo diễn ra vào thứ Bảy (cuối tuần, loại A), kết thúc lúc 4 P.M. (loại B), không nói đồ ăn miễn phí riêng cho trẻ em (loại C); dòng 'Food, games, and fun for all!' khớp với phương án D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In today's rapidly advancing world of technology, one field that has captured the imagination of people everywhere is artificial intelligence (AI). AI refers to the ability of machines and computers to perform tasks that typically require human intelligence, such as learning, problem-solving, and decision-making.</p><p>One of the most exciting aspects of AI is the way it is <b><u>transforming</u></b> our lives. From personalised recommendations on our favourite streaming platforms to self-driving cars navigating the roads, AI is becoming increasingly integrated into our daily activities. This is thanks to the development of machine learning, a type of AI that allows systems to learn and improve from data without being explicitly programmed.</p><p>However, the integration of AI technology also raises important questions. There are concerns about privacy, the potential for bias, and the impact on jobs as AI systems become more advanced. It is crucial that we address these concerns and ensure that the benefits of AI are distributed fairly and its risks are <b><u>minimised</u></b>.</p><p>Despite these challenges, the potential of AI to improve our lives is undeniable. In fields like healthcare and scientific research, AI has the power to make groundbreaking discoveries and enhance our well-being. As we continue to explore the frontiers of AI, it is essential that we do so with a focus on ethics, transparency, and the betterment of humanity.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt13-reading-q1",
+          "order_in_group": 1,
+          "prompt": "How is AI defined in the paragraph?",
+          "options": {
+            "A": "The ability of machines to programme themselves to serve humans",
+            "B": "The ability of machines to have human intelligence",
+            "C": "The ability of machines to defeat humans",
+            "D": "The ability of machines to perform tasks requiring human intelligence"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 1 định nghĩa trực tiếp: 'AI refers to the ability of machines and computers to perform tasks that typically require human intelligence...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-reading-q2",
+          "order_in_group": 2,
+          "prompt": "One of the most exciting aspects of AI is its ability to ______.",
+          "options": {
+            "A": "transform our daily lives",
+            "B": "make groundbreaking discoveries",
+            "C": "learn and improve from data",
+            "D": "increase integration"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu đầu đoạn 2 nêu rõ: 'One of the most exciting aspects of AI is the way it is transforming our lives.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>transforming</u> in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "developing",
+            "B": "increasing",
+            "C": "reducing",
+            "D": "changing"
+          },
+          "correct_answer": "D",
+          "explanation": "'transforming' (biến đổi, thay đổi hoàn toàn) gần nghĩa nhất với 'changing'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What are some of the concerns raised about the integration of AI technology?",
+          "options": {
+            "A": "Privacy, bias and impact on jobs.",
+            "B": "Power to make groundbreaking discoveries.",
+            "C": "Fairness and distribution of benefits.",
+            "D": "Integration into our daily activities."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 3 nêu rõ: 'There are concerns about privacy, the potential for bias, and the impact on jobs...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>minimised</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "reduced",
+            "B": "maximised",
+            "C": "challenged",
+            "D": "limited"
+          },
+          "correct_answer": "B",
+          "explanation": "'minimised' (giảm thiểu tối đa) trái nghĩa với 'maximised' (tối đa hóa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the main idea of paragraph 4?",
+          "options": {
+            "A": "AI poses significant risks that outweigh its potential benefits.",
+            "B": "AI is a temporary trend that will eventually fade away.",
+            "C": "AI has the potential to improve our lives in numerous ways.",
+            "D": "AI is limited to certain industries and not applicable to everyday life."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu chủ đề đoạn 4 khẳng định: 'Despite these challenges, the potential of AI to improve our lives is undeniable.' → phương án C đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt13-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>One famous art piece is the \"Mona Lisa,\" painted by Leonardo da Vinci. This painting shows a woman with a gentle smile, sitting against a beautiful landscape. The \"Mona Lisa\" is known for her mysterious expression, {{1}}. The artist used soft colours and delicate brush strokes, giving the painting a lifelike quality. {{2}}.</p><p>{{3}}, where it attracts millions of visitors each year. Many people visit the museum to see the \"Mona Lisa\" because it is a symbol of art and beauty. People admire the way da Vinci captured the woman's eyes and smile, making her seem alive. {{4}}. Overall, this artwork is not just a painting; it is a piece of history that connects us to the past and shows the talent of a great artist.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "The background features mountains and a winding river, adding depth to the scene",
+        "B": "The \"Mona Lisa\" has inspired many artists and continues to be a topic of discussion",
+        "C": "which makes many people curious about her story",
+        "D": "The painting is located in the Louvre Museum in Paris, France"
+      },
+      "questions": [
+        {
+          "id": "pt13-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Đứng sau dấu phẩy để bổ nghĩa cho mệnh đề trước ('known for her mysterious expression') → mệnh đề quan hệ C ('which makes many people curious about her story').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Đoạn 1 miêu tả bức họa và phong cảnh phía sau → câu A ('The background features mountains and a winding river, adding depth to the scene') bổ sung chi tiết phần nền bức tranh.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Vế sau có ', where it attracts millions of visitors' và 'visit the museum' → cần mệnh đề giới thiệu bảo tàng ở câu D ('The painting is located in the Louvre Museum in Paris, France').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt13-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Kết nối sau ý người xem ngưỡng mộ tài năng của da Vinci và dẫn sang câu tổng kết 'Overall, this artwork...' → câu B ('The \"Mona Lisa\" has inspired many artists and continues to be a topic of discussion').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

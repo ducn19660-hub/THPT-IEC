@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT9",
+  "exam_title": "Practice Test 9 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt9-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "arti<u>s</u>an",
+            "B": "pur<u>s</u>ue",
+            "C": "phy<u>s</u>ical",
+            "D": "plea<u>s</u>ant"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 's' trong 'pursue' phát âm là /s/, còn trong 'artisan', 'physical', 'pleasant' phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "p<u>o</u>le",
+            "B": "c<u>o</u>ral",
+            "C": "br<u>o</u>chure",
+            "D": "borr<u>ow</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'coral' phát âm là /ɒ/, còn trong 'pole', 'brochure', 'borrow' phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "barefoot",
+            "B": "lifestyle",
+            "C": "campus",
+            "D": "career"
+          },
+          "correct_answer": "D",
+          "explanation": "'career' /kəˈrɪə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (barefoot, lifestyle, campus) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "occupy",
+            "B": "recognise",
+            "C": "decisive",
+            "D": "confidence"
+          },
+          "correct_answer": "C",
+          "explanation": "'decisive' /dɪˈsaɪsɪv/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (occupy, recognise, confidence) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Our school organized a list of fun activities for the summer camp, including sports, games, and ______.",
+          "options": {
+            "A": "museums",
+            "B": "reading",
+            "C": "competitions",
+            "D": "schedules"
+          },
+          "correct_answer": "C",
+          "explanation": "Liệt kê các hoạt động vui chơi tại trại hè theo cấu trúc song song danh từ số nhiều: 'sports, games, and competitions' (các cuộc thi đấu).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "She ______ play the piano every day when she was a child.",
+          "options": {
+            "A": "used",
+            "B": "was using",
+            "C": "use",
+            "D": "used to"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'used to + V-inf' diễn tả một thói quen trong quá khứ nhưng nay không còn nữa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Tom thinks studying history is ______ than watching movies.",
+          "options": {
+            "A": "boring",
+            "B": "more boring",
+            "C": "most boring",
+            "D": "as boring"
+          },
+          "correct_answer": "B",
+          "explanation": "Có từ 'than' và 'boring' là tính từ dài → dùng so sánh hơn 'more boring'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "If we ______ more books, we ______ our knowledge.",
+          "options": {
+            "A": "read - increase",
+            "B": "will read - increased",
+            "C": "reading - increased",
+            "D": "will read - will increase"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 0 diễn tả sự thật hiển nhiên: 'If + S + V (hiện tại đơn), S + V (hiện tại đơn)' → 'read - increase'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Anna is telling John about her weekend plans.\n- Anna: \"I'm going to visit the zoo this weekend!\"\n- John: \"______\"",
+          "options": {
+            "A": "Thanks for your advice.",
+            "B": "No worries.",
+            "C": "Sounds fun! Have a great time!",
+            "D": "How boring!"
+          },
+          "correct_answer": "C",
+          "explanation": "Khi bạn bè chia sẻ kế hoạch đi chơi cuối tuần, lời đáp lịch sự và hào hứng nhất là 'Sounds fun! Have a great time!' (Nghe vui đấy! Chúc bạn đi chơi vui vẻ!).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The city ______ is known for its beautiful parks and rivers is 100 kilometers south of Ha Noi.",
+          "options": {
+            "A": "where",
+            "B": "that",
+            "C": "what",
+            "D": "how"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần đại từ quan hệ làm chủ ngữ thay thế cho danh từ chỉ nơi chốn/sự vật 'The city' (đứng ngay trước động từ 'is known') → dùng 'that' (không dùng 'where').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Sara was ______ when she received the award for the best student.",
+          "options": {
+            "A": "excited",
+            "B": "surprising",
+            "C": "worthy",
+            "D": "afraid"
+          },
+          "correct_answer": "A",
+          "explanation": "Tính từ đuôi '-ed' ('excited' - hào hứng, phấn khích) dùng để mô tả cảm xúc của con người (Sara).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Drinking ______ of water while working out is important for staying hydrated.",
+          "options": {
+            "A": "a few",
+            "B": "a lot",
+            "C": "few",
+            "D": "no"
+          },
+          "correct_answer": "B",
+          "explanation": "'a lot of + danh từ không đếm được' ('a lot of water' - nhiều nước); 'a few / few' chỉ dùng với danh từ đếm được số nhiều.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Do not touch the person who is shocked.</li><li>Turn {{1}} electricity (unplug the device or turn off the circuit breaker).</li><li>Use {{2}} wooden stick or plastic object to {{3}} the person away from the electricity.</li><li>If they are not {{4}}, call emergency services.</li><li>Wait for help and stay calm.</li></ol>",
+      "passage_title": "What to Do if There is an Electric Shock at Home",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "off",
+            "B": "on",
+            "C": "down",
+            "D": "up"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'turn off' (ngắt, tắt nguồn điện).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "the",
+            "B": "a",
+            "C": "x (no article)",
+            "D": "an"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ đếm được số ít 'wooden stick' được nhắc đến lần đầu và bắt đầu bằng phụ âm /w/ → dùng 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "pull",
+            "B": "kick",
+            "C": "push",
+            "D": "carry"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng gậy gỗ hoặc vật bằng nhựa để đẩy ('push') nạn nhân ra khỏi nguồn điện an toàn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "breathe",
+            "B": "breath",
+            "C": "breathless",
+            "D": "breathing"
+          },
+          "correct_answer": "D",
+          "explanation": "Thì Hiện tại tiếp diễn ('If they are not breathing' - nếu họ không còn thở) → dùng 'breathing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Our community garden is a place where people come together to grow plants. It's a wonderful way to connect with neighbours and nature. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> During these times, they share gardening tips, help each other, and build friendships.</p><p><b>b.</b> Many residents enjoy spending time there after work or on weekends.</p><p><b>c.</b> As a result, the garden not only provides fresh vegetables but also strengthens our community.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-b-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "b-c-a"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: (b) Nhiều cư dân thích dành thời gian ở đó sau giờ làm hoặc cuối tuần → (a) 'During these times' (Trong những dịp này) họ chia sẻ kinh nghiệm làm vườn, kết bạn → (c) 'As a result' (Nhờ vậy) khu vườn vừa cung cấp rau sạch vừa gắn kết cộng đồng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Therefore, our community garden has become a special place for everyone.",
+            "B": "However, some people in our community dislike the garden's presence.",
+            "C": "In conclusion, the garden is rarely used by the local residents.",
+            "D": "Finally, we decided to close the garden due to lack of interest."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn văn mang giọng điệu tích cực về lợi ích của khu vườn cộng đồng → câu A ('Vì vậy, khu vườn cộng đồng đã trở thành một nơi đặc biệt đối với mọi người') tổng kết phù hợp nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Teenagers often feel a lot of pressure from many areas of their lives. One common {{1}} of pressure is school. Teens have to study hard and get good grades {{2}} their future, which can be stressful. They also face pressure from their friends to fit in. This can lead to doing things they don't really want to do, {{3}} wearing certain clothes or trying things such as smoking or drinking.</p><p>Social media adds even {{4}} pressure. Teens may feel like they need to look perfect or have the best life because of what they see online. This can make {{5}} with themselves.</p><p>It's important for teens to remember that they don't have to be perfect. Talking to a trusted adult, like a parent or teacher, can help them {{6}} stress. Finding healthy ways to relax, like sports or hobbies, is also a great way to deal with pressure.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "source",
+            "B": "effect",
+            "C": "method",
+            "D": "way"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'a common source of pressure' (một nguồn áp lực phổ biến).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "to prepare",
+            "B": "preparing",
+            "C": "to preparing",
+            "D": "prepare"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng động từ nguyên mẫu có 'to' ('to prepare') để chỉ mục đích (học chăm và đạt điểm cao để chuẩn bị cho tương lai).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "as",
+            "B": "like",
+            "C": "such",
+            "D": "same"
+          },
+          "correct_answer": "B",
+          "explanation": "'like' (như là) dùng trước danh động từ ('wearing certain clothes') để đưa ra ví dụ minh họa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "many",
+            "B": "more",
+            "C": "other",
+            "D": "less"
+          },
+          "correct_answer": "B",
+          "explanation": "'even more pressure' (thậm chí nhiều áp lực hơn nữa) bổ sung cho áp lực từ trường học và bạn bè ở đoạn trước.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "they are insecure",
+            "B": "insecure them",
+            "C": "them feel insecure",
+            "D": "them insecure"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'make + somebody + V (nguyên mẫu không to)' → 'make them feel insecure with themselves' (khiến họ cảm thấy tự ti về bản thân).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "ignore",
+            "B": "manage",
+            "C": "increase",
+            "D": "create"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'manage stress' (kiểm soát/quản lý căng thẳng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'm planning to cook dinner for my friends on Saturday, but I might change plans,\" she said.",
+          "options": {
+            "A": "She said she was planning to cook dinner for her friends on Saturday, but she might change plans.",
+            "B": "She said she is planning to cook dinner for her friends on Saturday, but she might change.",
+            "C": "She said she plans to cook dinner for her friends on Saturday, but she may change her mind.",
+            "D": "She said she was planning to cook dinner on Saturday for her friends, but she could change."
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển sang câu gián tiếp với động từ tường thuật 'said': lùi thì 'am planning' → 'was planning', giữ nguyên động từ khuyết thiếu 'might' và đủ ý 'change plans'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "We decided to visit Viet Nam after hearing so many wonderful things about its natural beauty.",
+          "options": {
+            "A": "We visited Viet Nam because we had heard a lot of wonderful things about its natural beauty.",
+            "B": "We heard many good things about Viet Nam's natural beauty but decided not to visit in the end.",
+            "C": "We decided to visit Viet Nam long ago, knowing it is famous for its stunning natural beauty.",
+            "D": "We are planning to visit Viet Nam now because we didn't know much about its natural beauty before."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A giữ đúng ý nghĩa và quan hệ nhân quả - thời gian (nghe nhiều điều tuyệt vời trước đó → dùng quá khứ hoàn thành 'had heard' → đến thăm Việt Nam).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Despite / study / English / for / two years, / they / still / struggle / with / the language.",
+          "options": {
+            "A": "Despite studying English for two years, they still struggle with the language.",
+            "B": "Despite studying English for two years, they have still struggled with the language.",
+            "C": "Despite they study English for two years, they still struggle with the language.",
+            "D": "Despite study English for two years, they are still struggling with the language."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau 'Despite' dùng danh động từ ('studying'), mệnh đề chính dùng thì Hiện tại đơn ('they still struggle') diễn tả thực tế hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "If / we / not / try / Vietnamese food / during / our visit, / we / miss / something special.",
+          "options": {
+            "A": "If we didn't try Vietnamese food during our visit, we will miss something special.",
+            "B": "If we don't try Vietnamese food during our visit, we will miss something special.",
+            "C": "If we don't try Vietnamese food during our visit, we would miss something special.",
+            "D": "If we aren't trying Vietnamese food during our visit, we would miss something special."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 diễn tả khả năng có thật ở tương lai: 'If + S + don't/doesn't + V, S + will + V'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 9",
+      "media_url": "/exam-media/pt9-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Visitors are allowed to access the construction area.",
+            "B": "People are warned to stay out of the construction area.",
+            "C": "You are permitted to enter the construction zone as needed.",
+            "D": "Visitors are encouraged to explore the construction site safely."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo ghi 'CONSTRUCTION AREA – KEEP OUT' cảnh báo mọi người không được đi vào khu vực công trường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": {
+        "title": "Hoa Mai School",
+        "body": "Cycling and scooters allowed, but students may not use skateboards to get to school."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Students are allowed to ride bikes and scooters but not skateboards.",
+            "B": "Students can use skateboards but must avoid bikes and scooters.",
+            "C": "All forms of transportation, including skateboards, are allowed.",
+            "D": "Bicycles, scooters, and skateboards are completely prohibited on campus."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo của trường Hoa Mai cho phép đi xe đạp và xe scooter, nhưng học sinh không được dùng ván trượt ('may not use skateboards') để đến trường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Ha Long Bay is one of Viet Nam's most famous natural attractions, located in the northeastern part of the country. Known for its <b><u>stunning</u></b> emerald waters and thousands of towering limestone islands topped with rainforests, Ha Long Bay has become a UNESCO World Heritage site. Tourists visit this bay not only for its natural beauty but also for its rich history and legends. According to local myths, the bay was formed when dragons <b><u>descended</u></b> from the heavens to protect the land from invaders. The dragons supposedly spat out jewels and jade, creating the islands and islets that dot the bay today.</p><p>Visitors to Ha Long Bay can enjoy a variety of activities, such as cruising on traditional wooden boats, kayaking between the limestone formations, and visiting ancient caves that are millions of years old. One of the most popular caves is Sung Sot Cave, known for its impressive stalactites and stalagmites. Ha Long Bay's tourism has steadily grown, attracting both local and international tourists. The best time to visit is from October to April when the weather is cooler and more pleasant.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt9-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "The myths and legends of Ha Long Bay",
+            "B": "The historical significance of Ha Long Bay",
+            "C": "Ha Long Bay as a popular tourist attraction in Viet Nam",
+            "D": "The challenges of visiting Ha Long Bay during the summer"
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc giới thiệu vị trí, vẻ đẹp thiên nhiên, truyền thuyết, các hoạt động du lịch và thời điểm lý tưởng tham quan Vịnh Hạ Long → chủ đề chính là Vịnh Hạ Long như một điểm du lịch nổi tiếng của Việt Nam.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>stunning</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "surprising",
+            "B": "boring",
+            "C": "beautiful",
+            "D": "strange"
+          },
+          "correct_answer": "C",
+          "explanation": "'stunning' (tuyệt đẹp, lộng lẫy) đồng nghĩa với 'beautiful'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>descended</u> in paragraph 1 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "rose",
+            "B": "fell",
+            "C": "dropped",
+            "D": "landed"
+          },
+          "correct_answer": "A",
+          "explanation": "'descended' (hạ xuống, đáp xuống từ trời) trái nghĩa với 'rose' (bay lên, tăng lên).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT TRUE according to the passage?",
+          "options": {
+            "A": "Ha Long Bay is located in the northeastern part of Viet Nam.",
+            "B": "Ha Long Bay is famous for its emerald waters and limestone islands.",
+            "C": "Sung Sot Cave is a popular cave with stalactites and stalagmites.",
+            "D": "The best time to visit Ha Long Bay is from June to August."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu cuối đoạn 2 nêu thời điểm tốt nhất để tham quan là từ tháng 10 đến tháng 4 ('from October to April'), nên D ('from June to August') sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-reading-q5",
+          "order_in_group": 5,
+          "prompt": "From the passage, it can be inferred that ______.",
+          "options": {
+            "A": "Ha Long Bay's tourism is declining due to poor weather conditions",
+            "B": "Ha Long Bay is visited by both local and international tourists",
+            "C": "there are no activities to do in Ha Long Bay other than sightseeing",
+            "D": "Ha Long Bay was created by natural forces without any legends"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 khẳng định 'Ha Long Bay's tourism has steadily grown, attracting both local and international tourists.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, tourists visiting Ha Long Bay can ______.",
+          "options": {
+            "A": "go hiking on the limestone islands",
+            "B": "visit a famous stalactite-filled cave called Sung Sot",
+            "C": "watch dragons create new islands in the bay",
+            "D": "swim in the bay year-round without worrying about weather"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 đề cập du khách có thể thăm các hang động cổ, trong đó nổi tiếng là Hang Sửng Sốt với nhũ đá và măng đá ấn tượng ('impressive stalactites and stalagmites').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt9-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Learning English is important for many people around the world. It is one of the most widely spoken languages and is often {{1}}. For students, knowing English can help them study abroad or access information from international sources. {{2}}, and there are also many online courses available.</p><p>One of the best ways to improve your English is to practise every day. {{3}}. Speaking with native speakers or joining a language exchange group can also help you gain confidence. It is important to focus on all skills: listening, speaking, reading, and writing.</p><p>Learning English can sometimes be difficult, especially with grammar rules and pronunciation. However, with patience and practice, it {{4}}. Many people find that learning English opens up new opportunities and allows them to connect with people from different countries and cultures.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "becomes easier over time",
+        "B": "You can read English books, watch movies or listen to music in English",
+        "C": "used for business, travel, and education",
+        "D": "Many schools teach English as a second language"
+      },
+      "questions": [
+        {
+          "id": "pt9-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau 'and is often' cần quá khứ phân từ tạo thể bị động → C ('used for business, travel, and education').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cần một mệnh đề hoàn chỉnh đứng trước ', and there are also many online courses available' → D ('Many schools teach English as a second language').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Câu trước khuyên nên luyện tập tiếng Anh mỗi ngày → B nêu các cách thực hành cụ thể (đọc sách, xem phim, nghe nhạc tiếng Anh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt9-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau chủ ngữ 'it' cần một cụm vị ngữ chia ở thì hiện tại đơn → A ('becomes easier over time').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

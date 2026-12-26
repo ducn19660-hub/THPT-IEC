@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT2",
+  "exam_title": "Practice Test 2 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt2-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "fail<u>ure</u>",
+            "B": "in<u>jure</u>",
+            "C": "na<u>ture</u>",
+            "D": "pleas<u>ure</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong 'failure' phần 'ure' phát âm là /jə(r)/ (với âm /j/), khác cách phát âm /ə(r)/ sau phụ âm /dʒ, tʃ, ʒ/ ở injure, nature, pleasure.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>ch</u>allenge",
+            "B": "ex<u>ch</u>ange",
+            "C": "<u>ch</u>arity",
+            "D": "<u>ch</u>ampagne"
+          },
+          "correct_answer": "D",
+          "explanation": "'ch' trong 'champagne' phát âm là /ʃ/, còn trong 'challenge', 'exchange', 'charity' phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "generous",
+            "B": "humorous",
+            "C": "continent",
+            "D": "construction"
+          },
+          "correct_answer": "D",
+          "explanation": "'construction' /kənˈstrʌkʃn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (generous, humorous, continent) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "attraction",
+            "B": "description",
+            "C": "counsellor",
+            "D": "inspector"
+          },
+          "correct_answer": "C",
+          "explanation": "'counsellor' /ˈkaʊnsələ(r)/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Nobody supports my plan to climb Everest. But, believe me, I ______ it!",
+          "options": {
+            "A": "do",
+            "B": "did",
+            "C": "have done",
+            "D": "will do"
+          },
+          "correct_answer": "D",
+          "explanation": "Diễn tả lời hứa/quyết tâm trong tương lai ('believe me') → dùng thì Tương lai đơn 'will do'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The captain wasn't keen ______ having the new player in the team.",
+          "options": {
+            "A": "about",
+            "B": "over",
+            "C": "on",
+            "D": "for"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định: 'be keen on + V-ing/N' (thích thú, hào hứng với việc gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "It is our father's birthday and we are going out for a meal to ______.",
+          "options": {
+            "A": "organize",
+            "B": "arrange",
+            "C": "observe",
+            "D": "celebrate"
+          },
+          "correct_answer": "D",
+          "explanation": "'celebrate' (ăn mừng, kỷ niệm) phù hợp với ngữ cảnh sinh nhật bố.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The tickets for the performance are ______ from the box office.",
+          "options": {
+            "A": "available",
+            "B": "acceptable",
+            "C": "found",
+            "D": "offered"
+          },
+          "correct_answer": "A",
+          "explanation": "'be available from...' (có sẵn để mua tại phòng vé).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "The Charity Foundation provides financial and ______ help for disabled children.",
+          "options": {
+            "A": "practice",
+            "B": "practised",
+            "C": "practical",
+            "D": "practising"
+          },
+          "correct_answer": "C",
+          "explanation": "Song song với tính từ 'financial' cần tính từ 'practical' (thiết thực) để bổ nghĩa cho danh từ 'help'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "______ hard she worked, Louise never managed to finish her homework on time.",
+          "options": {
+            "A": "Moreover",
+            "B": "However",
+            "C": "Although",
+            "D": "Despite"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc nhượng bộ: 'However + adj/adv + S + V' (Dù cô ấy làm việc chăm chỉ đến đâu...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "It is certain that the classes will be ______ tomorrow because of the heavy flood.",
+          "options": {
+            "A": "kept up",
+            "B": "called off",
+            "C": "cut down",
+            "D": "found out"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'call off' = cancel (hủy bỏ) các lớp học do lũ lụt nặng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- \"Congratulations on your winning!\"\n- \"______\"",
+          "options": {
+            "A": "You are a good friend",
+            "B": "You are welcome",
+            "C": "Thank you",
+            "D": "I'm very happy"
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời chúc mừng lịch sự và tự nhiên nhất là 'Thank you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "letter",
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Dear Richard,</p><p>Hi, my name is Duy Minh. I'm fourteen years old. I live with my parents and my little sister in a suburb of Bac Giang Town. Our house is only a short {{1}} from my school. My favourite subject is history. In my leisure time, I like to read books on history, {{2}} the history of Asian countries, and play basketball. I also enjoy learning writing programmes for computers.</p><p>{{3}} you? What is your favourite subject? Do you enjoy reading books? Please write and {{4}} me about your family and your school life.</p><p>Hope to hear from you soon.<br/>Sincerely,<br/>Duy Minh</p>",
+      "passage_title": "A Letter to a Pen Pal",
+      "passage_genre": "letter",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "difference",
+            "B": "distance",
+            "C": "connection",
+            "D": "situation"
+          },
+          "correct_answer": "B",
+          "explanation": "'a short distance from my school' (một khoảng cách ngắn từ trường của tôi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "especially",
+            "B": "uniquely",
+            "C": "individually",
+            "D": "totally"
+          },
+          "correct_answer": "A",
+          "explanation": "'especially' (đặc biệt là) dùng để nhấn mạnh lịch sử các nước châu Á.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "How for",
+            "B": "Which of",
+            "C": "What about",
+            "D": "What from"
+          },
+          "correct_answer": "C",
+          "explanation": "'What about you?' (Còn bạn thì sao?) dùng để hỏi lại đối phương.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "talk",
+            "B": "advise",
+            "C": "chat",
+            "D": "tell"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'tell someone about something' (kể cho ai nghe về điều gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Traffic in Viet Nam is very busy and lively, especially in large cities like Ha Noi and Ho Chi Minh City. The streets are filled with motorbikes, cars, bicycles, and pedestrians. Motorbikes are the most common way to travel, and they can be seen everywhere. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Traffic rules exist, but many drivers do not always follow them strictly.</p><p><b>b.</b> To help manage traffic, the government is building more roads and improving public transport, like buses and metro systems.</p><p><b>c.</b> This can create challenges for crossing the street, as pedestrians must be careful and find gaps in the flow of traffic.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-c-b",
+            "B": "a-b-c",
+            "C": "b-a-c",
+            "D": "b-c-a"
+          },
+          "correct_answer": "A",
+          "explanation": "(a) Nêu thực trạng nhiều người không tuân thủ luật giao thông → (c) 'This can create challenges...' (Hệ quả cho người đi bộ qua đường) → (b) Giải pháp của chính phủ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Next, we can see that the traffic in Viet Nam can be really overwhelming for foreigners who come to the country for the first time.",
+            "B": "In general, the traffic in Viet Nam includes motorbikes, cars, bicycles, and motorbikes are the most common way to travel.",
+            "C": "On the whole, although the traffic in Viet Nam can be quite heavy at times, it plays a key role in the country's lively culture and everyday life.",
+            "D": "In conclusion, the government is doing its best to build more roads and improve public transport."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C bắt đầu bằng 'On the whole' và tổng kết hài hòa cả mặt đông đúc lẫn nét sống động của giao thông Việt Nam, khớp với câu mở đoạn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The natural wonders of the world are beautiful places that show the power of nature. One famous wonder is the Grand Canyon in the United States. It is a deep canyon with colourful rocks and {{1}}. Another wonder is the Great Barrier Reef in Australia. This is the largest coral reef in the world and is {{2}} to many fish and sea animals. People love to snorkel and dive there. Mount Everest is {{3}}. It is the highest mountain in the world, attracting climbers from many countries. Son Doong Cave is {{4}} the world's largest natural cave, and is a must-visit for adventurous travellers looking to explore Viet Nam's natural beauty. These natural wonders remind us {{5}} the beauty of our planet. They are important for nature and tourism. Visiting these places can inspire us to protect our environment for future generations. {{6}} these wonders is a great way to appreciate the Earth's amazing landscapes.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "amazed views",
+            "B": "amazing views",
+            "C": "views amazing",
+            "D": "views amazed"
+          },
+          "correct_answer": "B",
+          "explanation": "Tính từ đứng trước danh từ và mô tả bản chất cảnh quan tuyệt đẹp → 'amazing views'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "home",
+            "B": "house",
+            "C": "apartment",
+            "D": "place"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'be home to...' (là nơi sinh sống của...).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "incredible another place",
+            "B": "another place incredible",
+            "C": "other incredible places",
+            "D": "another incredible place"
+          },
+          "correct_answer": "D",
+          "explanation": "Trật tự từ chuẩn với danh từ số ít ('Mount Everest is...'): 'another + adj + singular noun' → 'another incredible place'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "known for",
+            "B": "knowing for",
+            "C": "known as",
+            "D": "knowing as"
+          },
+          "correct_answer": "C",
+          "explanation": "'be known as...' (được biết đến với danh xưng là hang động tự nhiên lớn nhất thế giới).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "with",
+            "B": "for",
+            "C": "off",
+            "D": "of"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc cố định: 'remind someone of something' (gợi nhớ cho ai về điều gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "Discovering",
+            "B": "Exploring",
+            "C": "Determining",
+            "D": "Locating"
+          },
+          "correct_answer": "B",
+          "explanation": "'Exploring these wonders' (Khám phá những kỳ quan này — đi tham quan, trải nghiệm) phù hợp ngữ cảnh du lịch.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "This part of town is very noisy, but we enjoy living here.",
+          "options": {
+            "A": "Despite this part of town is very noisy, but we enjoy living here.",
+            "B": "Although this part of town is very noisy, we enjoy living here.",
+            "C": "We like living here just because this part of town is noisy.",
+            "D": "This part of town is very peaceful, so we enjoy living here."
+          },
+          "correct_answer": "B",
+          "explanation": "'Although + mệnh đề, mệnh đề' diễn tả sự tương phản tương đương câu gốc dùng 'but' (lưu ý không dùng cả Although và but cùng lúc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"If I were you, I wouldn't invite Tam to the party,\" said Mai to me.",
+          "options": {
+            "A": "Mai advised me not to invite Tam to the party.",
+            "B": "Mai suggested that I should invite Tam to the party.",
+            "C": "According to Mai, Tam was not invited to the party.",
+            "D": "Mai wanted to know why I didn't invite Tam to the party."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu tường thuật lời khuyên 'If I were you, I wouldn't...' → 'advise someone not to do something'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "counsellor / ready / listen / teenagers / help / solve / problems",
+          "options": {
+            "A": "The counsellor is ready to listen to teenagers helping them their problems.",
+            "B": "The counsellor is ready to listen to teenagers to help them solve their problems.",
+            "C": "The counsellors were ready listening to teenagers to help their problems.",
+            "D": "Counsellors are ready for listening teenagers to help them solve their problems."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc đúng: 'be ready to V', 'listen to someone', và 'help someone (to) V'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "not sure / what to do / not cook / before",
+          "options": {
+            "A": "She is not sure what to do first so she has not cooked before.",
+            "B": "She is not sure about what to do as she was not cooking before.",
+            "C": "She is not sure for what to do because she does not cook before.",
+            "D": "She is not sure about what to do first as she has not cooked before."
+          },
+          "correct_answer": "D",
+          "explanation": "'be not sure about something' + 'as' (vì) + Hiện tại hoàn thành với 'before' ('has not cooked before').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 2",
+      "media_url": "/exam-media/pt2-q29-fragile.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Glasses for water.",
+            "B": "Glasses for wine.",
+            "C": "Easily broken items.",
+            "D": "Drinking items for sale."
+          },
+          "correct_answer": "C",
+          "explanation": "Biểu tượng chiếc ly thủy tinh nứt vỡ là ký hiệu hàng dễ vỡ ('Fragile / Easily broken items').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 2",
+      "media_url": "/exam-media/pt2-q30-keep-off-grass.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You must keep walking on the grass.",
+            "B": "You may walk on the grass.",
+            "C": "The grass is for you to keep.",
+            "D": "You can't walk on the grass."
+          },
+          "correct_answer": "D",
+          "explanation": "'Keep off the grass' mang nghĩa không được giẫm/đi lên cỏ ('You can't walk on the grass').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Shopping is an enjoyable activity for many people around the world. It involves buying items we need or want, such as food, clothes, and gifts. There are different places to shop, like supermarkets, shopping malls, and local markets. In supermarkets, you can find fresh fruits, vegetables, and everyday items. Shopping malls often have many stores, where you can buy many things such as clothes, shoes, and electronics. Local markets are great for finding unique products and <b><u>supporting</u></b> local sellers. Shopping can also be a social activity: friends and family often go together to have fun and share opinions. Many people enjoy looking for good deals and discounts. Nowadays, online shopping is becoming more and more popular, allowing people to buy items from home. You can browse many products and read reviews before making a purchase. However, it is important to be careful when shopping online and to buy from trusted websites. <b><u>Overall</u></b>, shopping is not just about buying things; it can also be a way to explore new places and spend time with loved ones.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt2-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "Shopping is an everyday life activity only for rich people.",
+            "B": "Shopping is an enjoyable activity involving buying items we need.",
+            "C": "Shopping is not popular in many countries.",
+            "D": "Shopping only happens in towns and big cities."
+          },
+          "correct_answer": "B",
+          "explanation": "Ngay câu chủ đề đầu đoạn đã nêu: 'Shopping is an enjoyable activity for many people... It involves buying items we need or want'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>supporting</u> in the passage is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "involving",
+            "B": "sharing",
+            "C": "helping",
+            "D": "exploring"
+          },
+          "correct_answer": "C",
+          "explanation": "'supporting local sellers' (ủng hộ, hỗ trợ người bán địa phương) gần nghĩa với 'helping'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What do people often enjoy while shopping?",
+          "options": {
+            "A": "Buying only expensive items",
+            "B": "Shopping by themselves all the time",
+            "C": "Looking for good items at low prices",
+            "D": "Looking for good deals and discounts"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc viết nguyên văn: 'Many people enjoy looking for good deals and discounts.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Why is online shopping becoming more and more popular?",
+          "options": {
+            "A": "It allows people to buy items from home.",
+            "B": "The items are always less expensive.",
+            "C": "It has more products to choose from.",
+            "D": "It doesn't always require a lot of travel."
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc nêu: 'Nowadays, online shopping is becoming more and more popular, allowing people to buy items from home.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following statements is true?",
+          "options": {
+            "A": "Online shopping is more popular than shopping in stores.",
+            "B": "Local markets help support local sellers.",
+            "C": "Supermarkets generally do not sell food.",
+            "D": "Shopping malls only sell fresh food and electronics."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc nêu: 'Local markets are great for finding unique products and supporting local sellers.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>Overall</u> in the last sentence is used to ______.",
+          "options": {
+            "A": "introduce a new idea",
+            "B": "make a comparison",
+            "C": "give a different view",
+            "D": "include everything in total"
+          },
+          "correct_answer": "D",
+          "explanation": "'Overall' (Nhìn chung, tổng thể lại) dùng để khái quát và bao gồm tất cả các ý đã nêu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt2-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Some people prefer to live in the countryside, but I myself like to live in big cities. {{1}} In the first place, city life is more exciting than life in the countryside. {{2}}, but in a city, things are changing all the time. You see new people every day. You can go to the theatre, concerts, or museums. Secondly, it is very convenient in a city. {{3}} such as the skytrain, the bus and the taxi, so you can go somewhere easily and quickly. And you can buy the things you want as there are many shops and supermarkets. Thirdly, you can make friends easily in a city. {{4}} In conclusion, life in a city is exciting, convenient, and interesting, so many people, including myself, choose to live in a city.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "City life surely has a lot of advantages.",
+        "B": "You can do a lot of things together with your friends, so you do not feel lonely.",
+        "C": "There are various means of transportation",
+        "D": "In a village, things are changing slowly"
+      },
+      "questions": [
+        {
+          "id": "pt2-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Câu dẫn nhập trước khi liệt kê các ưu điểm ('In the first place... Secondly... Thirdly...') → A ('City life surely has a lot of advantages.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Đối lập với ', but in a city, things are changing all the time' → D ('In a village, things are changing slowly').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Đứng trước ví dụ 'such as the skytrain, the bus and the taxi' → C ('There are various means of transportation').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt2-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Triển khai ý 'you can make friends easily in a city' → B ('You can do a lot of things together with your friends, so you do not feel lonely.').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

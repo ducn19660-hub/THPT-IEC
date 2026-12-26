@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT5",
+  "exam_title": "Practice Test 5 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt5-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "poi<u>s</u>on",
+            "B": "mea<u>s</u>ure",
+            "C": "vi<u>s</u>ual",
+            "D": "divi<u>s</u>ion"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 's' trong 'poison' /ˈpɔɪzn/ phát âm là /z/, còn trong 'measure', 'visual', 'division' phát âm là /ʒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "dis<u>ea</u>se",
+            "B": "w<u>ea</u>lthy",
+            "C": "m<u>ea</u>ning",
+            "D": "tr<u>ea</u>tment"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân 'ea' trong 'wealthy' /ˈwelθi/ phát âm là /e/, còn trong 'disease', 'meaning', 'treatment' phát âm là /iː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "urgent",
+            "B": "brochure",
+            "C": "standard",
+            "D": "exchange"
+          },
+          "correct_answer": "D",
+          "explanation": "'exchange' /ɪksˈtʃeɪndʒ/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('urgent', 'brochure' /ˈbrəʊʃə(r)/, 'standard') có trọng âm rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "dramatic",
+            "B": "romantic",
+            "C": "adjective",
+            "D": "financial"
+          },
+          "correct_answer": "C",
+          "explanation": "'adjective' /ˈædʒɪktɪv/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('dramatic', 'romantic', 'financial') có trọng âm rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ a cartoon when he came last night.",
+          "options": {
+            "A": "watch",
+            "B": "am watching",
+            "C": "watched",
+            "D": "was watching"
+          },
+          "correct_answer": "D",
+          "explanation": "Hành động đang diễn ra trong quá khứ ('was watching') thì có hành động khác xen vào ('when he came') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "They are going to finish their project, ______?",
+          "options": {
+            "A": "did they",
+            "B": "will they",
+            "C": "don't they",
+            "D": "aren't they"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu hỏi đuôi: mệnh đề chính khẳng định với động từ 'are' ('They are going to...') → phần đuôi phủ định là 'aren't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "You can buy dairy ______ in this open-air market.",
+          "options": {
+            "A": "producers",
+            "B": "production",
+            "C": "products",
+            "D": "productivity"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm danh từ cố định: 'dairy products' (các sản phẩm từ sữa như bơ, phô mai, sữa chua).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "After the passengers ______ the plane, they put their bags under the seats.",
+          "options": {
+            "A": "boarded",
+            "B": "saw",
+            "C": "got",
+            "D": "left"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ 'board the plane' có nghĩa là lên máy bay, phù hợp ngữ cảnh hành khách cất hành lý dưới ghế.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "He went ahead ______ all warnings about the danger of his mission.",
+          "options": {
+            "A": "due to",
+            "B": "in spite of",
+            "C": "instead of",
+            "D": "because of"
+          },
+          "correct_answer": "B",
+          "explanation": "Anh ấy vẫn tiến hành mặc cho mọi lời cảnh báo về sự nguy hiểm → dùng 'in spite of' + cụm danh từ chỉ sự tương phản/nhượng bộ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "A lot of attention has been paid to the ______ of Duong Lam Ancient Village in the past decade.",
+          "options": {
+            "A": "conservation",
+            "B": "accomplishment",
+            "C": "assignment",
+            "D": "observation"
+          },
+          "correct_answer": "A",
+          "explanation": "'conservation' (việc bảo tồn) phù hợp nhất với ngữ cảnh bảo tồn Làng cổ Đường Lâm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "If we don't preserve our culture, the later generations will ______ forget about the beautiful culture of their ancestors.",
+          "options": {
+            "A": "mentally",
+            "B": "originally",
+            "C": "completely",
+            "D": "decisively"
+          },
+          "correct_answer": "C",
+          "explanation": "'completely forget' (quên hoàn toàn) là cụm từ tự nhiên và phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- Foreigner: \"Can you show me the way to the nearest Internet café?\"\n- Mai: \"______\"",
+          "options": {
+            "A": "Yes, it's quite near here.",
+            "B": "Turn left and then turn right.",
+            "C": "Three kilometers from here.",
+            "D": "It's very far."
+          },
+          "correct_answer": "B",
+          "explanation": "Người nước ngoài hỏi đường ('show me the way') → câu đáp trực tiếp chỉ dẫn đường đi là 'Turn left and then turn right.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "conversation",
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<div class='space-y-1.5'><p><b>Xia:</b> Hello. I'm Xia, from the Hmong ethnic group in Dien Bien.</p><p><b>David:</b> Hi, I'm David, from Australia. I once saw stilt houses when I went to Sa Pa last year. Do you live in a house like that?</p><p><b>Xia:</b> Yes. My house overlooks a terraced field.</p><p><b>David:</b> Fantastic! {{1}} life in your village like?</p><p><b>Xia:</b> Well... It's simple and traditional.</p><p><b>David:</b> Wow. I like it. Can you say something about your culture?</p><p><b>Xia:</b> Sure. Our culture has its own {{2}}; we have our own language and lifestyle.</p><p><b>David:</b> Amazing!</p><p><b>Xia:</b> Yeah. We have folk dances, musical instruments, colourful costumes, and {{3}} food.</p><p><b>David:</b> Sounds interesting. I wish I {{4}} there one day.</p></div>",
+      "passage_title": "A Conversation about Hmong Village Life",
+      "passage_genre": "conversation",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "What is",
+            "B": "What does",
+            "C": "Where does",
+            "D": "Which is"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc hỏi đặc điểm/tính chất: 'What is + S + like?' → 'What is life in your village like?'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "habits",
+            "B": "structures",
+            "C": "features",
+            "D": "processes"
+          },
+          "correct_answer": "C",
+          "explanation": "'its own features' (những nét đặc trưng riêng của nền văn hóa đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "strange",
+            "B": "special",
+            "C": "attractive",
+            "D": "smart"
+          },
+          "correct_answer": "B",
+          "explanation": "'special food' (ẩm thực đặc sắc/đặc sản) phù hợp nhất khi giới thiệu nét đẹp văn hóa dân tộc.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "will go",
+            "B": "are going",
+            "C": "can go",
+            "D": "could go"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước cho tương lai/hiện tại: 'S + wish + S + could + V' → 'I wish I could go there one day.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Tourism is a popular activity that many people enjoy. It allows travellers to visit new places, experience different cultures, and meet new friends. There are many types of tourism, including adventure tourism, cultural tourism, and eco-tourism. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Eco-tourism is about protecting nature and wildlife; tourists can enjoy beautiful landscapes while helping to preserve the environment.</p><p><b>b.</b> Travellers who prefer cultural tourism visit museums, historical sites, and festivals to understand local life better.</p><p><b>c.</b> People who love excitement often choose adventure tourism, which includes activities like hiking, skiing, and diving.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-b-a",
+            "B": "a-c-b",
+            "C": "c-a-b",
+            "D": "b-a-c"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu dẫn liệt kê theo đúng thứ tự: adventure tourism (c) → cultural tourism (b) → eco-tourism (a), nên trình tự logic là c-b-a.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Visiting new places, we can widen our knowledge and experience new things.",
+            "B": "Sometimes, tourism contributes a lot to the development of an area or a country.",
+            "C": "A rise in the number of tourists to an area may destroy the natural environment there.",
+            "D": "Tourism is important for many countries as it creates jobs and supports local businesses."
+          },
+          "correct_answer": "D",
+          "explanation": "Sau khi giới thiệu các loại hình du lịch, câu D ('Du lịch rất quan trọng với nhiều quốc gia vì nó tạo việc làm và hỗ trợ doanh nghiệp địa phương') khép lại đoạn văn một cách thuyết phục và tự nhiên nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Viet Nam is a country with many different ethnic groups. The largest group is the Kinh, who make up about 85% of the population. They mostly live in the cities and {{1}} the rivers. However, there are also 53 other ethnic groups in Viet Nam, each with its unique culture and {{2}}. The Tay, Hmong, and Khmer are some of the largest ethnic groups. The Tay people are known for their {{3}} and beautiful festivals, while the Hmong have colourful clothing and unique customs. The Khmer mostly live in the south and have {{4}} and delicious food. Each ethnic group contributes to Viet Nam's {{5}} with special languages, music, and dances. This variety makes Viet Nam a colourful and interesting country. Members of ethnic groups celebrate their differences, which helps everyone learn {{6}} and live together in harmony.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "in",
+            "C": "along",
+            "D": "with"
+          },
+          "correct_answer": "C",
+          "explanation": "'along the rivers' (dọc theo các con sông) là giới từ chính xác chỉ vị trí sinh sống.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "traditions",
+            "B": "ways",
+            "C": "colours",
+            "D": "groups"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ phổ biến: 'unique culture and traditions' (nền văn hóa và truyền thống độc đáo).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "ricing farms",
+            "B": "rice farming",
+            "C": "riced farms",
+            "D": "rice farmed"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ ghép 'rice farming' (nghề trồng lúa) là cách viết chuẩn xác.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "a history rich",
+            "B": "rich a history",
+            "C": "the rich history",
+            "D": "a rich history"
+          },
+          "correct_answer": "D",
+          "explanation": "Trật tự cụm danh từ chuẩn: 'mạo từ + tính từ + danh từ' → 'a rich history' (một lịch sử phong phú).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "diversity",
+            "B": "difference",
+            "C": "combination",
+            "D": "mixture"
+          },
+          "correct_answer": "A",
+          "explanation": "'Viet Nam's diversity' (sự đa dạng văn hóa của Việt Nam), khớp với câu tiếp theo 'This variety...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "about other each",
+            "B": "each other about",
+            "C": "other each about",
+            "D": "about each other"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ đúng trật tự: 'learn about each other' (tìm hiểu về nhau).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"If I were you, I wouldn't trust Peter,\" she told John.",
+          "options": {
+            "A": "She said that John didn't trust Peter.",
+            "B": "John told her that he didn't trust Peter.",
+            "C": "John ordered Peter not to trust her.",
+            "D": "She advised John not to trust Peter."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc đưa lời khuyên 'If I were you, I wouldn't...' khi chuyển sang câu tường thuật dùng 'advise someone not to V' → 'She advised John not to trust Peter.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The planet Neptune is about 30 times as far from the Sun as the Earth is.",
+          "options": {
+            "A": "The Sun is nearer to the planet Neptune than is from the Earth.",
+            "B": "The Earth is much farther from the Sun than is from the planet Neptune.",
+            "C": "The Earth is much nearer to the Sun than the planet Neptune is.",
+            "D": "The planet Neptune is 30 times as large compared to the Sun and the Earth."
+          },
+          "correct_answer": "C",
+          "explanation": "Sao Hải Vương cách Mặt Trời xa gấp 30 lần Trái Đất → đồng nghĩa với việc Trái Đất gần Mặt Trời hơn nhiều so với sao Hải Vương ('much nearer to the Sun than the planet Neptune is').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Before / internet / write paper letters / post / deliver / them",
+          "options": {
+            "A": "Before the internet, people write paper letters and the post deliver them.",
+            "B": "Before the internet, people wrote paper letters and the post delivered them.",
+            "C": "Before internet, the people wrote the paper letters and post delivered them.",
+            "D": "Before internet, people were writing paper letters and the post delivered them."
+          },
+          "correct_answer": "B",
+          "explanation": "Diễn tả thói quen trong quá khứ trước khi có 'the internet' → dùng thì Quá khứ đơn ('wrote', 'delivered') và mạo từ chuẩn ('the internet', 'the post').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "go on / waste / water / there / great shortage / fresh water / few decades",
+          "options": {
+            "A": "If we go on wasting water, there will be a great shortage of fresh water in a few decades.",
+            "B": "Unless we go on wasting water, there is a great shortage of fresh water in few decades.",
+            "C": "After going on wasting water, there will be a great shortage of fresh water in few decades.",
+            "D": "If we go on wasting water, there were great shortages of fresh water in a few decades."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 diễn tả hệ quả có thể xảy ra ở tương lai: 'If + S + V (hiện tại đơn), S + will + V' kết hợp 'go on + V-ing' và 'in a few decades'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 5",
+      "media_url": "/exam-media/pt5-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "No selfie here.",
+            "B": "Cameras in use here.",
+            "C": "No cell phone.",
+            "D": "Pictures allowed."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo hình tròn gạch chéo lên hình người cầm điện thoại tự chụp ảnh mang nghĩa cấm chụp ảnh tự sướng ('No selfie here.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 5",
+      "media_url": "/exam-media/pt5-q30-notice.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What should people at the restaurant do first?",
+          "options": {
+            "A": "Go to the bar.",
+            "B": "Find a table.",
+            "C": "Pay for their food.",
+            "D": "Order their food."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi 'Please choose a table before ordering your food at the bar.' → việc đầu tiên cần làm là tìm/chọn bàn ('Find a table.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In today's globalized world, the English language has evolved beyond its traditional boundaries, giving rise to a diverse array of \"World <b><u>Englishes</u></b>.\" These regional varieties of English, shaped by the unique cultural, historical, and social influences of different parts of the world, have become an integral part of the linguistic landscape.</p><p>One of the most notable examples of World Englishes is Indian English, <b><u>which</u></b> has developed its own distinct grammatical structures, vocabulary, and pronunciation patterns. Influenced by the languages and dialects of the Indian subcontinent, Indian English has become a vibrant and dynamic form of the language, used not only in formal settings but also in everyday communication.</p><p>The rise of World Englishes has challenged the traditional notion of a single, \"standard\" form of the language, prompting a shift in our understanding of linguistic diversity. Rather than viewing these regional variations as \"inferior\" or \"incorrect,\" linguists and language experts are increasingly recognizing the value of these diverse forms of English.</p><p>By <b><u>embracing</u></b> the richness of World Englishes, we can gain a deeper appreciation for the cultural and linguistic picture that makes up the global English-speaking community. This recognition of linguistic diversity not only fosters greater intercultural understanding but also celebrates the inherent adaptability and dynamism of the English language itself.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt5-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What does the word <u>Englishes</u> mean in paragraph 1?",
+          "options": {
+            "A": "speakers of English",
+            "B": "regional varieties of English",
+            "C": "English people",
+            "D": "English-speaking countries"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu thứ hai đoạn 1 giải thích trực tiếp: 'These regional varieties of English...' → 'Englishes' chỉ các biến thể tiếng Anh theo vùng miền.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What characteristic of Indian English is mentioned in the essay?",
+          "options": {
+            "A": "Unique grammatical structures",
+            "B": "Formal vocabulary",
+            "C": "Standardized pronunciation",
+            "D": "Standard form of the language"
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 viết: 'Indian English, which has developed its own distinct grammatical structures, vocabulary, and pronunciation patterns.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The underlined word <u>which</u> in paragraph 2 refers to ______.",
+          "options": {
+            "A": "notable examples",
+            "B": "World Englishes",
+            "C": "Indian English",
+            "D": "grammatical structures"
+          },
+          "correct_answer": "C",
+          "explanation": "Đại từ quan hệ 'which' đứng ngay sau 'Indian English' và làm chủ ngữ cho 'has developed its own distinct grammatical structures...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What does the text suggest about the traditional notion of a \"standard\" form of English?",
+          "options": {
+            "A": "It is the ideal that all World Englishes should strive for.",
+            "B": "It has been challenged by the rise of diverse regional varieties.",
+            "C": "It is essential for effective global communication.",
+            "D": "It should be actively promoted and enforced."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: 'The rise of World Englishes has challenged the traditional notion of a single, \"standard\" form of the language'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The underlined word <u>embracing</u> in the last paragraph probably means ______.",
+          "options": {
+            "A": "accepting",
+            "B": "refusing",
+            "C": "challenging",
+            "D": "changing"
+          },
+          "correct_answer": "A",
+          "explanation": "'embracing' trong ngữ cảnh này có nghĩa là đón nhận, chấp nhận ('accepting').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the main message in the text about the diversity of World Englishes?",
+          "options": {
+            "A": "It is a problem that needs to be addressed.",
+            "B": "It is a sign of the declining quality of the English language.",
+            "C": "It is a temporary phenomenon that will eventually be resolved.",
+            "D": "It should be celebrated and recognized for its value."
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc nhấn mạnh các chuyên gia đang công nhận giá trị ('recognizing the value') và tôn vinh ('celebrates') sự đa dạng của các biến thể tiếng Anh trên thế giới.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt5-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the future, communication will change a lot thanks to new technology. People will use advanced devices like smart glasses and headphones {{1}}. This means you can talk to someone from another country and understand each other instantly! {{2}} Instead of just texting or sharing photos, we might meet friends in virtual reality, feeling like we are in the same room even if we are miles apart. {{3}} AI can suggest better words or phrases while we write, making our messages clearer. It can also help us learn about different cultures and customs, making conversations more meaningful. Overall, the future will make it easier for people to connect and share ideas, {{4}}. With these advancements, we will be able to build stronger friendships and understand each other better, no matter where we live.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Additionally, artificial intelligence (AI) will help us improve our communication skills.",
+        "B": "creating a more united world",
+        "C": "Social media will also become more immersive.",
+        "D": "that can translate languages in real time"
+      },
+      "questions": [
+        {
+          "id": "pt5-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ bổ nghĩa cho 'smart glasses and headphones' và kết nối trực tiếp với câu sau ('understand each other instantly') → D ('that can translate languages in real time').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Mở ý cho câu sau nói về gặp gỡ bạn bè trong thực tế ảo thay vì chỉ nhắn tin hay chia sẻ ảnh → C ('Social media will also become more immersive.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Giới thiệu chủ đề AI trước câu tiếp theo ('AI can suggest better words...') → A ('Additionally, artificial intelligence (AI) will help us improve our communication skills.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt5-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Cụm phân từ chỉ kết quả đứng sau dấu phẩy ('...connect and share ideas, ...') → B ('creating a more united world').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

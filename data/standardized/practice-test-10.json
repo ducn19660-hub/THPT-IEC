@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT10",
+  "exam_title": "Practice Test 10 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt10-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "an<u>c</u>ient",
+            "B": "<u>c</u>enter",
+            "C": "ex<u>c</u>ited",
+            "D": "<u>c</u>yclist"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'c' trong 'ancient' phát âm là /ʃ/, còn trong 'center', 'excited', 'cyclist' phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>ur</u>gent",
+            "B": "occ<u>ur</u>",
+            "C": "s<u>ur</u>prise",
+            "D": "p<u>ur</u>ple"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân 'ur' trong 'surprise' phát âm là /ə/ (âm không nhấn), còn trong 'urgent', 'occur', 'purple' phát âm là /ɜː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "agent",
+            "B": "possess",
+            "C": "fluent",
+            "D": "promise"
+          },
+          "correct_answer": "B",
+          "explanation": "'possess' /pəˈzes/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (agent, fluent, promise) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "privacy",
+            "B": "brilliant",
+            "C": "memorise",
+            "D": "religious"
+          },
+          "correct_answer": "D",
+          "explanation": "'religious' /rɪˈlɪdʒəs/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (privacy, brilliant, memorise) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher suggested that we take part in more ______ activities to understand local culture better.",
+          "options": {
+            "A": "academic",
+            "B": "community",
+            "C": "personal",
+            "D": "competitive"
+          },
+          "correct_answer": "B",
+          "explanation": "'community activities' (các hoạt động cộng đồng) phù hợp nhất với mục đích hiểu rõ văn hóa địa phương hơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "While she ______ for the bus, it suddenly started to rain heavily.",
+          "options": {
+            "A": "was waiting",
+            "B": "is waiting",
+            "C": "waited",
+            "D": "waits"
+          },
+          "correct_answer": "A",
+          "explanation": "Hành động đang diễn ra trong quá khứ ('was waiting') thì hành động khác bất ngờ xen vào ('started') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Learning English is ______ key to connecting with the world.",
+          "options": {
+            "A": "more important",
+            "B": "the most important",
+            "C": "so important",
+            "D": "as important"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ đếm được số ít 'key' chưa có mạo từ, ta dùng dạng so sánh nhất 'the most important' (chìa khóa quan trọng nhất).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "If we ______ our plastic consumption, we can help protect the environment.",
+          "options": {
+            "A": "reduce",
+            "B": "reduced",
+            "C": "reduces",
+            "D": "reducing"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1: 'If + S + V (hiện tại đơn), S + can/will + V-inf' → chủ ngữ 'we' dùng 'reduce'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- Anna: \"I studied all night, but I still don't feel ready for the exam.\"\n- Ben: \"______\"",
+          "options": {
+            "A": "Don't worry, you'll do great!",
+            "B": "You should sleep more.",
+            "C": "That's not my problem.",
+            "D": "Why didn't you start earlier?"
+          },
+          "correct_answer": "A",
+          "explanation": "Khi bạn bè lo lắng trước kỳ thi, lời động viên lịch sự và phù hợp nhất là 'Don't worry, you'll do great!' (Đừng lo, cậu sẽ làm tốt thôi!).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The museum, ______ is located downtown, offers a lot of information about the city's history.",
+          "options": {
+            "A": "who",
+            "B": "where",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định (có dấu phẩy), thay thế cho danh từ chỉ sự vật/nơi chốn làm chủ ngữ ('is located') → dùng 'which' (không dùng 'that' sau dấu phẩy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Her teacher advised her ______ on her time management skills for better results in exams.",
+          "options": {
+            "A": "to focus",
+            "B": "focus",
+            "C": "focusing",
+            "D": "focused"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'advise somebody to do something' (khuyên ai làm gì) → dùng 'to focus'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Regular exercise and ______ sleep are essential for maintaining a healthy lifestyle.",
+          "options": {
+            "A": "few",
+            "B": "many",
+            "C": "enough",
+            "D": "little"
+          },
+          "correct_answer": "C",
+          "explanation": "'enough sleep' (ngủ đủ giấc) đi được với danh từ không đếm được 'sleep' và phù hợp về nghĩa; 'few/many' không dùng với danh từ không đếm được.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Call for help immediately or tell a {{1}}.</li><li>Do not jump {{2}} the water unless you are trained.</li><li>Throw something that floats to the person (like {{3}} life jacket).</li><li>If the person is out of the water, {{4}} if they are breathing and do CPR if you can.</li><li>Stay with them until help arrives.</li></ol>",
+      "passage_title": "What to Do if Someone is Drowning While Swimming",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "lifeguard",
+            "B": "worker",
+            "C": "firefighter",
+            "D": "policeman"
+          },
+          "correct_answer": "A",
+          "explanation": "Khi có người bị đuối nước khi bơi, cần gọi ngay nhân viên cứu hộ bờ biển/bể bơi ('lifeguard').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "from",
+            "B": "into",
+            "C": "out of",
+            "D": "off"
+          },
+          "correct_answer": "B",
+          "explanation": "'jump into the water' (nhảy xuống nước).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "the",
+            "B": "x (no article)",
+            "C": "a",
+            "D": "an"
+          },
+          "correct_answer": "C",
+          "explanation": "Danh từ đếm được số ít 'life jacket' được nhắc đến lần đầu như một ví dụ và bắt đầu bằng phụ âm /l/ → dùng 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "check",
+            "B": "look",
+            "C": "research",
+            "D": "explore"
+          },
+          "correct_answer": "A",
+          "explanation": "'check if they are breathing' (kiểm tra xem nạn nhân còn thở hay không).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Our trip to the mountains was something we planned for months. Everything went smoothly at first, but then we faced some unexpected problems. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> After finding our way back, we returned, only to find that one of our tents collapsed.</p><p><b>b.</b> While hiking, we accidentally took the wrong trail and ended up far from our campsite.</p><p><b>c.</b> We fixed the tent together, laughing through it all, turning the challenges into cherished memories.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-b-a",
+            "B": "a-b-c",
+            "C": "b-a-c",
+            "D": "a-c-b"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự sự việc theo thời gian: (b) Khi đi bộ đường dài thì lạc đường xa khu cắm trại → (a) 'After finding our way back' (Sau khi tìm đường quay lại) thì thấy một lều bị sập → (c) Cả nhóm cùng sửa lều và cười vui vẻ biến thử thách thành kỷ niệm đẹp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "In the end, the trip was still an unforgettable experience for all of us.",
+            "B": "Unfortunately, the whole trip was a disaster, and we had to return early.",
+            "C": "To begin with, we decided not to return to that place for our next trip.",
+            "D": "Finally, we gave up trying to enjoy the rest of the trip because we were too disappointed."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu (c) kết bằng thái độ lạc quan ('turning the challenges into cherished memories') → câu A ('Cuối cùng, chuyến đi vẫn là một trải nghiệm khó quên') nối tiếp mạch cảm xúc tích cực đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Tourism is the act of traveling to different places for pleasure or business. It allows people {{1}} new cultures, try different foods, and see famous landmarks. Tourism can be both fun and educational. Visiting {{2}} sites, such as ancient ruins or museums, teaches people about the past. Going to natural places like mountains, beaches, and forests helps people {{3}} the environment. Tourism also benefits the economy of a country. It brings money into the community and helps businesses grow. When tourists spend money on hotels, restaurants, and attractions, it creates jobs and income for local people. {{4}}, tourism can also have negative effects. Too many visitors can harm natural areas and lead to pollution. It is important for tourists to respect the places they visit by {{5}} rules and being careful not to damage the environment. {{6}} tourism aims to reduce these negative impacts by promoting responsible travel. In conclusion, tourism is an important activity that can bring joy and learning, but it should be practiced responsibly to protect the world for future generations.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "explore",
+            "B": "to explore",
+            "C": "exploring",
+            "D": "to exploring"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'allow somebody to do something' (cho phép ai làm gì) → 'to explore'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "legendary",
+            "B": "historical",
+            "C": "active",
+            "D": "classical"
+          },
+          "correct_answer": "B",
+          "explanation": "'historical sites' (các di tích lịch sử, như tàn tích cổ hay bảo tàng) phù hợp với vế sau 'teaches people about the past'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "appreciate",
+            "B": "destroy",
+            "C": "survive",
+            "D": "develop"
+          },
+          "correct_answer": "A",
+          "explanation": "'appreciate the environment' (trân trọng/biết quý trọng thiên nhiên môi trường).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "However",
+            "B": "Because",
+            "C": "Although",
+            "D": "Unless"
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển từ lợi ích kinh tế của du lịch sang tác động tiêu cực → dùng trạng từ liên kết chỉ sự tương phản 'However' (Tuy nhiên).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "following",
+            "B": "to follow",
+            "C": "to following",
+            "D": "follow"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau giới từ 'by' dùng danh động từ V-ing → 'by following rules' (bằng cách tuân thủ nội quy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "Sustain",
+            "B": "Sustainable",
+            "C": "Sustainably",
+            "D": "Sustaining"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ 'tourism' cần tính từ → 'Sustainable tourism' (du lịch bền vững).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"They visit their grandparents every weekend and have a very nice time together,\" she said.",
+          "options": {
+            "A": "She said they visited their grandparents every weekend and had a very nice time together.",
+            "B": "She said they visit their grandparents every weekend and had a very nice time together.",
+            "C": "She said they visited their grandparents every weekend and have a very nice time together.",
+            "D": "She said they will visit their grandparents every weekend and had a very nice time together."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu gián tiếp với động từ tường thuật 'said': lùi cả hai động từ từ hiện tại đơn sang quá khứ đơn ('visit' → 'visited', 'have' → 'had').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "I have never climbed Fansipan Mountain, but I hope to do it soon.",
+          "options": {
+            "A": "I want to climb Fansipan Mountain soon since I have never done it before.",
+            "B": "I climbed Fansipan Mountain and hope to do it again soon.",
+            "C": "I will climb Fansipan Mountain soon for the first time.",
+            "D": "I have already climbed Fansipan Mountain and hope to do it again soon."
+          },
+          "correct_answer": "A",
+          "explanation": "'hope to do it soon' tương đương với 'want to climb ... soon', và 'have never climbed' tương đương 'since I have never done it before'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "teenagers / today / spend / lot / time / social media / rather / outdoors.",
+          "options": {
+            "A": "Teenagers today are spending a lot of time in social media rather than at outdoors.",
+            "B": "Teenagers today spent a lot of time in social media rather than outdoors.",
+            "C": "Teenagers today spend a lot of time on social media rather than outdoors.",
+            "D": "Teenagers today have spent a lot of time on social media rather than at outdoors."
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì Hiện tại đơn diễn tả thực trạng hiện nay, giới từ chuẩn 'on social media' và trạng từ 'outdoors' (không dùng 'at outdoors').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "increase / tourism / bring / benefits / local economy / harm / environment.",
+          "options": {
+            "A": "The increase in tourism brings benefits to the local economy but harms the environment.",
+            "B": "The increase of tourism brings benefits to the local economy but harms the environment.",
+            "C": "The increase in tourism is bringing benefits to the local economy but harm the environment.",
+            "D": "The increase of tourism has brought benefits for the local economy but harms the environment."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm danh từ chuẩn là 'the increase in + N', kết hợp 'bring benefits to' và hai động từ số ít song song 'brings ... but harms'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 10",
+      "media_url": "/exam-media/pt10-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Visitors can enter this area if they are given special permission.",
+            "B": "People who do not work here are not allowed in this area.",
+            "C": "You may access this area if you are escorted by someone in charge.",
+            "D": "People are welcome to explore this area if they follow safety guidelines."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'AUTHORIZED PERSONNEL ONLY' nghĩa là chỉ nhân sự có thẩm quyền/làm việc tại đây mới được vào, người không làm việc ở đây không được phép vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": {
+        "title": "KAYAK HIRE",
+        "body": "Kayak boats available for hire!\nAdults: $10\nKids: $5\nFull safety equipment provided"
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Kayak boats are available for hire! Adults: $10, Kids: $5, and safety equipment is optional.",
+            "B": "Kayak boats available for hire with a price of $10 for adults and $5 for kids, but no safety equipment is provided.",
+            "C": "Kayak boats are available for hire! Adults: $10, Kids: $5, with full safety equipment provided.",
+            "D": "Kayak boats are available for hire! Adults: $10, Kids: $5, with limited safety equipment offered."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi rõ giá thuê thuyền kayak (Người lớn: $10, Trẻ em: $5) kèm đầy đủ thiết bị an toàn ('Full safety equipment provided').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Healthy living is <b><u>crucial</u></b> for teenagers as it helps them grow, develop, and build habits that will last a lifetime. A balanced diet is the foundation of healthy living. Teens should eat plenty of fruits, vegetables, whole grains, and lean proteins while avoiding too much junk food and sugary drinks. Regular physical activity is equally important, with at least 60 minutes of exercise recommended daily. This can include anything from sports like basketball or soccer to simple activities like walking or cycling.</p><p>In addition to diet and exercise, sleep plays a key role in maintaining health. Teenagers need about 8 to 10 hours of sleep each night to support their physical and mental growth. Lack of sleep can lead to poor concentration, irritability, and an <b><u>increased</u></b> risk of illness. Managing stress is another important factor. With the pressure of school, friends, and social media, teens may feel overwhelmed. Practising mindfulness, taking breaks, and talking to someone they trust can help them manage stress more effectively.</p><p>By adopting these healthy habits – eating well, staying active, sleeping enough, and managing stress – teens can improve their overall well-being and set the stage for a healthy adult life.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt10-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Teenagers need to exercise for 60 minutes every day.",
+            "B": "Healthy living includes balanced nutrition, exercise, sleep, and stress management for teens.",
+            "C": "Teens should avoid stress and eat only fruits and vegetables.",
+            "D": "Physical activity is more important than sleep for teenagers."
+          },
+          "correct_answer": "B",
+          "explanation": "Toàn bài đề cập 4 trụ cột của lối sống lành mạnh cho thanh thiếu niên: chế độ ăn cân bằng, vận động, giấc ngủ và quản lý căng thẳng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>crucial</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "dangerous",
+            "B": "essential",
+            "C": "optional",
+            "D": "exciting"
+          },
+          "correct_answer": "B",
+          "explanation": "'crucial' (rất quan trọng, cốt yếu) đồng nghĩa với 'essential'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>increased</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "reduced",
+            "B": "improved",
+            "C": "worsened",
+            "D": "removed"
+          },
+          "correct_answer": "A",
+          "explanation": "'increased' (gia tăng) trái nghĩa với 'reduced' (giảm bớt).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT TRUE according to the passage?",
+          "options": {
+            "A": "Teens should eat a balanced diet that includes fruits and vegetables.",
+            "B": "Teenagers need around 8 to 10 hours of sleep every night.",
+            "C": "Stress has no impact on the health of teenagers.",
+            "D": "Teens should avoid junk food and sugary drinks."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nói thanh thiếu niên có thể cảm thấy quá tải vì căng thẳng và cần quản lý căng thẳng để bảo vệ sức khỏe → C ('Stress has no impact...') sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-reading-q5",
+          "order_in_group": 5,
+          "prompt": "From the passage, it can be inferred that ______.",
+          "options": {
+            "A": "Lack of sleep can negatively affect a teenager's mood and health.",
+            "B": "Teens don't need to manage stress if they sleep well.",
+            "C": "Teenagers need more than 10 hours of sleep every night.",
+            "D": "Teens can stay healthy by only exercising."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 chỉ rõ thiếu ngủ dẫn đến kém tập trung, dễ cáu gắt ('irritability' - ảnh hưởng tâm trạng) và tăng nguy cơ ốm bệnh ('risk of illness' - ảnh hưởng sức khỏe).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, teenagers can manage stress by ______.",
+          "options": {
+            "A": "ignoring their problems",
+            "B": "talking to someone they trust and taking breaks",
+            "C": "playing video games for several hours",
+            "D": "sleeping less and focusing on school work"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nêu rõ: 'Practising mindfulness, taking breaks, and talking to someone they trust can help them manage stress more effectively.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt10-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Scotland is a beautiful country in the north of the United Kingdom, known for its stunning landscapes and rich history. One of its most famous attractions is the Highlands, where you can find tall mountains, deep valleys, and clear lakes. {{1}}. It is a large lake that is famous for the legend of the Loch Ness Monster. Scotland is also home to many castles, such as Edinburgh Castle, which sits on top of a hill and {{2}}.</p><p>In addition to its natural beauty, Scotland has a unique culture. {{3}}, including wearing kilts and playing the bagpipes. Every year, festivals like the Highland Games {{4}}. Scotland is also famous for its whisky, which is made in distilleries across the country. Whether you enjoy history, nature, or culture, Scotland has something special to offer to everyone.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "celebrate these traditions with music, dancing, and sporting events",
+        "B": "Many tourists visit Scotland to see Loch Ness",
+        "C": "offers a great view of the city",
+        "D": "The Scottish people are proud of their traditions"
+      },
+      "questions": [
+        {
+          "id": "pt10-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Câu sau bắt đầu bằng 'It is a large lake that is famous for the legend of the Loch Ness Monster' → câu trước cần giới thiệu 'Loch Ness' → B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp mệnh đề quan hệ 'which sits on top of a hill and ...' cần động từ chia ngôi thứ 3 số ít → C ('offers a great view of the city').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Đứng trước ', including wearing kilts and playing the bagpipes' cần câu nhắc đến các truyền thống → D ('The Scottish people are proud of their traditions').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt10-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau chủ ngữ số nhiều 'festivals like the Highland Games' cần cụm động từ số nhiều → A ('celebrate these traditions with music, dancing, and sporting events').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

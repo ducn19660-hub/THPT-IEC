@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT4",
+  "exam_title": "Practice Test 4 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt4-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sust<u>ai</u>n",
+            "B": "maint<u>ai</u>n",
+            "C": "cert<u>ai</u>n",
+            "D": "merm<u>ai</u>d"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân 'ai' trong 'certain' /ˈsɜːtn/ phát âm là /ə/ (hoặc âm lướt), còn trong 'sustain', 'maintain', 'mermaid' phát âm là /eɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "func<u>tion</u>",
+            "B": "tradi<u>tion</u>",
+            "C": "produc<u>tion</u>",
+            "D": "sugges<u>tion</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-tion' trong 'suggestion' /səˈdʒestʃən/ phát âm là /tʃən/, còn trong 'function', 'tradition', 'production' phát âm là /ʃn/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "achieve",
+            "B": "visit",
+            "C": "contain",
+            "D": "occur"
+          },
+          "correct_answer": "B",
+          "explanation": "'visit' /ˈvɪzɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('achieve', 'contain', 'occur') có trọng âm rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "interviewee",
+            "B": "vocational",
+            "C": "technology",
+            "D": "appreciate"
+          },
+          "correct_answer": "A",
+          "explanation": "'interviewee' /ˌɪntəvjuːˈiː/ có trọng âm rơi vào âm tiết thứ 4 (đuôi '-ee' nhận trọng âm); các từ còn lại ('vocational', 'technology', 'appreciate') có trọng âm rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The planet Neptune is about 30 times as far from the Sun ______.",
+          "options": {
+            "A": "as Earth is",
+            "B": "more than Earth",
+            "C": "than is Earth",
+            "D": "as that of Earth"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc so sánh gấp nhiều lần: 'số lần + as + adj/adv + as + S + V' → '30 times as far from the Sun as Earth is'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "______ her teacher said that she had to study more, she took the SAT (Scholastic Aptitude Test).",
+          "options": {
+            "A": "Despite",
+            "B": "Even though",
+            "C": "Therefore",
+            "D": "So that"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống là một mệnh đề ('her teacher said...') mang nghĩa nhượng bộ (mặc dù) → dùng liên từ 'Even though'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Don't worry. I'll try to finish this work ______.",
+          "options": {
+            "A": "success",
+            "B": "successful",
+            "C": "successively",
+            "D": "successfully"
+          },
+          "correct_answer": "D",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'finish' mang nghĩa 'một cách thành công' → 'successfully' (khác với 'successively' nghĩa là liên tiếp).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "How close parents are to their children ______ a strong influence on the character of the children.",
+          "options": {
+            "A": "gets",
+            "B": "has",
+            "C": "emphasizes",
+            "D": "affects"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'have a strong influence on something' (có ảnh hưởng mạnh mẽ đến điều gì). Chủ ngữ là mệnh đề danh từ nên động từ chia số ít 'has'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "My brother received an iPhone as a ______ on his birthday.",
+          "options": {
+            "A": "present",
+            "B": "money",
+            "C": "reward",
+            "D": "bonus"
+          },
+          "correct_answer": "A",
+          "explanation": "'as a present on his birthday' (như một món quà nhân dịp sinh nhật) là cách diễn đạt tự nhiên và phù hợp ngữ cảnh nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Her son has died in an accident. It will take her a long time to ______ this shock.",
+          "options": {
+            "A": "come down",
+            "B": "turn into",
+            "C": "get over",
+            "D": "get in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'get over' có nghĩa là vượt qua (cú sốc, nỗi đau, bệnh tật).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "I decided to go to the library as soon as I ______.",
+          "options": {
+            "A": "finish what I am doing",
+            "B": "finished what I did",
+            "C": "would finish what I did",
+            "D": "finished what I was doing"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề chính ở quá khứ đơn ('decided') → mệnh đề thời gian sau 'as soon as' dùng quá khứ đơn ('finished') kết hợp quá khứ tiếp diễn ('what I was doing' — việc đang làm dở lúc đó).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- Shop keeper: \"______ do you want?\"\n- Customer: \"Medium.\"",
+          "options": {
+            "A": "What colour",
+            "B": "How much",
+            "C": "Which size",
+            "D": "Whose shoes"
+          },
+          "correct_answer": "C",
+          "explanation": "Khách hàng trả lời 'Medium' (cỡ trung bình) → người bán đang hỏi về kích cỡ ('Which size').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Always stay with your group and do not go into the water alone.</li><li>Listen to the lifeguard's {{1}} and obey all warning flags/signs.</li><li>If caught in a rip current, swim parallel to the shore to escape, then swim back to the shore at {{2}} angle.</li><li>Stay away from dangerous areas, like rocks or piers, {{3}} the waves can be strong.</li><li>If you see someone in distress, do not attempt to rescue them — {{4}} for help from a lifeguard or an adult.</li></ol>",
+      "passage_title": "What to Do during a School Trip to a Beach or Near Water",
+      "passage_genre": "notice",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "voices",
+            "B": "instructions",
+            "C": "speeches",
+            "D": "talks"
+          },
+          "correct_answer": "B",
+          "explanation": "'listen to the lifeguard's instructions' (nghe theo hướng dẫn của nhân viên cứu hộ) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "an",
+            "B": "a",
+            "C": "the",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'at an angle' (theo một góc nghiêng); 'angle' bắt đầu bằng nguyên âm /æ/ nên dùng mạo từ 'an'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "when",
+            "B": "which",
+            "C": "that",
+            "D": "where"
+          },
+          "correct_answer": "D",
+          "explanation": "Trạng từ quan hệ 'where' bổ nghĩa cho địa điểm 'dangerous areas, like rocks or piers' (nơi mà sóng có thể mạnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "carry",
+            "B": "hand",
+            "C": "call",
+            "D": "find"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'call for help' (gọi trợ giúp).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>In many communities, small local businesses play an important role. They provide goods and services that are unique to the area and often offer more personalized customer service. Local shops, markets, and restaurants are great places to find fresh produce, handmade crafts, or speciality items that you might not find in big stores. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> It also creates jobs for local people, which strengthens the local economy.</p><p><b>b.</b> Supporting these businesses helps the community in many ways.</p><p><b>c.</b> When you buy locally, the money stays in the community, helping it grow.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "a-c-b",
+            "C": "c-a-b",
+            "D": "b-c-a"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự hợp lý: (b) nêu ý khái quát ủng hộ doanh nghiệp địa phương mang lại nhiều lợi ích → (c) giải thích lợi ích thứ nhất (tiền ở lại cộng đồng) → (a) dùng 'It also' bổ sung lợi ích thứ hai (tạo việc làm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Big stores are different from local shops, markets, and restaurants in many ways.",
+            "B": "By shopping locally, we can make a big difference in our community's future.",
+            "C": "Lastly, the local economy wholly depends on the development of small businesses.",
+            "D": "Supporting these local businesses helps the neighbourhood of the community."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B ('Bằng cách mua sắm tại địa phương, chúng ta có thể tạo ra sự khác biệt lớn cho tương lai cộng đồng') tổng kết trọn vẹn và tự nhiên nhất ý nghĩa toàn đoạn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Everyone knows that having a good lifestyle is important for our health and happiness. One key part of a healthy lifestyle is eating nutritious foods. If we {{1}} fruits, vegetables, and whole grains in our meals, we will feel better. Drinking plenty of water also helps us stay hydrated. Regular exercise {{2}}, so if we can do the activities we enjoy, like walking or playing sports, we will stay active. Getting enough sleep will be {{3}}; if we sleep for about 7 to 8 hours each night, our bodies will recover, and our minds will stay {{4}}. Spending a happy time with family and friends every day will improve our {{5}} and reduce stress. Lastly, if we take time to relax and do things we love, {{6}} reading or listening to music, we will feel balanced and lead happier, healthier lives.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "exclude",
+            "B": "include",
+            "C": "preserve",
+            "D": "reduce"
+          },
+          "correct_answer": "B",
+          "explanation": "'include ... in our meals' (đưa trái cây, rau củ và ngũ cốc nguyên hạt vào bữa ăn) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "keeps us fit and strong",
+            "B": "keeps us fit but strong",
+            "C": "keeps fit and strong us",
+            "D": "keeps us fit or strong"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'keep + O + adj' kết hợp liên từ đẳng lập 'and' → 'keeps us fit and strong' (giữ cho chúng ta cân đối và khỏe mạnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "other important factors",
+            "B": "another factor important",
+            "C": "another important factor",
+            "D": "important another factor"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ số ít 'Getting enough sleep' đi với cụm danh từ số ít đúng trật tự: 'another + adj + singular noun' → 'another important factor'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "clean",
+            "B": "stylish",
+            "C": "free",
+            "D": "clear"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ tự nhiên: 'our minds will stay clear' (đầu óc luôn tỉnh táo, minh mẫn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "mood",
+            "B": "situation",
+            "C": "condition",
+            "D": "atmosphere"
+          },
+          "correct_answer": "A",
+          "explanation": "'improve our mood and reduce stress' (cải thiện tâm trạng và giảm căng thẳng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "alike",
+            "B": "liking",
+            "C": "like",
+            "D": "likely"
+          },
+          "correct_answer": "C",
+          "explanation": "Giới từ 'like' dùng để liệt kê ví dụ ('like reading or listening to music' — như đọc sách hoặc nghe nhạc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Because of his hard work, he made a success of his business.",
+          "options": {
+            "A": "Because his work was hard, he made a success of his business.",
+            "B": "He was successful in his business as he worked very hard.",
+            "C": "His business was successful though he worked very hard.",
+            "D": "Because he made a success of his business, he worked hard."
+          },
+          "correct_answer": "B",
+          "explanation": "'Because of his hard work' = 'as he worked very hard' (vì anh ấy làm việc chăm chỉ); 'made a success of his business' = 'was successful in his business'. Phương án A sai nghĩa vì 'work was hard' nghĩa là công việc khó khăn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "She said to me: \"Do you like Japanese food?\"",
+          "options": {
+            "A": "She wanted me to like Japanese food.",
+            "B": "She told me she liked Japanese food.",
+            "C": "She asked me if she liked Japanese food.",
+            "D": "She asked me whether I liked Japanese food."
+          },
+          "correct_answer": "D",
+          "explanation": "Tường thuật câu hỏi Yes/No: 'S + asked + O + if/whether + S + V (lùi thì)'. Đổi ngôi 'you' → 'I', lùi thì 'like' → 'liked'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "wish / have / enough / money / can spend / holiday / United Kingdom",
+          "options": {
+            "A": "I wish I have enough money and I could spend my holiday in the United Kingdom.",
+            "B": "I wish I had enough money to be spending my holiday in the United Kingdom.",
+            "C": "I wish I had enough money so I can spend my holiday in the United Kingdom.",
+            "D": "I wish I had enough money so that I could spend my holiday in the United Kingdom."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước cho hiện tại dùng quá khứ đơn ('had') kết hợp mệnh đề chỉ mục đích 'so that + S + could + V' ('so that I could spend...').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "be / kind / you / invite / us / dinner / Saturday",
+          "options": {
+            "A": "It was kind for you to invite us to have dinner this Saturday.",
+            "B": "It is very kind of you to invite us having dinner last Saturday.",
+            "C": "It is very kind of you to invite us to have dinner this Saturday.",
+            "D": "You are very kind if you invite us to have dinner on Saturday."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc chuẩn: 'It is (very) kind of someone to V' + 'invite someone to V' → 'It is very kind of you to invite us to have dinner this Saturday.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 4",
+      "media_url": "/exam-media/pt4-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "This car is broken by electricity.",
+            "B": "There is no electricity for your cars.",
+            "C": "You can charge your electric cars here.",
+            "D": "You can't charge your electric cars at home."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo hình chiếc ô tô kèm dây phích cắm điện là ký hiệu trạm sạc xe điện ('You can charge your electric cars here.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 4",
+      "media_url": "/exam-media/pt4-q30-notice.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You can get your membership cards from 2 p.m. to 5 p.m.",
+            "B": "Only members can visit the Science Club from 2 p.m. to 5 p.m.",
+            "C": "All students can visit the Science Club from 2 p.m. to 5 p.m.",
+            "D": "Membership cards are not for all students."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi 'The Science Club is open from 2 p.m. to 5 p.m. to students with membership cards.' → chỉ học sinh có thẻ thành viên (members) mới được vào câu lạc bộ từ 2 giờ đến 5 giờ chiều.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Our planet is home to an astounding diversity of animal species, each possessing unique characteristics and adaptations that enable them to thrive in their environments. From the towering giraffes of the African savanna to the polar bears of the Arctic, the animal kingdom captivates our imaginations and inspires our sense of wonder.</p><p>Beyond their beauty, animals play a crucial role in maintaining the delicate balance of our ecosystems. They serve as pollinators, decomposers, and predators, contributing to the overall health and resilience of the natural world. Additionally, many species serve as indicators of environmental health, alerting us to the impacts of human activities on their habitats.</p><p>Unfortunately, a <b><u>significant</u></b> number of animal species face threats such as habitat loss, poaching, and the effects of climate change. As stewards of the Earth, it is our responsibility to protect and conserve these magnificent creatures for future generations. This can be achieved through a complex approach, including supporting conservation efforts, adopting sustainable practices, and raising awareness about the plight of endangered species.</p><p>By <b><u>fostering</u></b> a deeper appreciation and understanding of the animal kingdom, we can cultivate a sense of respect for the natural world and our interconnectedness with all living beings. From the smallest insects to the largest marine mammals, each animal plays a vital role in the intricate web of life, and their preservation is crucial to the long-term health and flexibility of our planet.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt4-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the significance of the animal kingdom?",
+          "options": {
+            "A": "It maintains the balance of our ecosystems.",
+            "B": "It prevents human activities from destroying the environment.",
+            "C": "It possesses unique characteristics and adaptations.",
+            "D": "It is used by humans for a diverse number of purposes."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu rõ: 'animals play a crucial role in maintaining the delicate balance of our ecosystems.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What is the OPPOSITE meaning of <u>significant</u> in paragraph 3?",
+          "options": {
+            "A": "small",
+            "B": "considerable",
+            "C": "simple",
+            "D": "unstable"
+          },
+          "correct_answer": "A",
+          "explanation": "'a significant number' (một số lượng lớn/đáng kể) trái nghĩa với 'small' (nhỏ, ít).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What are the threats facing animal species today mentioned in paragraph 3?",
+          "options": {
+            "A": "Environment destruction and climate change",
+            "B": "Habitat loss, poaching, and climate change",
+            "C": "Habitat loss and pollution",
+            "D": "Climate change and deforestation"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 liệt kê chính xác: 'face threats such as habitat loss, poaching, and the effects of climate change.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which is NOT mentioned as an approach to the conservation of animals?",
+          "options": {
+            "A": "Supporting conservation efforts",
+            "B": "Raising awareness about the plight of endangered species",
+            "C": "Appreciating a deeper understanding of the animal kingdom",
+            "D": "Adopting sustainable practices"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 3 nêu 3 phương pháp bảo tồn gồm A, B, D ('supporting conservation efforts, adopting sustainable practices, and raising awareness...'), không liệt kê C trong nhóm phương pháp này.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>fostering</u> in the last paragraph is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "estimating",
+            "B": "proposing",
+            "C": "encouraging",
+            "D": "permitting"
+          },
+          "correct_answer": "C",
+          "explanation": "'fostering' (nuôi dưỡng, thúc đẩy) gần nghĩa nhất với 'encouraging' (khuyến khích, thúc đẩy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is probably the best title for the passage?",
+          "options": {
+            "A": "The Diversity of Animal Species on Earth",
+            "B": "The Impact of Human Activities on Animals",
+            "C": "The Role of Animals in People's Life",
+            "D": "The Remarkable World of Animals"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc trình bày bao quát về sự đa dạng, vai trò sinh thái, các mối đe dọa và trách nhiệm bảo tồn thế giới động vật → tiêu đề D ('The Remarkable World of Animals') bao quát đầy đủ nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt4-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Filmmaking is the process of creating movies. It involves many steps, from writing the script to filming and editing the final product. First, a script is written, which tells the story and includes dialogue for the actors. {{1}} This includes choosing locations, casting actors, and deciding on costumes. During filming, the director guides the actors and crew to bring the story to life. {{2}} to record dialogue and music. After filming, the editing process begins. Editors cut and arrange the footage to create a smooth and exciting story. {{3}} Filmmaking is a teamwork effort that requires creativity and attention to detail. Many people work together, {{4}}. In the end, a film can entertain, inform, or inspire audiences around the world, making filmmaking a powerful form of art.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "After the script, the filmmakers plan how to shoot the film.",
+        "B": "including directors, producers, writers, and actors",
+        "C": "They use cameras to capture the scenes and sound equipment",
+        "D": "They also add special effects and music to enhance the film."
+      },
+      "questions": [
+        {
+          "id": "pt4-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Tiếp nối bước viết kịch bản ('First, a script is written...') và dẫn sang câu sau ('This includes choosing locations...') → A ('After the script, the filmmakers plan how to shoot the film.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Đứng trước cụm '...to record dialogue and music' trong khâu quay phim → C ('They use cameras to capture the scenes and sound equipment').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nối tiếp công việc của các biên tập viên ('Editors cut and arrange the footage...') → D ('They also add special effects and music to enhance the film.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt4-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Liệt kê những người cùng làm việc sau dấu phẩy ('Many people work together, ...') → B ('including directors, producers, writers, and actors').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

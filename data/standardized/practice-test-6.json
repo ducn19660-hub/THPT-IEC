@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT6",
+  "exam_title": "Practice Test 6 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt6-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "lau<u>gh</u>ter",
+            "B": "cau<u>gh</u>t",
+            "C": "tau<u>gh</u>t",
+            "D": "dau<u>gh</u>ter"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'gh' trong 'laughter' /ˈlɑːftə(r)/ phát âm là /f/, còn trong 'caught', 'taught', 'daughter' là âm câm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>h</u>andicraft",
+            "B": "shopa<u>h</u>olic",
+            "C": "<u>h</u>onour",
+            "D": "<u>h</u>ighland"
+          },
+          "correct_answer": "C",
+          "explanation": "Chữ 'h' trong 'honour' /ˈɒnə(r)/ là âm câm, còn trong 'handicraft', 'shopaholic', 'highland' phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "popular",
+            "B": "industry",
+            "C": "politics",
+            "D": "disaster"
+          },
+          "correct_answer": "D",
+          "explanation": "'disaster' /dɪˈzɑːstə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('popular', 'industry', 'politics') có trọng âm rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "addicted",
+            "B": "leftover",
+            "C": "tornado",
+            "D": "mechanic"
+          },
+          "correct_answer": "B",
+          "explanation": "'leftover' /ˈleftəʊvə(r)/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('addicted', 'tornado', 'mechanic') có trọng âm rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mother ______ to the supermarket. She won't come home till 10 o'clock.",
+          "options": {
+            "A": "just goes",
+            "B": "is just going",
+            "C": "has just gone",
+            "D": "will just go"
+          },
+          "correct_answer": "C",
+          "explanation": "Diễn tả hành động vừa mới xảy ra và kết quả còn ở hiện tại (mẹ đã đi siêu thị và chưa về) → dùng thì Hiện tại hoàn thành với 'just': 'has just gone'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "They are considering ______ the house before the prices go up.",
+          "options": {
+            "A": "buy",
+            "B": "to buy",
+            "C": "bought",
+            "D": "buying"
+          },
+          "correct_answer": "D",
+          "explanation": "Động từ 'consider' đi với danh động từ (consider + V-ing: cân nhắc làm gì) → 'buying'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "To be healthy, try to ______ the amount of fat in your diet.",
+          "options": {
+            "A": "rise",
+            "B": "reduce",
+            "C": "reject",
+            "D": "refuse"
+          },
+          "correct_answer": "B",
+          "explanation": "'reduce the amount of fat' (giảm lượng chất béo) phù hợp với ngữ cảnh giữ gìn sức khỏe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "They say it will be ______ to drive a car through the city in the rush hour because of the traffic jams.",
+          "options": {
+            "A": "possible",
+            "B": "impossible",
+            "C": "possibly",
+            "D": "impossibility"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'it will be + adj + to V' và ngữ cảnh tắc đường vào giờ cao điểm → dùng tính từ 'impossible' (không thể).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "If the sun shines, we'll go on ______ outing to the suburb.",
+          "options": {
+            "A": "the",
+            "B": "a",
+            "C": "an",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'go on an outing' (đi dã ngoại); 'outing' bắt đầu bằng nguyên âm /aʊ/ nên dùng mạo từ 'an'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "When he arrived at the hotel, ______.",
+          "options": {
+            "A": "he asked for a room",
+            "B": "a room is waiting for him",
+            "C": "he will have a room to stay",
+            "D": "he was going to ask a room"
+          },
+          "correct_answer": "A",
+          "explanation": "Sự phối hợp thì quá khứ đơn cho hai hành động nối tiếp nhau ('arrived ... asked for a room'). B, C sai thì; D thiếu giới từ 'for' sau 'ask'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Students have a(n) ______ between learning French or German as a second foreign language.",
+          "options": {
+            "A": "choice",
+            "B": "opportunity",
+            "C": "difference",
+            "D": "variety"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'have a choice between A or/and B' (có quyền lựa chọn giữa A và B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- \"Would you like me to give you a hand?\"\n- \"______\"",
+          "options": {
+            "A": "Yes, the work is very hard.",
+            "B": "No. I wouldn't like it.",
+            "C": "Certainly. You're a good man.",
+            "D": "Thank you. That's very kind of you."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại lời đề nghị giúp đỡ ('give you a hand') một cách lịch sự → 'Thank you. That's very kind of you.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Evacuate the building by the nearest exit if possible. Do not use elevators during an evacuation!</li><li>{{1}} calm and listen to the teacher's instructions.</li><li>Do not stop to collect personal belongings.</li><li>Stay low to avoid smoke and cover your nose and mouth {{2}} needed.</li><li>Do not re-enter the building until you are {{3}} that it is safe to return.</li><li>If your clothes catch fire, stop, drop on the {{4}}, and roll. Keep rolling until the flames are gone.</li></ol>",
+      "passage_title": "What to Do in Case of a Fire at School",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Stay",
+            "B": "Stand",
+            "C": "Come",
+            "D": "Wait"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'Stay calm' (giữ bình tĩnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "because",
+            "B": "unless",
+            "C": "if",
+            "D": "but"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm rút gọn mệnh đề điều kiện: 'if needed' (nếu cần thiết).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "informing",
+            "B": "informed",
+            "C": "inform",
+            "D": "to inform"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc bị động 'be + V3/V-ed': 'until you are informed' (cho đến khi bạn được thông báo).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "earth",
+            "B": "soil",
+            "C": "land",
+            "D": "ground"
+          },
+          "correct_answer": "D",
+          "explanation": "'drop on the ground' (nằm xuống mặt đất/sàn) — quy tắc an toàn cháy nổ 'stop, drop, and roll'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Life in the countryside is often calm and enjoyable. The air is fresh and the nature is beautiful. In the countryside, you can see farms with animals like cows, sheep, and chickens. People grow fruits and vegetables, which are healthy and tasty. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> However, some people might find country life boring as there are fewer shops and activities compared to the city.</p><p><b>b.</b> The community is close-knit, neighbours are friendly and often help each other.</p><p><b>c.</b> Children can go outside freely, exploring fields and forests and playing traditional games.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "a-c-b",
+            "C": "b-c-a",
+            "D": "b-a-c"
+          },
+          "correct_answer": "C",
+          "explanation": "Tiếp nối các nét tích cực của vùng nông thôn: (b) cộng đồng gắn kết, hàng xóm thân thiện → (c) trẻ em vui chơi tự do → (a) dùng 'However' chuyển sang mặt hạn chế (ít cửa hàng và hoạt động hơn thành phố).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "In addition, city life is busier, more convenient, so cities attract many young people to come and live there.",
+            "B": "Overall, living in the countryside offers a slower pace of life, allowing people to enjoy simple pleasures like watching sunsets or having picnics by rivers.",
+            "C": "Some people might miss the excitement of the city, where there are many shops, restaurants, and activities.",
+            "D": "It is believed that life in the countryside is a perfect life for many people, especially for old people."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B bắt đầu bằng 'Overall' (Nhìn chung), tóm lược cân bằng và tự nhiên nhất ưu điểm nổi bật của cuộc sống nông thôn làm câu kết.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Community service is a great way to help others and make a positive impact in our neighborhoods. It involves volunteering time and effort to {{1}} local projects or organizations. There are many ways to get involved in community service. For example, you can help at {{2}} by sorting and distributing food to people in need. Another option is to participate in clean-up events at parks or beaches, {{3}} helps keep our environment beautiful. Community service also allows you to meet new people and learn more about different cultures. It can be a rewarding {{4}} because you see the difference you make in others' lives. Additionally, volunteering can help you develop new skills, such as teamwork and communication. Many schools and universities encourage {{5}} community service, as it builds a sense of responsibility and connection to the community. Overall, community service is not just about helping others; it is also about growing {{6}} and creating a better world for everyone.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "support",
+            "B": "maintain",
+            "C": "achieve",
+            "D": "protect"
+          },
+          "correct_answer": "A",
+          "explanation": "'support local projects or organizations' (hỗ trợ các dự án hoặc tổ chức địa phương).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "a food local bank",
+            "B": "a local bank food",
+            "C": "a local food bank",
+            "D": "a bank local food"
+          },
+          "correct_answer": "C",
+          "explanation": "Trật tự cụm danh từ chuẩn: 'a local food bank' (một ngân hàng thực phẩm địa phương).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "who",
+            "D": "what"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ quan hệ 'which' đứng sau dấu phẩy thay thế cho cả mệnh đề phía trước ('điều mà giúp giữ môi trường xanh đẹp').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "knowledge",
+            "B": "practice",
+            "C": "performance",
+            "D": "experience"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'a rewarding experience' (một trải nghiệm đáng giá, bổ ích).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "students to participate in",
+            "B": "students participating in",
+            "C": "students to participate with",
+            "D": "students participation for"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'encourage someone to V' kết hợp cụm động từ 'participate in' → 'encourage students to participate in'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "personal",
+            "B": "personally",
+            "C": "person",
+            "D": "personnel"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'growing' → 'growing personally' (phát triển về mặt cá nhân).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "More tourists would come to this country if it had a better climate.",
+          "options": {
+            "A": "Not many tourists come to this country as its climate is not so good.",
+            "B": "Many tourists come to this country because its climate is better.",
+            "C": "When many tourists come to a country, its climate should be good.",
+            "D": "Tourists do not come to this country as the climate here is so good."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 2 diễn tả giả định trái với thực tế ở hiện tại → thực tế là không có nhiều du khách đến đất nước này vì khí hậu của nó không được tốt lắm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "They didn't tell the police about the theft until it was far too late.",
+          "options": {
+            "A": "They didn't tell the police about the theft as they were too far.",
+            "B": "When it was far too late, then the police report about the theft.",
+            "C": "The theft wasn't reported to the police until it was far too late.",
+            "D": "The police were not asked about the theft until it was far too late."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển sang câu bị động đồng nghĩa: 'tell the police about the theft' = 'report the theft to the police' → 'The theft wasn't reported to the police until it was far too late.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "wish / can buy / tickets / tomorrow's football match",
+          "options": {
+            "A": "They wish they could buy tickets for tomorrow's football match.",
+            "B": "Their wish is they can buy tickets for tomorrow's football match.",
+            "C": "Their wish that they could buy tickets for tomorrow's football match.",
+            "D": "They wish they have bought tickets for tomorrow's football match."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu ước cho tương lai: 'S + wish + S + could + V' kết hợp 'tickets for + sự kiện' → 'They wish they could buy tickets for tomorrow's football match.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / listen / music / my headphones on / so / not hear / anything",
+          "options": {
+            "A": "I am listening to music and my headphones on so I didn't hear anything.",
+            "B": "I was listening to music with my headphones on so I not hear anything.",
+            "C": "I listened to music without my headphones on so I didn't hear anything.",
+            "D": "I was listening to music with my headphones on so I didn't hear anything."
+          },
+          "correct_answer": "D",
+          "explanation": "Phối hợp đúng thì quá khứ tiếp diễn ('was listening') + cụm 'with my headphones on' (đeo tai nghe) + phủ định quá khứ đơn ('didn't hear').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 6",
+      "media_url": "/exam-media/pt6-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can't escape by the exit.",
+            "B": "Go this way in case of emergency.",
+            "C": "Don't run through the emergency exit.",
+            "D": "There is no \"Emergency exit\" sign."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'Emergency Exit' kèm hình người chạy qua cửa chỉ lối thoát hiểm khi có tình huống khẩn cấp ('Go this way in case of emergency.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 6",
+      "media_url": "/exam-media/pt6-q30-notice.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You can let your dog run about.",
+            "B": "You must tie your dog to a post.",
+            "C": "You must keep your dog under control.",
+            "D": "You must lead your dogs out."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo 'Dogs must be kept on leads' nghĩa là phải đeo dây xích cho chó, tức là phải giữ chó trong tầm kiểm soát ('keep your dog under control').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In recent years, online shopping has become extremely popular, especially among teenagers. With just a few clicks, teenagers can buy clothes, shoes, gadgets, and more from the comfort of their own homes. This trend is not only convenient but also exciting for many young people.</p><p>One of the reasons teenagers prefer online shopping is the wide <b><u>variety</u></b> of choices. They can easily browse through hundreds of websites to find the latest fashion trends or the coolest gadgets. Online stores often offer discounts and promotions, which attract young shoppers who are always looking for a good deal.</p><p>Another unique aspect of online shopping for teenagers is the influence of social media. Many teenagers follow fashion influencers and celebrities on platforms like Instagram or TikTok. When they see their favorite influencers wearing certain brands, they want to buy the same items. This has made online shopping a social activity, where teens discuss and share their shopping experiences with friends.</p><p><b><u>However</u></b>, there are also some concerns. Teenagers may spend too much time shopping online or waste money on things they don't really need. Despite these challenges, online shopping continues to grow in popularity among teenagers, shaping the way they shop in the modern world.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt6-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The word <u>variety</u> in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "limit",
+            "B": "few",
+            "C": "range",
+            "D": "number"
+          },
+          "correct_answer": "C",
+          "explanation": "'a wide variety of choices' (nhiều lựa chọn đa dạng) đồng nghĩa với 'a wide range of choices'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What can be inferred about the role of social media in teenage shopping?",
+          "options": {
+            "A": "It has no influence on teenage shopping habits.",
+            "B": "It encourages teens to buy what their favorite influencers wear.",
+            "C": "It helps teenagers save money on online shopping.",
+            "D": "It makes teenagers shop in physical stores."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: 'When they see their favorite influencers wearing certain brands, they want to buy the same items.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, why do some teenagers prefer online shopping?",
+          "options": {
+            "A": "It is never expensive.",
+            "B": "They want to avoid discounts.",
+            "C": "It takes less time than going to a store.",
+            "D": "They can find the latest trends easily."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 viết: 'They can easily browse through hundreds of websites to find the latest fashion trends or the coolest gadgets.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT TRUE according to the passage?",
+          "options": {
+            "A": "Teenagers can find many choices when shopping online.",
+            "B": "Teenagers do not like discounts or promotions.",
+            "C": "Online shopping has become a social activity for teenagers.",
+            "D": "Teenagers may spend too much money shopping online."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nói các chương trình giảm giá và khuyến mãi 'attract young shoppers who are always looking for a good deal', nên câu B ('không thích giảm giá hay khuyến mãi') là sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>However</u> in the last paragraph is used to ______.",
+          "options": {
+            "A": "introduce a contrasting statement",
+            "B": "add some information",
+            "C": "give a result of what is mentioned",
+            "D": "mention another person or thing"
+          },
+          "correct_answer": "A",
+          "explanation": "Trạng từ liên kết 'However' (Tuy nhiên) dùng để dẫn nhập một ý tương phản (từ ưu điểm sang các lo ngại của mua sắm trực tuyến).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Online shopping is becoming popular among teens.",
+            "B": "Teenagers prefer shopping in physical stores.",
+            "C": "Teenagers do not like online shopping.",
+            "D": "Social media is not related to shopping."
+          },
+          "correct_answer": "A",
+          "explanation": "Toàn bài xoay quanh xu hướng mua sắm trực tuyến ngày càng phổ biến trong giới thanh thiếu niên, lý do, ảnh hưởng mạng xã hội và một số lưu ý.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt6-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Last summer, I had a memorable experience when I travelled to Ly Son Island with my family. It is a beautiful island belonging to Quang Ngai Province. The sun was shining, {{1}}.</p><p>On the first day, we built a big sandcastle together. My brother and I used buckets and shovels. It was fun to create towers and walls. Later, we swam in the sea. {{2}}. We saw colorful fish swimming around us, which made it even more exciting.</p><p>In the evening, we had a picnic on the beach. We ate seafood, fresh fruits and sandwiches while watching the sunset. {{3}}. After dinner, we played games, and I felt very happy.</p><p>This trip was special because I spent time with my family and enjoyed nature. I will always remember {{4}} at the beach. It was truly a wonderful experience!</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "The sky turned orange and pink, which was so beautiful",
+        "B": "and the sand was warm and soft",
+        "C": "the fun we had and the beautiful moments we shared",
+        "D": "The water was cool and refreshing"
+      },
+      "questions": [
+        {
+          "id": "pt6-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Nối tiếp sau dấu phẩy miêu tả khung cảnh bãi biển ('The sun was shining, ...') → B ('and the sand was warm and soft').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Tiếp nối ý đi bơi ở biển ('Later, we swam in the sea.') → D ('The water was cool and refreshing').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Miêu tả cảnh hoàng hôn ngay sau cụm 'while watching the sunset.' → A ('The sky turned orange and pink, which was so beautiful').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt6-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Làm tân ngữ cho động từ 'remember' ('I will always remember ... at the beach') → C ('the fun we had and the beautiful moments we shared').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

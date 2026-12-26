@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT15",
+  "exam_title": "Practice Test 15 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt15-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "thr<u>ea</u>t",
+            "B": "rep<u>ea</u>t",
+            "C": "p<u>ea</u>k",
+            "D": "f<u>ea</u>ture"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'threat' /θret/ phát âm là /e/, còn trong 'repeat', 'peak', 'feature' phát âm là /iː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "hy<u>g</u>iene",
+            "B": "con<u>g</u>ested",
+            "C": "ori<u>g</u>inal",
+            "D": "en<u>g</u>age"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'g' gạch chân trong 'engage' /ɪnˈɡeɪdʒ/ phát âm là /ɡ/, còn trong 'hygiene', 'congested', 'original' phát âm là /dʒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "accomplish",
+            "B": "assignment",
+            "C": "portable",
+            "D": "congested"
+          },
+          "correct_answer": "C",
+          "explanation": "'portable' /ˈpɔːtəbl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (accomplish, assignment, congested) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "deadline",
+            "B": "delay",
+            "C": "downtown",
+            "D": "explore"
+          },
+          "correct_answer": "A",
+          "explanation": "'deadline' /ˈdedlaɪn/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (delay /dɪˈleɪ/, downtown /ˌdaʊnˈtaʊn/, explore /ɪkˈsplɔː/) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The tutor wants to improve her ______ in maths to help her students better.",
+          "options": {
+            "A": "knowledge",
+            "B": "experience",
+            "C": "skill",
+            "D": "hobby"
+          },
+          "correct_answer": "A",
+          "explanation": "Gia sư muốn nâng cao kiến thức môn toán ('improve her knowledge in maths') để dạy học sinh tốt hơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "If he ______ to the party, he might meet some of my friends.",
+          "options": {
+            "A": "comes",
+            "B": "will come",
+            "C": "had come",
+            "D": "would come"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 với động từ khuyết thiếu 'might' ở mệnh đề chính → mệnh đề If chia thì Hiện tại đơn 'comes'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "There are ______ people interested in the workshop, so we need a larger venue.",
+          "options": {
+            "A": "few",
+            "B": "much",
+            "C": "many",
+            "D": "little"
+          },
+          "correct_answer": "C",
+          "explanation": "'people' là danh từ đếm được số nhiều và ngữ cảnh cần địa điểm lớn hơn (nhiều người quan tâm) → dùng 'many'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The new policy ______ by the management, and everyone is required to follow it strictly.",
+          "options": {
+            "A": "is introduced",
+            "B": "has introduced",
+            "C": "was introducing",
+            "D": "has been introduced"
+          },
+          "correct_answer": "D",
+          "explanation": "Có 'by the management' (câu bị động) và nhấn mạnh hành động đã ban hành xong để lại kết quả ở hiện tại ('everyone is required...') → dùng bị động Hiện tại hoàn thành 'has been introduced'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Sarah enjoys spending her free time ______ at animal shelters and helping stray animals find homes.",
+          "options": {
+            "A": "volunteer",
+            "B": "to volunteering",
+            "C": "volunteering",
+            "D": "to volunteer"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'spend time + V-ing' (dành thời gian làm gì) và song song với 'helping' → dùng 'volunteering'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "A: \"I'm planning to host a small gathering at my house this weekend.\"\nB: \"______\"",
+          "options": {
+            "A": "That sounds like a great plan! Do you need help with organising everything in advance?",
+            "B": "Hosting gatherings at home is too much effort; you might regret it later on.",
+            "C": "Why bother with that when you could go out somewhere more interesting instead?",
+            "D": "Are you sure that's a good idea? It might end up being too stressful."
+          },
+          "correct_answer": "A",
+          "explanation": "Phương án A là lời đáp lịch sự, nhiệt tình và sẵn sàng giúp đỡ khi bạn mình chia sẻ kế hoạch tổ chức buổi họp mặt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "He has a natural talent ______ drawing, and his artwork is admired by many people.",
+          "options": {
+            "A": "of",
+            "B": "for",
+            "C": "in",
+            "D": "with"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'have a talent for something/doing something' (có năng khiếu về lĩnh vực gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Exercising regularly can make you feel more ______, boosting your energy and overall well-being.",
+          "options": {
+            "A": "exhausted",
+            "B": "energetic",
+            "C": "sleepy",
+            "D": "passive"
+          },
+          "correct_answer": "B",
+          "explanation": "Tập thể dục đều đặn giúp tăng cường năng lượng nên khiến bạn cảm thấy tràn đầy năng lượng ('energetic').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li><b>Fill with Water:</b> Open the lid and {{1}} fresh water into the tank up to the maximum line. Close the lid {{2}}.</li><li><b>Power On:</b> Plug {{3}} the dispenser and press the power button to start heating.</li><li><b>Dispense Water:</b> Once {{4}} water is hot, place your cup under the spout and press the \"Dispense\" button.</li><li><b>Turn Off:</b> After use, switch off the power and unplug the machine.</li></ol>",
+      "passage_title": "How to Use the Hot Water Dispenser",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "pour",
+            "B": "flow",
+            "C": "serve",
+            "D": "prepare"
+          },
+          "correct_answer": "A",
+          "explanation": "'pour fresh water into the tank' nghĩa là đổ/rót nước sạch vào bình chứa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "secure",
+            "B": "securely",
+            "C": "security",
+            "D": "secured"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'Close' → 'Close the lid securely' (Đậy nắp chắc chắn/kín).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "with",
+            "B": "up",
+            "C": "from",
+            "D": "in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'plug in' nghĩa là cắm điện thiết bị.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "an",
+            "B": "a",
+            "C": "the",
+            "D": "Ø"
+          },
+          "correct_answer": "C",
+          "explanation": "Nước đã được nhắc đến ở bước 1 ('fresh water into the tank') nên đã xác định → dùng mạo từ 'the'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Our school held a sports day last weekend, and it was an exciting experience for everyone. Each activity was carefully planned. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> After lunch, we enjoyed a friendly football match, with both teams playing very well.</p><p><b>b.</b> At the end of the day, the winners received medals, and we celebrated together.</p><p><b>c.</b> In the morning, we started with a warm-up session followed by a running race.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "a-c-b",
+            "C": "c-a-b",
+            "D": "b-c-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Theo trình tự thời gian trong ngày hội thể thao: (c) 'In the morning' khởi động và chạy đua → (a) 'After lunch' đấu bóng đá giao hữu → (b) 'At the end of the day' trao huy chương và ăn mừng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Finally, we thanked our teachers for organising the event.",
+            "B": "To start with, sports day is a popular event at our school.",
+            "C": "Therefore, we felt a little tired after the warm-up session.",
+            "D": "After the football match, we had a big celebration with everyone."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau khi trao huy chương và ăn mừng cuối ngày ở câu (b), câu A ('Cuối cùng, chúng tôi cảm ơn thầy cô vì đã tổ chức sự kiện') kết thúc đoạn văn tự nhiên nhất (câu D bị lặp lại ý ăn mừng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Travelling in the future might be very different from how we travel today. With new technology, transportation is becoming faster, more comfortable, and more environmentally friendly. One exciting {{1}} is the idea of hyperloop trains, which can travel at extremely high speeds in a tube with little air resistance. This could allow people to travel between cities in a matter of minutes.</p><p>{{2}} interesting possibility is the use of flying cars or personal drones. Companies are working on these vehicles, which could allow people to travel {{3}} from one place to another without traffic. Flying cars would not need roads, which could {{4}} traffic jams and pollution.</p><p>Space tourism may also become popular. In the future, people might be able to book trips to the Moon or even Mars. {{5}} it is currently expensive, companies are working to make space travel affordable for everyone. With these new ways of travelling, we might see a future where transportation is faster, safer, and more convenient. Who knows? In a few years, we may be commuting to work {{6}} flying cars or visiting other planets for a vacation!</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "invention",
+            "B": "exploration",
+            "C": "experience",
+            "D": "development"
+          },
+          "correct_answer": "D",
+          "explanation": "'One exciting development is the idea of hyperloop trains' (Một bước phát triển thú vị là ý tưởng về tàu siêu tốc hyperloop) là cách diễn đạt tự nhiên nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Other",
+            "B": "The other",
+            "C": "Another",
+            "D": "Any others"
+          },
+          "correct_answer": "C",
+          "explanation": "Trước danh từ đếm được số ít 'interesting possibility' → dùng 'Another'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "randomly",
+            "B": "generally",
+            "C": "directly",
+            "D": "casually"
+          },
+          "correct_answer": "C",
+          "explanation": "'travel directly from one place to another' nghĩa là di chuyển thẳng từ nơi này sang nơi khác mà không gặp tắc đường.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "reduce",
+            "B": "maintain",
+            "C": "increase",
+            "D": "change"
+          },
+          "correct_answer": "A",
+          "explanation": "Ô tô bay không cần đường bộ nên giúp giảm ('reduce') ùn tắc giao thông và ô nhiễm.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "Because",
+            "B": "Although",
+            "C": "Moreover",
+            "D": "Also"
+          },
+          "correct_answer": "B",
+          "explanation": "Hai vế tương phản (hiện nay rất đắt đỏ >< các công ty đang nỗ lực làm cho giá cả phải chăng) → dùng 'Although'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "by",
+            "B": "at",
+            "C": "on",
+            "D": "in"
+          },
+          "correct_answer": "D",
+          "explanation": "Với phương tiện có tính từ bổ nghĩa và ở dạng số nhiều ('flying cars'), không dùng 'by' (chỉ đi với danh từ số ít không có định ngữ như 'by car') mà dùng 'in' ('in flying cars').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher explained the concept thoroughly so that everyone in class could understand it.",
+          "options": {
+            "A": "The teacher made sure everyone understood the concept by explaining it very clearly.",
+            "B": "The concept was briefly explained so that students could try to understand it later.",
+            "C": "The teacher explained the concept quickly, hoping that most students would understand it.",
+            "D": "The concept was explained by the teacher, but some students still found it confusing."
+          },
+          "correct_answer": "A",
+          "explanation": "'explained the concept thoroughly' (giải thích kỹ lưỡng) để mọi người đều hiểu đồng nghĩa nhất với câu A ('made sure everyone understood... by explaining it very clearly').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "She enjoys spending time with friends more than doing anything else on weekends.",
+          "options": {
+            "A": "Her favourite weekend activity is spending time with friends, among many others.",
+            "B": "Nothing else on weekends is as important to her as being with friends.",
+            "C": "She likes to be with her friends every weekend more than alone.",
+            "D": "On weekends, she prefers spending time with friends over doing other things."
+          },
+          "correct_answer": "D",
+          "explanation": "'enjoys X more than doing anything else' tương đương với 'prefers X over doing other things' (thích dành thời gian với bạn bè hơn làm những việc khác).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "mention / visit Japan / following spring / cherry blossoms",
+          "options": {
+            "A": "She mentioned that she planned to visit Japan the following spring to see cherry blossoms.",
+            "B": "She mentioned she will visit Japan in the following spring to see cherry blossoms.",
+            "C": "She mentioned that she plans to go to Japan to see the cherry blossoms in spring.",
+            "D": "She mentioned a visit to Japan to see the cherry blossoms in spring."
+          },
+          "correct_answer": "A",
+          "explanation": "Trong câu tường thuật với động từ quá khứ 'mentioned' và trạng ngữ 'the following spring', mệnh đề sau phải lùi thì ('planned') → phương án A chuẩn xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "say / can't attend / meeting / following day / appointment",
+          "options": {
+            "A": "He said he can't attend the meeting tomorrow because he has an appointment.",
+            "B": "He said he couldn't attend the meeting the following day as he had an appointment.",
+            "C": "He says he couldn't attend the meeting because of an appointment the next day.",
+            "D": "He said he has an appointment, so he couldn't attend the meeting tomorrow."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu tường thuật ở quá khứ ('said') phải lùi thì 'can't' → 'couldn't', 'has' → 'had', và đổi 'tomorrow' → 'the following day'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 15",
+      "media_url": "/exam-media/pt15-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Children can't play this game.",
+            "B": "Children and adults can play here.",
+            "C": "This is a primary school.",
+            "D": "This area is for children."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo hình thoi có hình hai trẻ em chơi bập bênh (khu vui chơi trẻ em) mang nghĩa khu vực này dành cho trẻ em ('This area is for children.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "To use a credit card, a minimum purchase of $15 is required."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Customers can use a credit card for any purchase amount.",
+            "B": "Only purchases totalling $15 or more can be paid by credit card.",
+            "C": "Cash payments are allowed for only purchases more than $15.",
+            "D": "Credit cards are not accepted at this location."
+          },
+          "correct_answer": "B",
+          "explanation": "'a minimum purchase of $15 is required' nghĩa là chỉ những hóa đơn từ 15 đô la trở lên mới được thanh toán bằng thẻ tín dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Choosing a career is an important step for 9th-grade students, as it helps them plan their future and set goals. At this age, many students are unsure about what they want to do. Some may think about careers in popular fields like medicine, law, or engineering, while others may feel <b><u>drawn</u></b> to creative paths, such as writing, art, or music. It's helpful to explore different career options to understand their interests and abilities.</p><p>One way to do this is by talking to professionals, family members, teachers, or even people online, who work in different fields. Students can learn more about what each job involves, the skills it requires, and the challenges they might face. It's also beneficial to try new activities or hobbies to discover hidden talents and passions.</p><p><b><u>Additionally</u></b>, choosing subjects in school that match their career interests can be useful. For example, students interested in science might focus on biology or chemistry, while those considering technology could take computer classes. Making these choices early can give students a strong foundation for future studies.</p><p>In the end, choosing a career is about understanding oneself and one's goals. Although it's okay not to have everything figured out, taking small steps now can help 9th graders find a career path that is both rewarding and enjoyable.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt15-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "All students know what they want to do for their future careers.",
+            "B": "9th graders should choose a career path as early as possible.",
+            "C": "Exploring different career choices can help students plan their future.",
+            "D": "Most students prefer creative careers over traditional fields."
+          },
+          "correct_answer": "C",
+          "explanation": "Toàn bài bàn về lợi ích và các cách khám phá nhiều lựa chọn nghề nghiệp khác nhau giúp học sinh lớp 9 định hướng tương lai → C đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>drawn</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "attracted",
+            "B": "unsure",
+            "C": "distant",
+            "D": "pulled away"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm 'feel drawn to something' (cảm thấy bị thu hút/hấp dẫn bởi điều gì) gần nghĩa nhất với 'attracted'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>Additionally</u> in paragraph 3 is used to ______.",
+          "options": {
+            "A": "introduce a contrasting idea",
+            "B": "introduce a new fact",
+            "C": "give a list of things",
+            "D": "give an example"
+          },
+          "correct_answer": "B",
+          "explanation": "'Additionally' (Ngoài ra, thêm vào đó) được dùng để bổ sung thêm một ý/thông tin mới ('introduce a new fact').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Based on the passage, we can infer that ______.",
+          "options": {
+            "A": "choosing career-related subjects in school can be beneficial for students",
+            "B": "9th graders have a clear understanding of what they want to become",
+            "C": "most students will choose science-related careers",
+            "D": "career choices are mostly determined by family members"
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 3 nêu rõ việc chọn các môn học phù hợp với sở thích nghề nghiệp sớm mang lại nền tảng vững chắc cho học tập sau này → suy ra A đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "Some students may be interested in fields like medicine and law.",
+            "B": "Career choices help students set future goals.",
+            "C": "9th-grade students should avoid new activities and hobbies.",
+            "D": "Early subject choices can build a foundation for future studies."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 khuyên học sinh nên thử các hoạt động và sở thích mới ('beneficial to try new activities or hobbies'), trái ngược với câu C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, what should students do to explore career options?",
+          "options": {
+            "A": "Choose their future career immediately.",
+            "B": "Avoid talking to professionals.",
+            "C": "Focus only on creative career paths.",
+            "D": "Try new activities to discover their interests."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 nêu rõ: 'It's also beneficial to try new activities or hobbies to discover hidden talents and passions.' → D đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt15-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>One type of natural disaster that can be mitigated is flooding. Floods often occur after heavy rain or when rivers overflow. To reduce the impact of floods, many countries build levees and dams. {{1}} that help keep water away from homes and roads. Dams are large structures that hold back water in rivers, allowing it to be released slowly.</p><p>{{2}}. These systems help water flow away quickly from streets and buildings, preventing water from gathering. Communities also prepare for floods {{3}}. These plans tell people what to do and where to go if a flood happens. Education is also key; teaching people about flood risks and safety can save lives. {{4}}. Mitigating the effects of flooding requires cooperation between governments, communities, and individuals to protect lives and property.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "By using these methods, we can reduce the damage caused by floods and keep people safe",
+        "B": "Another important measure is creating drainage systems",
+        "C": "Levees are walls made of earth or concrete",
+        "D": "by creating emergency plans and warning systems"
+      },
+      "questions": [
+        {
+          "id": "pt15-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu trước giới thiệu 'levees and dams', câu sau giải thích 'Dams are...' nên chỗ trống cần câu định nghĩa 'Levees' nối với mệnh đề quan hệ 'that help...' → C ('Levees are walls made of earth or concrete').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Câu sau nhắc đến 'These systems help water flow away quickly' → câu B ('Another important measure is creating drainage systems') giới thiệu hệ thống thoát nước.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Hoàn chỉnh câu 'Communities also prepare for floods...' và dẫn đến 'These plans' ở câu sau → D ('by creating emergency plans and warning systems').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt15-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Tổng kết hiệu quả của tất cả các biện pháp vừa nêu ở trên → A ('By using these methods, we can reduce the damage caused by floods and keep people safe').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT11",
+  "exam_title": "Practice Test 11 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt11-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "bro<u>ch</u>ure",
+            "B": "<u>ch</u>apped",
+            "C": "tou<u>ch</u>screen",
+            "D": "ex<u>ch</u>ange"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'ch' trong 'brochure' phát âm là /ʃ/, còn trong 'chapped', 'touchscreen', 'exchange' phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "repl<u>a</u>ce",
+            "B": "c<u>a</u>mpus",
+            "C": "b<u>a</u>sic",
+            "D": "voc<u>a</u>tional"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân 'a' trong 'campus' phát âm là /æ/, còn trong 'replace', 'basic', 'vocational' phát âm là /eɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "access",
+            "B": "pursue",
+            "C": "feature",
+            "D": "complex"
+          },
+          "correct_answer": "B",
+          "explanation": "'pursue' /pəˈsjuː/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (access, feature, complex) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "occupy",
+            "B": "recognise",
+            "C": "takeaway",
+            "D": "performance"
+          },
+          "correct_answer": "D",
+          "explanation": "'performance' /pəˈfɔːməns/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (occupy, recognise, takeaway) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The ______ of the ancient city are a popular tourist attraction in Viet Nam.",
+          "options": {
+            "A": "damages",
+            "B": "results",
+            "C": "ruins",
+            "D": "leftovers"
+          },
+          "correct_answer": "C",
+          "explanation": "'the ruins of the ancient city' (tàn tích của thành cổ) là cụm từ phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The park, ______ we often go jogging, is always clean and well-maintained by the local community.",
+          "options": {
+            "A": "who",
+            "B": "where",
+            "C": "which",
+            "D": "what"
+          },
+          "correct_answer": "B",
+          "explanation": "Trạng từ quan hệ chỉ nơi chốn 'where' (= in which) thay cho 'in the park' trong mệnh đề có đủ chủ ngữ và động từ ('we often go jogging').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher ______ that students should visit more museums to learn about history.",
+          "options": {
+            "A": "advises",
+            "B": "recommends",
+            "C": "suggests",
+            "D": "all of the above"
+          },
+          "correct_answer": "D",
+          "explanation": "Cả ba động từ 'advise', 'recommend', 'suggest' đều dùng được với cấu trúc 'V + that + S + (should) + V-inf' → chọn 'all of the above'.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Despite ______ hard, my grandfather always finds time to tell us stories about life in the past.",
+          "options": {
+            "A": "he worked",
+            "B": "work",
+            "C": "working",
+            "D": "to work"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'Despite' dùng danh từ hoặc danh động từ (V-ing) → 'Despite working hard'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- A: \"How do you like living in the city?\"\n- B: \"______\"",
+          "options": {
+            "A": "I love the excitement, but sometimes it gets too noisy.",
+            "B": "It's great! There are no trees and many cars on the road.",
+            "C": "I have no idea how living in a city affects my routines.",
+            "D": "It is not as quiet as the countryside so I sleep so well."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi 'How do you like...?' hỏi cảm nhận về việc sống ở thành phố → đáp án A tự nhiên và hợp lý nhất ('Tôi thích sự sôi động nhưng đôi khi quá ồn ào').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The more you travel, ______ you learn about different cultures and lifestyles.",
+          "options": {
+            "A": "the more",
+            "B": "the most",
+            "C": "the least",
+            "D": "the less"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc so sánh kép (càng... càng...): 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' → 'The more ..., the more ...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "If everybody ______ the traffic rules, the road will be much safer.",
+          "options": {
+            "A": "controls",
+            "B": "completes",
+            "C": "performs",
+            "D": "obeys"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'obey the traffic rules' (tuân thủ luật giao thông).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ enough money to travel to all the wonders of Viet Nam.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "will have",
+            "D": "have had"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước cho hiện tại (S + wish + S + V-ed/V2) → dùng 'had'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Do not turn {{1}} any lights or devices.</li><li>Open the windows and doors.</li><li>Leave {{2}} house immediately.</li><li>{{3}} emergency services or the gas company once you are outside.</li><li>Stay away from the house until it is {{4}}.</li></ol>",
+      "passage_title": "If You Smell Gas at Home",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "down",
+            "C": "up",
+            "D": "out"
+          },
+          "correct_answer": "A",
+          "explanation": "'Do not turn on any lights or devices' (Không bật bất kỳ đèn hay thiết bị điện nào để tránh tia lửa gây cháy nổ khí gas).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "a",
+            "B": "Ø",
+            "C": "the",
+            "D": "an"
+          },
+          "correct_answer": "C",
+          "explanation": "'Leave the house immediately' (Rời khỏi ngôi nhà ngay lập tức – ngôi nhà xác định nơi đang có mùi gas).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Watch",
+            "B": "Observe",
+            "C": "Call",
+            "D": "Listen"
+          },
+          "correct_answer": "C",
+          "explanation": "'Call emergency services or the gas company' (Gọi dịch vụ khẩn cấp hoặc công ty gas).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "unsafe",
+            "B": "safety",
+            "C": "safely",
+            "D": "safe"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau động từ to-be 'is' cần tính từ mang nghĩa an toàn → 'until it is safe' (cho đến khi an toàn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Traditional Vietnamese music is an important part of the culture. It reflects the history and stories of the people. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Instruments like the đàn bầu create unique sounds that deeply move listeners.</p><p><b>b.</b> Listening to this music helps us connect with and appreciate Vietnamese heritage.</p><p><b>c.</b> Inspired by this connection, many young people are learning to play traditional songs to keep the culture alive.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-c-b",
+            "B": "c-a-b",
+            "C": "a-b-c",
+            "D": "c-b-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự hợp lý: (a) Nhạc cụ như đàn bầu tạo ra âm thanh độc đáo lay động người nghe → (b) Nghe thứ âm nhạc này giúp kết nối và trân trọng di sản Việt Nam → (c) 'Inspired by this connection' (Được truyền cảm hứng từ sự kết nối này), nhiều người trẻ học chơi nhạc truyền thống.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "As a result, traditional Vietnamese music continues to inspire people today.",
+            "B": "However, young people are no longer interested in traditional music.",
+            "C": "Consequently, traditional instruments like the đàn bầu are rarely heard anymore.",
+            "D": "Therefore, the rich heritage of Vietnamese music has been forgotten over time."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu (c) nói nhiều người trẻ đang học nhạc truyền thống để giữ gìn văn hóa → câu A ('Kết quả là âm nhạc truyền thống Việt Nam tiếp tục truyền cảm hứng cho mọi người ngày nay') kết bài hợp lý nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Electronic devices have become an essential part of modern life. They {{1}} items like smartphones, computers, tablets, and smartwatches. These devices help people communicate {{2}} others, access information quickly, and entertain themselves with games and videos. In education, electronic devices are useful tools for learning. Students can use them to research topics, complete homework, and collaborate with classmates online. Teachers can also use electronic devices to present lessons in an {{3}} way. However, excessive use of electronic devices can lead to problems. Spending too much time on screens may affect health, {{4}}, causing eye strain and reducing physical activity. It is important to use electronic devices suitably. Setting limits on screen time and taking regular breaks can help prevent negative effects. Parents and teachers can guide young people on {{5}}. Electronic devices offer many benefits, but it is important to balance their use with other activities. In conclusion, electronic devices {{6}} today's world, and understanding how to use them properly is important for everyone.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "include",
+            "B": "contain",
+            "C": "consist",
+            "D": "make"
+          },
+          "correct_answer": "A",
+          "explanation": "'include' (bao gồm các ví dụ liệt kê phía sau); 'consist' phải đi kèm giới từ 'of'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "about",
+            "B": "with",
+            "C": "on",
+            "D": "out"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ cố định: 'communicate with somebody' (giao tiếp với ai).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "interaction",
+            "B": "interactive",
+            "C": "interact",
+            "D": "interactively"
+          },
+          "correct_answer": "B",
+          "explanation": "Giữa mạo từ 'an' và danh từ 'way' cần một tính từ → 'an interactive way' (một cách tương tác sinh động).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "for example",
+            "B": "however",
+            "C": "in general",
+            "D": "therefore"
+          },
+          "correct_answer": "A",
+          "explanation": "Phía sau nêu ví dụ cụ thể về ảnh hưởng sức khỏe (mỏi mắt, giảm vận động) → dùng 'for example' (ví dụ như).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "how to use these devices wisely",
+            "B": "how wisely for these devices to use",
+            "C": "how these devices to use wisely",
+            "D": "how wisely to use these devices"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc chuẩn 'how + to-V + O + adv': 'how to use these devices wisely' (cách sử dụng các thiết bị này một cách khôn ngoan).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "have little impact on",
+            "B": "play a significant role in",
+            "C": "are rapidly evolving in",
+            "D": "are unnecessary in"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'play a significant role in today's world' (đóng vai trò quan trọng trong thế giới ngày nay) tổng kết đúng nội dung toàn bài.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"We are going to the cinema tonight to watch a new movie,\" she said.",
+          "options": {
+            "A": "She said they are going to the cinema tonight to watch a new movie.",
+            "B": "She said they were going to the cinema that night to watch a new movie.",
+            "C": "She said they would go to the cinema tonight to watch a new movie.",
+            "D": "She said they are going to the cinema that night to watch a new movie."
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển sang câu gián tiếp với 'said': đổi 'We' → 'they', lùi thì 'are going' → 'were going', và đổi trạng từ thời gian 'tonight' → 'that night'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "She decided to become a doctor because she enjoys helping others.",
+          "options": {
+            "A": "She chose to become a doctor since she loves helping people.",
+            "B": "She decides to become a doctor because of her love for helping others.",
+            "C": "She will decide to become a doctor because she enjoys helping others.",
+            "D": "She decided to be a doctor as she was bored with helping others."
+          },
+          "correct_answer": "A",
+          "explanation": "'decided' = 'chose' (quá khứ đơn), 'because' = 'since', 'enjoys helping others' = 'loves helping people'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Air pollution / caused / vehicles / industries / major problem / cities.",
+          "options": {
+            "A": "Air pollution, caused by vehicles and industries, is a major problem at cities.",
+            "B": "Air pollution caused by vehicles and industries have been a major problem in cities.",
+            "C": "Air pollution is caused by vehicles and industries is being a major problem at cities.",
+            "D": "Air pollution caused by vehicles and industries is a major problem in cities."
+          },
+          "correct_answer": "D",
+          "explanation": "Chủ ngữ không đếm được số ít 'Air pollution' đi với động từ 'is', cụm phân từ quá khứ 'caused by vehicles and industries' bổ nghĩa cho chủ ngữ, và dùng giới từ 'in cities'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Education / important / teenagers / prepare / future / success / life.",
+          "options": {
+            "A": "Education has been important for teenagers to prepare for future success in life.",
+            "B": "Education is important for teenagers in preparing for future success at life.",
+            "C": "Education is important for teenagers to prepare for future success in life.",
+            "D": "Education is important with teenagers to prepare to future success at life."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc chuẩn: 'be important for somebody to do something', 'prepare for something', và cụm 'in life'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 11",
+      "media_url": "/exam-media/pt11-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You don't have to pay taxes on items bought at Duty-Free Shops.",
+            "B": "You are required to pay local taxes when buying items at Duty-Free Shops.",
+            "C": "People must pay extra taxes for products in Duty-Free Shops.",
+            "D": "In Duty-Free Shops, taxes are lower than in regular stores."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'DUTY-FREE SHOPS' nghĩa là cửa hàng miễn thuế – khách hàng không phải trả thuế khi mua hàng tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE: Exchange Rates",
+        "body": "Current exchange rates against the Vietnamese Dong (VND):\nRates may change throughout the day.\nPlease check with our staff for updates."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The exchange rates on the notice board are updated once a week.",
+            "B": "The notice board shows rates for different currencies against the local one.",
+            "C": "People can only exchange currencies listed on the notice board during weekends.",
+            "D": "The notice board shows fixed rates that do not change throughout the day."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo hiển thị tỷ giá quy đổi hiện hành của các ngoại tệ so với đồng Việt Nam ('against the Vietnamese Dong (VND)'), và tỷ giá có thể thay đổi trong ngày.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Remembering the past is an essential part of understanding who we are and where we come from. For many people, memories of childhood, school days, and family traditions are <b><u>precious</u></b>. These memories shape our identity and help us stay connected to our roots. Reflecting on the past can bring a sense of comfort, especially during challenging times. It reminds us of how far we have come and how much we have grown. However, it is important not to <b><u>dwell</u></b> too much on past mistakes or regrets, as this can prevent us from living fully in the present.</p><p>In addition to personal memories, people also remember important historical events that have shaped the world. These events, such as wars, revolutions, and scientific discoveries, serve as reminders of humanity's progress and struggles. Celebrating historical anniversaries and visiting museums or monuments can help future generations appreciate the lessons of the past. While it is important to look back, it is equally important to use these lessons to create a better future.</p><p>Balancing memories with forward-thinking can help us lead more meaningful lives. By remembering the past and learning from it, we can make better decisions and shape a brighter future for ourselves and for others.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt11-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Focusing only on past mistakes is important for growth.",
+            "B": "Remembering the past helps us understand ourselves and build a better future.",
+            "C": "Historical events should not be celebrated because they happened long ago.",
+            "D": "People should avoid thinking about the past to live happily."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc nhấn mạnh việc ghi nhớ ký ức cá nhân và lịch sử giúp ta hiểu rõ bản thân, trân trọng bài học quá khứ để xây dựng tương lai tốt đẹp hơn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>precious</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "valuable",
+            "B": "worthless",
+            "C": "forgotten",
+            "D": "difficult"
+          },
+          "correct_answer": "A",
+          "explanation": "'precious' (quý giá, trân quý) đồng nghĩa với 'valuable'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>dwell</u> in paragraph 1 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "focus",
+            "B": "forget",
+            "C": "remember",
+            "D": "consider"
+          },
+          "correct_answer": "B",
+          "explanation": "'dwell (on)' (nghĩ ngợi mãi, chìm đắm vào) trái nghĩa với 'forget' (quên đi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "Memories of the past can bring comfort during hard times.",
+            "B": "People should never think about past mistakes.",
+            "C": "Celebrating historical events helps future generations appreciate the past.",
+            "D": "Personal and historical memories shape who we are."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc chỉ khuyên không nên chìm đắm quá mức ('not to dwell too much') vào sai lầm quá khứ, chứ không nói không bao giờ được nghĩ tới (vì ta vẫn cần học hỏi từ quá khứ) → B sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-reading-q5",
+          "order_in_group": 5,
+          "prompt": "From the passage, it can be inferred that ______.",
+          "options": {
+            "A": "remembering past mistakes can prevent people from moving forward",
+            "B": "historical events are not important for the present",
+            "C": "personal memories are more important than historical events",
+            "D": "people should never look back at the past to live fully"
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 1 nêu rõ việc quá bận tâm đến sai lầm hay hối tiếc trong quá khứ có thể cản trở chúng ta sống trọn vẹn ở hiện tại và tiến bước.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, how can people benefit from remembering the past?",
+          "options": {
+            "A": "By dwelling on past mistakes to avoid repeating them.",
+            "B": "By ignoring memories and focusing on the future.",
+            "C": "By using lessons from the past to make better decisions.",
+            "D": "By living in the past to feel comfort and security."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn cuối khẳng định: 'By remembering the past and learning from it, we can make better decisions and shape a brighter future...'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt11-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 11",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>I live in a close-knit community where everyone knows each other. {{1}}. This could mean taking care of a neighbour's pet or organising a community event. Every Saturday, there's a local market where farmers sell fresh fruits, vegetables, and home-made goods. It's a great place to meet friends, chat, and support local businesses. We also {{2}}, like yoga classes, cooking lessons, and even charity drives.</p><p>One of my favourite events is the annual summer festival. Everyone gathers at the park for games, music, and food. {{3}}. Another important part of our community is the clean-up day. Once a month, we all come together to clean the streets, parks, and public spaces. It's a great way to {{4}}. I feel lucky to live in such a caring and supportive community.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "have a community centre where events and activities take place",
+        "B": "It's a fun way to bring people together and celebrate our neighbourhood",
+        "C": "People are always ready to lend a helping hand",
+        "D": "keep our neighbourhood beautiful and safe"
+      },
+      "questions": [
+        {
+          "id": "pt11-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu sau nêu ví dụ 'taking care of a neighbour's pet or organising a community event' → câu trước cần nói về tinh thần sẵn sàng giúp đỡ nhau → C ('People are always ready to lend a helping hand').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'We also' cần cụm vị ngữ chỉ nơi tổ chức lớp yoga, nấu ăn, quyên góp từ thiện → A ('have a community centre where events and activities take place').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Đứng sau mô tả lễ hội mùa hè hàng năm với trò chơi, âm nhạc và đồ ăn → B nhận xét ý nghĩa của lễ hội ('It's a fun way to bring people together and celebrate our neighbourhood').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt11-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau 'It's a great way to' (nói về ngày tổng vệ sinh khu phố) cần cụm động từ nguyên mẫu → D ('keep our neighbourhood beautiful and safe').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

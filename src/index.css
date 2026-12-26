@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --hairline: rgba(31, 27, 22, 0.09);
+  --hairline-strong: rgba(31, 27, 22, 0.16);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F4EE;
+    color: #1F1B16;
+  }
+
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04";
+  }
+
+  *:focus-visible {
+    outline: 2px solid #1B4D3E;
+    outline-offset: 2px;
+  }
+}
+
+.border-hairline {
+  border-color: var(--hairline);
+}
+
+.border-hairline-strong {
+  border-color: var(--hairline-strong);
+}
+
+/* Signature detail: inline dynamic blank token inside Cloze & Removed Phrases passages */
+.exam-blank-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 8px;
+  margin: 0 2px;
+  border-radius: 6px;
+  background-color: #EFE9DF;
+  border: 1px solid rgba(31, 27, 22, 0.14);
+  color: #1B4D3E;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.86em;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Signature detail: crisp academic ink underline for pronunciation targets & reading keywords */
+.rich-exam-text u {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  text-decoration-color: #1B4D3E;
+  font-weight: 500;
+}
+
+.rich-exam-text b {
+  font-weight: 600;
+}
+
+.exam-passage p {
+  margin-bottom: 12px;
+  line-height: 1.75;
+}
+
+.exam-passage p:last-child {
+  margin-bottom: 0;
+}
+
+/* Single calm entrance animation */
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-enter {
+  animation: pageEnter 320ms var(--ease-out) both;
+}

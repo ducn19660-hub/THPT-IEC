@@ -1,0 +1,875 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT7",
+  "exam_title": "Practice Test 7 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt7-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "a<u>cc</u>ount",
+            "B": "a<u>cc</u>ess",
+            "C": "a<u>cc</u>ident",
+            "D": "su<u>cc</u>ess"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'cc' trong 'account' /əˈkaʊnt/ phát âm là /k/, còn trong 'access' /ˈækses/, 'accident' /ˈæksɪdənt/, 'success' /səkˈses/ phát âm là /ks/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "h<u>a</u>bitat",
+            "B": "l<u>a</u>ndslide",
+            "C": "tr<u>a</u>nslation",
+            "D": "<u>a</u>dvance"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'a' được gạch chân trong 'advance' /ədˈvɑːns/ phát âm là /ə/, còn trong 'habitat' /ˈhæbɪtæt/, 'landslide' /ˈlændslaɪd/, 'translation' /trænzˈleɪʃn/ phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "photograph",
+            "B": "counselor",
+            "C": "organic",
+            "D": "atmosphere"
+          },
+          "correct_answer": "C",
+          "explanation": "'organic' /ɔːˈɡænɪk/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('photograph', 'counselor', 'atmosphere') có trọng âm rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "delivery",
+            "B": "optimistic",
+            "C": "amenity",
+            "D": "embarrassing"
+          },
+          "correct_answer": "B",
+          "explanation": "'optimistic' /ˌɒptɪˈmɪstɪk/ có trọng âm rơi vào âm tiết thứ 3 (trước đuôi '-ic'); các từ còn lại ('delivery', 'amenity', 'embarrassing') có trọng âm rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "While the two thieves ______, someone stole their car.",
+          "options": {
+            "A": "argued",
+            "B": "are arguing",
+            "C": "were arguing",
+            "D": "would argue"
+          },
+          "correct_answer": "C",
+          "explanation": "Hành động đang diễn ra trong quá khứ sau 'While' ('were arguing') thì có hành động khác xen vào ('stole') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "We should use paper and other materials as ______ as we can.",
+          "options": {
+            "A": "economy",
+            "B": "economic",
+            "C": "economised",
+            "D": "economically"
+          },
+          "correct_answer": "D",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'use' trong cấu trúc so sánh bằng 'as + adv + as' → 'economically' (một cách tiết kiệm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Once ______ environmental damage is done, it takes many years for the system to recover.",
+          "options": {
+            "A": "the",
+            "B": "a",
+            "C": "an",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "D",
+          "explanation": "'environmental damage' là danh từ không đếm được dùng theo nghĩa chung → không dùng mạo từ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "I wish we ______ three months for summer holiday, as in my grandparents' time.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "will have",
+            "D": "can have"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước cho hiện tại (S + wish + S + V-ed/V2) → dùng 'had'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Many ethnic minority groups find it hard to ______ their own languages.",
+          "options": {
+            "A": "protect",
+            "B": "maintain",
+            "C": "guard",
+            "D": "defend"
+          },
+          "correct_answer": "B",
+          "explanation": "'maintain their own languages' (duy trì ngôn ngữ riêng của mình) là kết hợp từ tự nhiên và chính xác nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The secretary to ______ I talked didn't know where the meeting room was.",
+          "options": {
+            "A": "whom",
+            "B": "who",
+            "C": "that",
+            "D": "which"
+          },
+          "correct_answer": "A",
+          "explanation": "Đại từ quan hệ đứng ngay sau giới từ 'to' để chỉ người ('The secretary') bắt buộc phải dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "None of the servants were ______ when Mr. Smith wanted to send a message.",
+          "options": {
+            "A": "available",
+            "B": "attainable",
+            "C": "approachable",
+            "D": "applicable"
+          },
+          "correct_answer": "A",
+          "explanation": "'available' (có mặt, sẵn sàng giúp đỡ) là tính từ phù hợp nhất trong ngữ cảnh này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "- \"I think our lives are becoming more dependent on computers and smartphones.\"\n- \"______\"",
+          "options": {
+            "A": "You go too far, it is a lot of fun.",
+            "B": "I can't imagine life without them.",
+            "C": "I agree with you, they affect us much.",
+            "D": "I suggest reading electronic books."
+          },
+          "correct_answer": "B",
+          "explanation": "'I can't imagine life without them.' (Mình chẳng thể tưởng tượng cuộc sống thiếu chúng) thể hiện sự đồng tình tự nhiên với nhận định cuộc sống ngày càng phụ thuộc vào máy tính và điện thoại thông minh (C sai ngữ pháp tiếng Anh tự nhiên vì 'affect us much' dùng 'much' ở câu khẳng định).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>First, choose a category that is related to the material the students have learned. {{1}}, if they have learned a lesson about different foods, we could make the category fruits, vegetables, junk food, breakfast food, etc. {{2}} a timer for two minutes and tell the students they can begin. Their {{3}} is to see who can write down the most words that {{4}} that category in the time allowed. The student/team that gets the most words in their category wins.</p>",
+      "passage_title": "Instructions for a Category Game",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "In addition",
+            "B": "For example",
+            "C": "For a change",
+            "D": "In short"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu sau đưa ra ví dụ minh họa cụ thể về bài học đồ ăn → dùng 'For example'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Start",
+            "B": "Starts",
+            "C": "Started",
+            "D": "Starting"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu mệnh lệnh hướng dẫn cách chơi bắt đầu bằng động từ nguyên thể → 'Start a timer for two minutes'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "result",
+            "B": "message",
+            "C": "product",
+            "D": "goal"
+          },
+          "correct_answer": "D",
+          "explanation": "'Their goal is to...' (Mục tiêu của họ là...) phù hợp nhất khi giải thích luật chơi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "write down",
+            "B": "call for",
+            "C": "fit in",
+            "D": "take off"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'fit in' (phù hợp với, thuộc về) → 'words that fit in that category' (những từ thuộc nhóm chủ đề đó).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Leisure time is important for everyone, especially for young people. It is the time you spend relaxing and doing activities you enjoy. There are many ways to enjoy your leisure time. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Another fun activity is playing sports to keep you active and healthy as well as make new friends.</p><p><b>b.</b> One way is to read books. Reading can take you to new worlds and help you learn new things.</p><p><b>c.</b> You can also spend time with family and friends, watching movies, playing games, or going to the park; these are great ways to connect with others.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "c-b-a",
+            "C": "b-a-c",
+            "D": "c-a-b"
+          },
+          "correct_answer": "C",
+          "explanation": "Dựa vào các từ nối liệt kê: 'One way is...' (b) → 'Another fun activity is...' (a) → 'You can also...' (c) → trình tự chuẩn là b-a-c.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Therefore, it is a waste of time doing these things like painting, gardening, or cooking, etc. in your leisure time.",
+            "B": "Moreover, some people enjoy hobbies like painting, gardening, or cooking: they help to express oneself and try new skills.",
+            "C": "Firstly, you can go out to do some community service or charity work to help those people who need your help.",
+            "D": "In short, different people have different hobbies, which include photography, painting, gardening, or cooking, and so on."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B dùng 'Moreover' nối tiếp mạch liệt kê các hoạt động giải trí kèm lợi ích (vẽ tranh, làm vườn, nấu ăn giúp thể hiện bản thân và học kỹ năng mới), song song hoàn hảo với các câu b-a-c. Câu A trái nghĩa toàn bài; C sai từ nối 'Firstly'; D dùng 'In short' nhưng lại liệt kê loạt sở thích chưa hề nhắc ở trên.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Viet Nam is a country rich in customs and traditions. One important tradition is Tet, the Lunar New Year. Tet usually {{1}} in January or February. During this time, families clean their homes and cook special foods. People visit their relatives and give lucky money in red envelopes to children.</p><p>Another custom is the practice of {{2}}. Vietnamese people honor their ancestors by making altars in their homes. They offer food, flowers, and incense to remember their {{3}} ones.</p><p>Vietnamese culture also values respect for elders. Young people greet older people first and often use polite {{4}}. This shows respect and care.</p><p>Food plays a big role in Vietnamese culture. Traditional dishes like pho (noodle soup) and banh mi (sandwich) are very popular. Meals are often shared with family and friends, reflecting {{5}} importance of togetherness.</p><p>Festivals are also common, celebrating everything from harvests {{6}}. These customs and traditions help to create a strong sense of community in Viet Nam.</p>",
+      "passage_title": "Vietnamese Customs and Traditions",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "appears",
+            "B": "performs",
+            "C": "happens",
+            "D": "enters"
+          },
+          "correct_answer": "C",
+          "explanation": "'Tet usually happens in January or February' (Tết thường diễn ra vào tháng 1 hoặc tháng 2).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "ancestor worship",
+            "B": "worship ancestor",
+            "C": "ancestor worshipped",
+            "D": "worshipped ancestor"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm danh từ cố định: 'ancestor worship' (tục thờ cúng tổ tiên).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "lovely",
+            "B": "loved",
+            "C": "liked",
+            "D": "likely"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'loved ones' (những người thân yêu).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "sentences",
+            "B": "phrases",
+            "C": "vocabulary",
+            "D": "language"
+          },
+          "correct_answer": "D",
+          "explanation": "'use polite language' (sử dụng ngôn ngữ lịch sự) là kết hợp từ tự nhiên nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "the",
+            "B": "a",
+            "C": "an",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "A",
+          "explanation": "Danh từ 'importance' đã được xác định bởi cụm 'of togetherness' phía sau → dùng mạo từ xác định 'the'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "with historical events",
+            "B": "with events historical",
+            "C": "to events historical",
+            "D": "to historical events"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'from A to B' kết hợp trật tự tính từ đứng trước danh từ → 'from harvests to historical events'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Do you think you could go and fetch me a bucket of water?\" Tom asked me.",
+          "options": {
+            "A": "Tom asked me if I could go and fetch him a bucket of water.",
+            "B": "Tom wanted to know whether I could have a bucket of water.",
+            "C": "I wanted Tom to go and fetch me a bucket of water.",
+            "D": "Tom and I really could go and fetch a bucket of water."
+          },
+          "correct_answer": "A",
+          "explanation": "Tường thuật câu nhờ vả lịch sự: đổi ngôi 'you' → 'I', 'me' → 'him' → 'Tom asked me if I could go and fetch him a bucket of water.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "I'm really angry. My brother doesn't help me with my homework.",
+          "options": {
+            "A": "I wanted my brother to help me with my homework, and he did.",
+            "B": "I'm angry, but my brother has helped me with my homework.",
+            "C": "I wish my brother would help me with my homework.",
+            "D": "I wish I could help my brother with his homework."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'S + wish + S + would + V' dùng để phàn nàn hoặc bày tỏ mong muốn ai đó thay đổi hành vi ở hiện tại/tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "football fans / gather / the stadium / when / arrive",
+          "options": {
+            "A": "Football fans gathered outside the stadium when I arrived.",
+            "B": "After the football fans were gathering outside the stadium, I arrived.",
+            "C": "The football fans gathered outside the stadium when I was arriving.",
+            "D": "The football fans were gathering outside the stadium when I arrived."
+          },
+          "correct_answer": "D",
+          "explanation": "Hành động đang diễn ra ('The football fans were gathering') thì có hành động khác xen vào ('when I arrived') → dùng Quá khứ tiếp diễn kết hợp Quá khứ đơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "live / far / country / celebrate / Tet holiday / plenty / traditional foods",
+          "options": {
+            "A": "They live far from the country because they celebrate Tet holiday with plenty of traditional foods.",
+            "B": "Although they live far from the country, they celebrate Tet holiday with plenty of traditional foods.",
+            "C": "They live far from the country as if they celebrate Tet holiday with plenty of traditional foods.",
+            "D": "So they live far from the country, they celebrate Tet holiday with plenty of traditional foods."
+          },
+          "correct_answer": "B",
+          "explanation": "Hai vế mang quan hệ nhượng bộ (mặc dù sống xa quê hương, họ vẫn đón Tết với nhiều món ăn truyền thống) → dùng liên từ 'Although'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 7",
+      "media_url": "/exam-media/pt7-q29-sign.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You must wear a mask.",
+            "B": "Masks are forbidden here.",
+            "C": "You can buy masks here.",
+            "D": "You must hide your face."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo có hình người đeo khẩu trang nhắc nhở bắt buộc phải đeo khẩu trang ('You must wear a mask.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 7",
+      "media_url": "/exam-media/pt7-q30-notice.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?\nThe library ______.",
+          "options": {
+            "A": "is open 5 days a week",
+            "B": "closes later on Saturday",
+            "C": "is not open on Sunday",
+            "D": "closes on some weekdays"
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi giờ mở cửa thư viện vào các ngày trong tuần (8:30–16:00) và thứ Bảy (9:00–13:00), không mở cửa vào Chủ nhật ('is not open on Sunday').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Our planet is home to some of the most remarkable natural wonders — from towering mountains and green rainforests to unspoiled beaches and serene lakes. These magnificent landscapes not only captivate our senses but also play a <b><u>crucial</u></b> role in maintaining the delicate balance of our ecosystems. However, in recent decades, many of these natural treasures have faced increasing threats from human activities, such as pollution, deforestation, and unsustainable development.</p><p>It is our responsibility as stewards of the Earth to protect and preserve these natural wonders for generations to come. By adopting eco-friendly practices in our daily lives, we can help reduce our environmental impact and safeguard the habitats that sustain diverse plant and animal species. This can include simple steps like recycling, conserving water, and reducing our carbon footprint.</p><p>Moreover, supporting conservation efforts and eco-tourism programmes can also contribute to the protection of these natural landscapes. When we choose to explore and experience these wonders responsibly, we can not only appreciate their beauty but also contribute to their long-term preservation.</p><p>Ultimately, the preservation of our natural wonders is not just about protecting the environment; it's about preserving the awe-inspiring beauty that inspires us, connects us to the natural world, and reminds us of the <b><u>fragility</u></b> and importance of our planet. By taking action and embracing sustainable practices, we can ensure that these natural treasures continue to fascinate and inspire future generations.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt7-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The word <u>crucial</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "beautiful",
+            "B": "peaceful",
+            "C": "natural",
+            "D": "important"
+          },
+          "correct_answer": "D",
+          "explanation": "'crucial' (then chốt, vô cùng quan trọng) đồng nghĩa với 'important'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What are the main threats to natural wonders?",
+          "options": {
+            "A": "Natural disasters and climate change",
+            "B": "Pollution, deforestation, and unsustainable development",
+            "C": "Overpopulation and urbanization",
+            "D": "Lack of government regulations and funding"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 nêu rõ: 'increasing threats from human activities, such as pollution, deforestation, and unsustainable development.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-reading-q3",
+          "order_in_group": 3,
+          "prompt": "To help preserve the natural wonders, individuals can ______.",
+          "options": {
+            "A": "increase pollution, deforestation, and unsustainable development",
+            "B": "explore and experience the world's natural wonders",
+            "C": "recycle, conserve water, and reduce carbon footprint",
+            "D": "appreciate the beauty of the Earth and connect us to the world"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 liệt kê các bước đơn giản mỗi cá nhân có thể làm: 'recycling, conserving water, and reducing our carbon footprint.'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What does paragraph 4 imply?",
+          "options": {
+            "A": "Protecting the environment is not the only goal of preservation.",
+            "B": "Preservation reminds us of the durability and perseverance of our planet.",
+            "C": "Preservation is an expensive and long-term process.",
+            "D": "The awe-inspiring beauty of natural wonders inspires us to preserve them."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu đầu đoạn 4 nêu rõ: 'the preservation of our natural wonders is not just about protecting the environment; it's about preserving the awe-inspiring beauty...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>fragility</u> in paragraph 4 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "weakness",
+            "B": "concern",
+            "C": "strength",
+            "D": "beauty"
+          },
+          "correct_answer": "C",
+          "explanation": "'fragility' (sự mong manh, dễ tổn thương) trái nghĩa với 'strength' (sức mạnh, sự bền vững).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which is probably the best title for this passage?",
+          "options": {
+            "A": "Natural Wonders of the Earth",
+            "B": "Preserving Our Natural Wonders",
+            "C": "Threats to Our Natural Wonders",
+            "D": "How We Impact Natural Wonders"
+          },
+          "correct_answer": "B",
+          "explanation": "Xuyên suốt bài đọc là trách nhiệm và các biện pháp bảo tồn các kỳ quan thiên nhiên cho thế hệ tương lai → tiêu đề B ('Preserving Our Natural Wonders') chính xác nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt7-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>History is the story of our past. It helps us understand how people lived long ago. Many important events have shaped our world today. For example, thousands of years ago, ancient civilizations like the Egyptians built pyramids. {{1}} The Egyptians also created writing and art that we still admire.</p><p>In another part of the world, the Greeks developed democracy. This means that people could vote and have a say in their government. Greek philosophers like Socrates and Plato {{2}}. In the 15th century, explorers like Christopher Columbus sailed across the ocean. They discovered new lands, {{3}}. The Industrial Revolution in the 18th century changed how people worked. {{4}} Learning about history is important because it teaches us lessons. It shows us how to make better choices for the future and helps us appreciate different cultures around the world.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Machines helped produce goods faster, leading to big cities and new jobs.",
+        "B": "which changed trade and travel forever",
+        "C": "They were amazing structures made of stone.",
+        "D": "taught important ideas about life and knowledge"
+      },
+      "questions": [
+        {
+          "id": "pt7-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Giải thích thêm về các kim tự tháp ('pyramids') vừa nhắc ở câu trước → C ('They were amazing structures made of stone.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Làm vị ngữ cho chủ ngữ 'Greek philosophers like Socrates and Plato' → D ('taught important ideas about life and knowledge').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy nêu tác động của việc khám phá vùng đất mới → B ('which changed trade and travel forever').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt7-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Làm rõ cách Cách mạng Công nghiệp thay đổi công việc của con người → A ('Machines helped produce goods faster, leading to big cities and new jobs.').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "exam_code": "PT1",
+  "exam_title": "Practice Test 1 — Đề thi vào 10 Tiếng Anh (Cấu trúc 2025)",
+  "source_file": "15 ĐỀ PRACTICE.docx",
+  "groups": [
+    {
+      "id": "pt1-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "typh<u>oo</u>n",
+            "B": "ch<u>oo</u>se",
+            "C": "fl<u>oo</u>d",
+            "D": "sp<u>oo</u>n"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'flood' phát âm là /ʌ/, còn các từ khác (typhoon, choose, spoon) phát âm là /uː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "exercis<u>es</u>",
+            "B": "hous<u>es</u>",
+            "C": "chang<u>es</u>",
+            "D": "articl<u>es</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-es' trong 'articles' phát âm là /z/, còn 'exercises', 'houses', 'changes' phát âm là /ɪz/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "suppose",
+            "B": "purpose",
+            "C": "improve",
+            "D": "delay"
+          },
+          "correct_answer": "B",
+          "explanation": "'purpose' /ˈpɜːpəs/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (suppose, improve, delay) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "delivery",
+            "B": "inexpensive",
+            "C": "generation",
+            "D": "scientific"
+          },
+          "correct_answer": "A",
+          "explanation": "'delivery' /dɪˈlɪvəri/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (inexpensive, generation, scientific) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "It ______ heavily when we finished school yesterday afternoon.",
+          "options": {
+            "A": "rains",
+            "B": "rained",
+            "C": "was raining",
+            "D": "would rain"
+          },
+          "correct_answer": "C",
+          "explanation": "Hành động đang xảy ra trong quá khứ (was raining) thì có hành động khác xen vào (finished) → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "______ we arrived late, we didn't miss the first part of the speech.",
+          "options": {
+            "A": "Despite",
+            "B": "Even though",
+            "C": "In spite of",
+            "D": "However"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống là một mệnh đề ('we arrived late') chỉ sự nhượng bộ → dùng liên từ 'Even though'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ an electric bike. I'm tired of catching the bus to school every day.",
+          "options": {
+            "A": "will have",
+            "B": "had",
+            "C": "have",
+            "D": "have had"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước cho hiện tại (S + wish + S + V-ed/V2) → dùng 'had'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Of all the factors affecting agricultural yields, weather is the one ______.",
+          "options": {
+            "A": "it influences farmers",
+            "B": "why farmers influence it",
+            "C": "that influences farmers",
+            "D": "farmers that it influences"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ bổ nghĩa cho 'the one' (= the factor) làm chủ ngữ → dùng 'that influences farmers'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "David must be out of the ______ of arriving late for meetings.",
+          "options": {
+            "A": "habit",
+            "B": "custom",
+            "C": "tradition",
+            "D": "fashion"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'out of the habit of doing something' (bỏ thói quen làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "My sister's hobby is ______ old postcards.",
+          "options": {
+            "A": "composing",
+            "B": "including",
+            "C": "taking",
+            "D": "collecting"
+          },
+          "correct_answer": "D",
+          "explanation": "'collecting old postcards' (sưu tầm bưu thiếp cũ) là cụm từ phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "- \"What shall we do this weekend?\"\n- \"______\"",
+          "options": {
+            "A": "No problem",
+            "B": "Let's go outing to the zoo",
+            "C": "Oh, that's good",
+            "D": "I'll go out for dinner"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu hỏi 'What shall we do...?' dùng để hỏi ý kiến rủ đi chơi → đáp lại bằng lời đề nghị 'Let's go outing to the zoo'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "I'm sorry, but we do not have ______ knowledge about the new transit system of the city.",
+          "options": {
+            "A": "much",
+            "B": "many",
+            "C": "few",
+            "D": "little"
+          },
+          "correct_answer": "A",
+          "explanation": "'knowledge' là danh từ không đếm được và câu ở thể phủ định → dùng 'much'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Don't leave shelters until informed by the authorities or rescue workers.</li><li>Make sure your loved ones are fine; check to see if there is {{1}} damage.</li><li>Be alert for high water in areas where rivers may cause {{2}} due to heavy rains.</li><li>Check the area around the house. Remove {{3}} trees and plants.</li><li>Don't try to fix any water-damaged electronics or plug them into a socket.</li><li>Don't touch the loose and dangling wire {{4}} lamp posts: it may have electric current.</li></ol>",
+      "passage_title": "What to Do after the Super Typhoon Yagi",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "any",
+            "B": "no",
+            "C": "every",
+            "D": "few"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong mệnh đề điều kiện / nghi vấn với 'if' đi kèm danh từ không đếm được 'damage' → dùng 'any'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "drought",
+            "B": "storm",
+            "C": "earthquake",
+            "D": "flooding"
+          },
+          "correct_answer": "D",
+          "explanation": "Nước sông dâng cao do mưa lớn gây ra lũ lụt ('flooding').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "break",
+            "B": "breaking",
+            "C": "broken",
+            "D": "breaks"
+          },
+          "correct_answer": "C",
+          "explanation": "Cần tính từ/quá khứ phân từ mang nghĩa bị động bổ nghĩa cho 'trees and plants' → 'broken' (bị gãy đổ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "with",
+            "B": "from",
+            "C": "inside",
+            "D": "under"
+          },
+          "correct_answer": "B",
+          "explanation": "'loose and dangling wire from lamp posts' (dây điện lỏng lẻo, lơ lửng từ cột đèn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Ha Long Bay in Quang Ninh — a World Natural Heritage Site — is a favourite destination for many tourists in their journey of discovery and relaxation. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Once there, they will be amazed by its natural beauty with nearly 2,000 islands and islets.</p><p><b>b.</b> Visitors from Ha Noi can get there easily by various means of transport, from bus and taxi to airplane.</p><p><b>c.</b> It also possesses many beautiful caves.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "b-c-a",
+            "C": "b-a-c",
+            "D": "c-a-b"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự hợp lý: (b) Cách di chuyển tới Hạ Long → (a) 'Once there' (Khi đã đến nơi) chiêm ngưỡng gần 2.000 hòn đảo → (c) 'It also possesses...' (Nơi đây còn có nhiều hang động đẹp).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Besides visiting famous attractions, tourists can do various activities there.",
+            "B": "Many tourists never know about Ha Long Bay.",
+            "C": "Quang Ninh has a lot of beautiful sights for foreigners.",
+            "D": "Delicious seafood and local cuisine are among specialities of Quang Ninh."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn văn đang nói về vẻ đẹp và các điểm tham quan ở Vịnh Hạ Long; câu A ('Ngoài tham quan các điểm nổi tiếng, du khách còn có thể tham gia nhiều hoạt động ở đó') kết nối tự nhiên nhất với chủ đề du lịch Hạ Long.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>We all know that exercise is an important part of a healthy lifestyle. Regular physical activity helps people {{1}} fit and strong. It also helps us maintain a healthy weight and reduces the risk of diseases like heart problems and diabetes.</p><p>One great benefit of exercise is that it boosts energy. When we exercise, our bodies release chemicals {{2}}. These endorphins help improve mood and make us feel happier. This is why we feel less stressed and {{3}} after playing sports or working out.</p><p>Exercise also helps with sleep. Many people have {{4}} because of stress or spending too much time on their phones. Good sleep is important for {{5}} and energy during the day. Regular exercise helps us feel tired at the right time, making it easier to get a good night's sleep.</p><p>In conclusion, exercising {{6}} is a simple but effective way for us to improve our physical and mental health. By staying active, we can feel happier, healthier, and more energetic every day.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "make",
+            "B": "stay",
+            "C": "continue",
+            "D": "wait"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'stay fit and strong' (giữ gìn vóc dáng cân đối và khỏe mạnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "called endorphins",
+            "B": "calling endorphins",
+            "C": "to call endorphins",
+            "D": "endorphins called"
+          },
+          "correct_answer": "A",
+          "explanation": "Rút gọn mệnh đề quan hệ dạng bị động: 'chemicals (which are) called endorphins'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "less relaxed",
+            "B": "least relaxed",
+            "C": "more relaxed",
+            "D": "most relaxed"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc song song với so sánh hơn 'less stressed and more relaxed' (ít căng thẳng hơn và thư giãn hơn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "trouble falling asleep",
+            "B": "trouble asleep falling",
+            "C": "falling asleep trouble",
+            "D": "asleep falling trouble"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'have trouble + V-ing' → 'have trouble falling asleep' (gặp khó khăn khi đi vào giấc ngủ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "consideration",
+            "B": "relaxation",
+            "C": "concentration",
+            "D": "interest"
+          },
+          "correct_answer": "C",
+          "explanation": "Giấc ngủ ngon rất quan trọng cho sự tập trung ('concentration') và năng lượng ban ngày.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "currently",
+            "B": "generally",
+            "C": "seldom",
+            "D": "regularly"
+          },
+          "correct_answer": "D",
+          "explanation": "'exercising regularly' (tập thể dục đều đặn) là cách đơn giản nhưng hiệu quả để cải thiện sức khỏe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "You won't get into secondary school without passing your exam.",
+          "options": {
+            "A": "Unless you pass your exam, you can't get into secondary school.",
+            "B": "If you pass your exam, you can't get into secondary school.",
+            "C": "Passing your exam does not mean you can enter secondary school.",
+            "D": "You can get into secondary school and then pass your exam."
+          },
+          "correct_answer": "A",
+          "explanation": "'without passing your exam' = 'Unless you pass your exam' (Trừ khi bạn vượt qua kỳ thi, bạn không thể vào trường).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "She was irresponsible at times, so she lost her job.",
+          "options": {
+            "A": "She stayed on her job though she was irresponsible at times.",
+            "B": "She was responsible all the time; therefore, she was dismissed.",
+            "C": "She was dismissed because she was irresponsible sometimes.",
+            "D": "The reason why she was sacked was that she responded quickly."
+          },
+          "correct_answer": "C",
+          "explanation": "'lost her job' = 'was dismissed' (bị sa thải); 'at times' = 'sometimes' (thỉnh thoảng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "While she / water / flowers / her garden / start / rain",
+          "options": {
+            "A": "While she was watering the flowers in her garden, it started to rain.",
+            "B": "While she watered flowers in her garden, it started to be raining.",
+            "C": "While she is watering the flowers in her garden, it started to rain.",
+            "D": "While she watered the flowers in her garden, it was starting to rain."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'While + S + was/were V-ing, S + V-ed' diễn tả hành động đang diễn ra thì có hành động khác xen vào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "monuments / vital part / cultural heritage / our country",
+          "options": {
+            "A": "There are monuments a vital part of the cultural heritage of our country.",
+            "B": "These monuments are vital parts in the cultural heritage of our country.",
+            "C": "These monuments are a vital part of the cultural heritage of our country.",
+            "D": "The monuments serve a vital part of the cultural heritage for our country."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc chuẩn ngữ pháp và giới từ: 'a vital part of the cultural heritage of our country'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Practice Test 1",
+      "media_url": "/exam-media/pt1-q29-no-bicycles.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign say?",
+          "options": {
+            "A": "You can ride your bicycle here.",
+            "B": "You can ride your bicycle by yourself.",
+            "C": "Only bicycles can be used here.",
+            "D": "Riding bicycles is forbidden here."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo hình tròn có gạch chéo lên chiếc xe đạp mang nghĩa cấm đi xe đạp ('Riding bicycles is forbidden here').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "ALL VISITORS\nPLEASE REPORT TO THE SCHOOL OFFICE"
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "All visitors must go to the school office when they arrive.",
+            "B": "Visitors must write a report to the school office.",
+            "C": "Only teachers can enter the school office.",
+            "D": "All visitors are free to come to the school office."
+          },
+          "correct_answer": "A",
+          "explanation": "'Please report to the school office' nghĩa là tất cả khách đến trường phải trình diện/báo danh tại văn phòng nhà trường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Vietnamese lifestyle has changed a lot over the years. In the past, life was <b><u>simpler</u></b>, and most people lived in small villages. Families often worked together in farming, and their daily lives were connected to nature. People grew their own food like rice and vegetables, and raised animals. Traditional Vietnamese houses were made of wood or bamboo, and families would gather around for meals and share stories. Social life was more community-based, with festivals and gatherings being important parts of daily life.</p><p>Today, the lifestyle in Viet Nam is much more modern, especially in the big cities. Many people now live in apartments or modern houses, and technology plays a big role in everyday life. The younger generation spends a lot of time on smartphones, and social media is popular. People now buy their food from supermarkets or online, and many work in offices or businesses rather than on farms. However, even with these changes, some traditions <b><u>remain</u></b>. Family meals are still important, and Vietnamese people continue to celebrate festivals like Tet and Mid-Autumn Festival.</p><p>Although the lifestyle has become more connected to the global world, the core values of family and community are still strong in Viet Nam.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "pt1-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The word <u>simpler</u> in the first paragraph is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "harder",
+            "B": "easier",
+            "C": "modern",
+            "D": "busier"
+          },
+          "correct_answer": "B",
+          "explanation": "'simpler' (đơn giản hơn) gần nghĩa nhất với 'easier' (dễ dàng, giản dị hơn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, which of the following is still important in modern Vietnamese life?",
+          "options": {
+            "A": "Raising animals",
+            "B": "Family meals",
+            "C": "Growing food on farms",
+            "D": "Building houses from bamboo"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nêu rõ: 'Family meals are still important, and Vietnamese people continue to celebrate festivals...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>remain</u> in the second paragraph is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "continue",
+            "B": "stay",
+            "C": "leave",
+            "D": "connect"
+          },
+          "correct_answer": "C",
+          "explanation": "'remain' (còn lại, duy trì) trái nghĩa với 'leave' (rời đi, biến mất).",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following statements is NOT true according to the passage?",
+          "options": {
+            "A": "Traditional Vietnamese houses were made of wood or bamboo.",
+            "B": "Social media is popular among the younger generation in Viet Nam.",
+            "C": "Vietnamese people no longer celebrate festivals like Tet.",
+            "D": "People in modern Viet Nam often live in apartments or modern houses."
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc khẳng định người Việt 'continue to celebrate festivals like Tet and Mid-Autumn Festival', nên câu C sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Vietnamese people no longer follow any of their old traditions.",
+            "B": "Young people in Viet Nam are forgetting their roots due to globalization.",
+            "C": "Technology has completely replaced traditional farming in Viet Nam.",
+            "D": "Vietnamese lifestyle has modernized, but the core values remain strong."
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc so sánh lối sống xưa và nay, và kết luận dù hiện đại hóa nhưng các giá trị cốt lõi về gia đình, cộng đồng vẫn bền vững.",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following can be the best title for the passage?",
+          "options": {
+            "A": "Vietnamese Lifestyle: Then and Now",
+            "B": "Modern Lifestyle in Viet Nam",
+            "C": "Traditional and Modern Vietnamese Houses",
+            "D": "Modern Technology in Viet Nam Now"
+          },
+          "correct_answer": "A",
+          "explanation": "Toàn bài đối chiếu lối sống Việt Nam trong quá khứ (Then) và hiện tại (Now) → tiêu đề A bao quát chính xác nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "pt1-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Practice Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the past, transportation was quite different. People used bicycles and boats as the main ways to travel. In the countryside, people would often walk or ride bicycles {{1}}. In cities, bicycles were also very common, and people used them for short trips. Long-distance travel was slow, and only a few people owned cars or motorcycles. {{2}}</p><p>Today, transportation is much faster, more modern and more convenient. Motorbikes are the most popular form of transportation, especially in cities in developing countries. {{3}} Air travel is becoming more popular for its safety, speed, and convenience. Public transportation, like buses or trains, is now widely available, {{4}}. Although transportation has become more convenient and faster, some people still use bicycles for the sake of their health and the environment.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "and countries like Viet Nam are developing metro systems in major cities",
+        "B": "Cars are becoming more common too, especially for middle-class families.",
+        "C": "Boats were used a lot in rivers and canals.",
+        "D": "to go to the market or visit family members"
+      },
+      "questions": [
+        {
+          "id": "pt1-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cần cụm chỉ mục đích nối tiếp '...walk or ride bicycles' → D ('to go to the market or visit family members').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 đang nói về phương tiện trong quá khứ (bicycles and boats) → C ('Boats were used a lot in rivers and canals.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nói về phương tiện hiện đại sau xe máy → B ('Cars are becoming more common too, especially for middle-class families.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "pt1-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Nối sau dấu phẩy về giao thông công cộng hiện đại → A ('and countries like Viet Nam are developing metro systems in major cities').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}
