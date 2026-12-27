@@ -203,6 +203,21 @@ create policy "Users manage own attempt answers"
   with check (auth.uid() = user_id);
 
 -- ============================================================================
+-- TABLE & SEQUENCE GRANTS (Cần thiết cho các project Supabase mới)
+-- ============================================================================
+grant usage on schema public to anon, authenticated;
+
+grant select, update on public.profiles to authenticated;
+grant select, insert, update, delete on public.question_groups to authenticated;
+grant select, insert, update, delete on public.questions to authenticated;
+grant select, insert, update, delete on public.exam_attempts to authenticated;
+grant select, insert, update, delete on public.attempt_answers to authenticated;
+grant usage, select on sequence public.attempt_answers_id_seq to authenticated;
+
+grant execute on function public.is_admin() to anon, authenticated;
+grant execute on function public.current_user_role() to anon, authenticated;
+
+-- ============================================================================
 -- STORAGE BUCKET: exam-media (ảnh biển báo / thông báo)
 -- ============================================================================
 insert into storage.buckets (id, name, public)
